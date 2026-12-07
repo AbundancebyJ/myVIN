@@ -7,7 +7,9 @@
  * deploy never fails (or loses pages) because of an upstream outage. NHTSA's outages
  * are often slow (requests hang, then 504), so the fetch also fails fast: a health
  * probe before starting, a breaker after 3 vehicles fail in a row, and an overall time
- * budget (FETCH_BUDGET_MS, default 4 min) keep the build well inside Cloudflare's limit.
+ * budget (FETCH_BUDGET_MS, default 8 min) keep the build well inside Cloudflare's limit.
+ * Vehicles with no data yet go first, then the stalest, so successive builds rotate
+ * through the whole list even when one build can't refresh everything.
  *
  *   npm run data              # fetch everything
  *   npm run data -- --strict  # exit 1 on any verification/fetch failure
@@ -31,9 +33,9 @@ interface Seed {
 
 const ROOT = path.resolve(__dirname, "..");
 const OUT = path.join(ROOT, "data", "generated");
-const CONCURRENCY = 3;
+const CONCURRENCY = 4;
 const REQUEST_TIMEOUT_MS = 20_000;
-const BUDGET_MS = Number(process.env.FETCH_BUDGET_MS) || 240_000;
+const BUDGET_MS = Number(process.env.FETCH_BUDGET_MS) || 480_000;
 const BREAKER_AFTER = 3; // consecutive failed vehicles
 const deadline = Date.now() + BUDGET_MS;
 let upstreamDown: string | null = null;
@@ -126,7 +128,18 @@ async function processSeed(seed: Seed, problems: string[]): Promise<IndexEntry |
 }
 
 async function main() {
-  const seeds: Seed[] = JSON.parse(await readFile(path.join(ROOT, "data", "vehicles.json"), "utf8"));
+  const listed: Seed[] = JSON.parse(await readFile(path.join(ROOT, "data", "vehicles.json"), "utf8"));
+  // Fetch order: missing data first, then oldest fetchedAt. The index keeps the listed order.
+  const age = new Map<Seed, string>();
+  for (const s of listed) {
+    const f = path.join(OUT, fileFor(s));
+    let at = "";
+    if (existsSync(f)) {
+      try { at = JSON.parse(await readFile(f, "utf8")).fetchedAt ?? ""; } catch { /* treat as missing */ }
+    }
+    age.set(s, at);
+  }
+  const seeds = [...listed].sort((a, b) => age.get(a)!.localeCompare(age.get(b)!));
   await mkdir(OUT, { recursive: true });
   const problems: string[] = [];
 
@@ -150,7 +163,9 @@ async function main() {
     }),
   );
 
-  const index = results.filter((e): e is IndexEntry => e !== null);
+  const index = results
+    .filter((e): e is IndexEntry => e !== null)
+    .sort((a, b) => a.make.localeCompare(b.make) || a.model.localeCompare(b.model) || a.year - b.year);
   await writeFile(path.join(OUT, "index.json"), JSON.stringify(index, null, 1) + "\n");
   console.log(`\nWrote ${index.length}/${seeds.length} vehicles to data/generated/`);
   if (problems.length) console.log(`${problems.length} problem(s):\n  ${problems.join("\n  ")}`);
