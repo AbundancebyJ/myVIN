@@ -1,0 +1,99 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2023,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V755000",
+    "date": "2023-11-09",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:PARK/NEUTRAL START INTERLOCK SWITCH",
+    "summary": "Subaru of America, Inc. is recalling certain model year 2021 Crosstrek, 2022 Forester, 2021-2023 Legacy, and Outback vehicles. An insufficient weld may allow water to enter the inhibitor switch, causing it to fail.",
+    "consequence": "An inoperative inhibitor switch may prevent the reverse lights from illuminating and the rearview camera image from displaying, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the inhibitor switch, free of charge. Owner notification letters were mailed January 8, 2024. Owners may contact Subaru customer service at 1-800-782-2783. Subaru's number for this recall is WRQ-23.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V647000",
+    "date": "2023-09-21",
+    "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2023 Outback, Legacy, Ascent, and Impreza vehicles. The center support bolts for the driveshaft may loosen, resulting in the disconnection of the front end of the driveshaft.",
+    "consequence": "Separation of the front end of the driveshaft increases the risk of a crash.",
+    "remedy": "Dealers will clean the bolt mounting surfaces of the center support brace and install new bolts, free of charge. Owner notification letters were mailed November 20, 2023. Owners may contact Subaru's customer service at 1-844-373-6614. Subaru's number for this recall is WRN-23.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 90,
+  "crashes": 8,
+  "fires": 1,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-11-18",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 23,
+    "crashes": 3,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 17,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 16,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 7,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 6,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18426,
+    "description": "2023 Subaru Outback SW AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:21.424Z"
+}

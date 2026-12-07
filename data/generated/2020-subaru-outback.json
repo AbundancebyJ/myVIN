@@ -1,0 +1,143 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2020,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V227000",
+    "date": "2024-03-22",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020-2022 Outback and Legacy vehicles. A capacitor in the sensors for the Occupant Detection System (ODS) may crack and short circuit, which can prevent the front passenger air bag from deploying in a crash.",
+    "consequence": "An air bag that does not deploy during a crash can increase the risk of injury.",
+    "remedy": "Dealers will replace the ODS sensors on the front passenger seat, free of charge. Owner notifications were mailed February 3, 2025. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRA-24.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V485000",
+    "date": "2022-07-08",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020-2021 Outback and Legacy vehicles. A programming error in the Transmission Control Unit (TCU) may allow the clutch to engage before the drive chain is completely clamped.",
+    "consequence": "An improperly secured drive chain may slip and break, causing a loss of drive power and increasing the risk of a crash.",
+    "remedy": "Dealers will reprogram the TCU, inspect TCU data for chain slip, and visually inspect the chain guide. If evidence of chain slippage or damage is found, the transmission will be replaced. Repairs will be performed free of charge. Owner notification letters are expected to be mailed August 24, 2022. Owners may contact Subaru's customer service at 1-844-373-6614. Subaru's number for this recall is WRK-22. This recall is an expansion of previous recall number 21V-955.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V955000",
+    "date": "2021-12-09",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2019-2020 Ascent, 2020 Legacy and Outback vehicles. A programming error in the Transmission Control Unit (TCU) may allow the clutch to engage before the drive chain is completely clamped.",
+    "consequence": "An improperly secured drive chain may slip and break, causing a loss of drive power and increasing the risk of a crash.",
+    "remedy": "Dealers will reprogram the TCU, inspect TCU data for chain slip, and visually inspect the chain guide. If evidence of chain slippage or damage is found, the transmission will be replaced. Repairs will be performed free of charge. Owner notification letters were mailed August 19, 2022. This recall includes all vehicles previously recalled under 19V-855. Vehicles previously recalled under 19V-855 will need to have the new remedy performed for this recall once available. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRK-21.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V587000",
+    "date": "2021-07-29",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2019-2020 Ascent, 2018 Forester, 2018-2020 Impreza, Legacy, Outback, 2018-2019 BRZ, WRX, and Toyota 86 vehicles. The low-pressure fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the low-pressure fuel pump, free of charge. Owner notification letters were mailed September 24, 2021. Subaru and Toyota owners may call customer service at 1-844-373-6614. Subaru's number for this recall is WRG-21.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V766000",
+    "date": "2020-12-10",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020 Legacy and Outback vehicles equipped with \"high\" grade and \"mid\" grade multimedia navigation. The August 2020 over-the-air software update may have timed out without completing the installation, corrupting the data, and causing the rearview display to shutoff intermittently. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "The intermittent loss of the rearview image reduces the driver's visibility and increases the risk of crash.",
+    "remedy": "Subaru will notify owners, and dealers will reprogram the software and, if necessary, replace the Cockpit Control Module, free of charge. The recall began January 22, 2021. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRH-20.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V664000",
+    "date": "2019-09-18",
+    "component": "SERVICE BRAKES, HYDRAULIC:PEDALS AND LINKAGES",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020 Outback and Legacy vehicles. The brake pedal mounting bracket may have a missing or insufficiently tightened bolt.",
+    "consequence": "A missing or loose bolt may cause the brake pedal mounting area to deform over time, which can reduce braking performance and increase the risk of a crash.",
+    "remedy": "Subaru will notify owners, and dealers will inspect the brake pedal mounting bracket hardware and replace the hardware or brake pedal assembly, as necessary, free of charge. The recall began October 1, 2019. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WUL-97.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 909,
+  "crashes": 20,
+  "fires": 7,
+  "injuries": 5,
+  "deaths": 0,
+  "latestFiled": "2026-11-25",
+  "top": [
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 313,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 260,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY",
+    "count": 70,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 52,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 50,
+    "crashes": 3,
+    "fires": 3,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 14808,
+    "description": "2020 Subaru Outback SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:21.478Z"
+}

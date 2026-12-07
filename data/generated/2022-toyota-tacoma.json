@@ -1,0 +1,137 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2022,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V152000",
+    "date": "2024-02-27",
+    "component": "POWER TRAIN:AXLE ASSEMBLY",
+    "summary": "Toyota Motor Engineering & Manufacturer (Toyota) is recalling certain 2022-2023 Tacoma vehicles. The axle shaft sub-assembly may separate from the axle housing due to debris causing improperly secured fasteners.",
+    "consequence": "Axle shaft separation can cause a loss of vehicle stability and brake performance, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the rear axle assembly, tighten the axle retaining nuts as necessary, and repair or replace any damaged components, free of charge. Owner notification letters were mailed April 17, 2024. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's numbers for this recall are 24TB05 and 24TA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V520000",
+    "date": "2022-07-21",
+    "component": "CHILD SEAT:VEHICLE LATCH ANCHOR",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tacoma vehicles. One or more of the individual welds in the upper child seat anchors may be insufficient. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage System.\"",
+    "consequence": "An insufficient weld may prevent the child seat from being anchored properly, allowing the seat to move during a sudden stop or crash, increasing the risk of injury.",
+    "remedy": "Dealers will inspect the upper child seat anchors and reweld the child seat anchors, as necessary. Owner notification letters are expected to be mailed September 02, 2022. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 22TB09/ 22TA09.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V310000",
+    "date": "2022-05-06",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain 2022 4Runner, Tacoma, Highlander, and Highlander Hybrid vehicles. The load carrying capacity modification labels may not be permanent and can fade, becoming illegible. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "An illegible label may allow the vehicle to be overloaded, increasing the risk of a crash.",
+    "remedy": "GST will notify owners by mail, including a replacement load carrying capacity modification label for their vehicle and detailed replacement instructions, free of charge. Owner notification letters were mailed June 30, 2022. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 22R1.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 60,
+  "crashes": 11,
+  "fires": 0,
+  "injuries": 10,
+  "deaths": 0,
+  "latestFiled": "2026-11-12",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 10,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 8,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 10,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 7,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 6,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 16671,
+    "description": "2022 Toyota TACOMA PU/CC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 16670,
+    "description": "2022 Toyota TACOMA PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 16648,
+    "description": "2022 Toyota TACOMA PU/CC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   },
+   {
+    "vehicleId": 16647,
+    "description": "2022 Toyota TACOMA PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:15.291Z"
+}

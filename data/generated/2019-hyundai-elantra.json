@@ -1,0 +1,88 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2019,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "21V301000",
+    "date": "2021-04-28",
+    "component": "ENGINE",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2019-2020 Elantra, 2019-2021 Kona and Veloster vehicles equipped with 2.0L Nu MPI engines. The piston oil rings may not have been properly heat-treated, which could result in engine damage.",
+    "consequence": "A damaged engine may stall, increasing the risk of a crash. In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",
+    "remedy": "Dealers will inspect and, if necessary, replace the engine, free of charge. In addition, Hyundai will deploy Piston Ring Noise Sensing System (PNSS) software. Owner notification letters were mailed August 24, 2021. Owners may contact Hyundai customer service at 1-855-371-9460.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 256,
+  "crashes": 12,
+  "fires": 3,
+  "injuries": 4,
+  "deaths": 1,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 137,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 65,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 37,
+    "crashes": 3,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 12,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 9,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 1
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 13634,
+    "description": "2019 Hyundai Elantra 4 DR FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 10.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:02.927Z"
+}

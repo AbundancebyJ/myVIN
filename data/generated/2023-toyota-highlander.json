@@ -1,0 +1,185 @@
+{
+ "make": "Toyota",
+ "model": "Highlander",
+ "year": 2023,
+ "nhtsaModel": "Highlander",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V128000",
+    "date": "2026-03-05",
+    "component": "SEATS:MID/REAR ASSEMBLY:RECLINER",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2021-2025 Highlander and Highlander Hybrid vehicles. The second-row seat backs may fail to lock into position during seat back adjustment.",
+    "consequence": "A seat back that fails to lock may not properly restrain an occupant during a crash, increasing the risk of injury.",
+    "remedy": "Dealers will replace the return springs in the seat back recliner assemblies, free of charge. Owner letters were mailed September 9, 2026. This is a phased recall. Owners may contact Toyota’s customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB06 and 26TA06.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V744000",
+    "date": "2025-10-30",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Dealers will update the parking assist software, free of charge. Owner letters were mailed January 2, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB13 and 25LB06. Subaru's number for this recall is WRE25.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V595000",
+    "date": "2025-09-11",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Toyota Venza, 2023-2025 RAV4 Prime, RAV4, Highlander, GR Corolla, Crown, 2024-2025 Lexus TX, LS, Toyota Tacoma, Grand Highlander, and 2025 Lexus RX, Toyota Crown Signia, Camry, RAV 4 Plug-in Hybrid (PHEV), and 4 Runner vehicles. Due to an error in the instrument panel software at vehicle startup, the instrument panel may fail to display vehicle speed, brake system, and tire pressure warning lights.",
+    "consequence": "An instrument panel display that does not show critical information can increase the risk of a crash or injury.",
+    "remedy": "Dealers will update the instrument panel software over-the-air (OTA) for non-PHEV vehicles, free of charge. For PHEV vehicles, dealers will inspect the instrument panel assembly, and either replace it, or update the software, free of charge. Owner letters were mailed December 5, 2025. Additional letters will be sent, anticipated in May 2026. This is a phased recall. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB08 and 25TA08. Lexus' numbers for this recall are 25LB05 and 25LA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V040000",
+    "date": "2025-01-29",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 25TA02. Lexus' number for this recall is 25LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V548000",
+    "date": "2024-07-23",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain Toyota 2023 GR Supra, 2024 4 Runner, Corolla, Grand Highlander, Grand Highlander Hybrid, Land Cruiser Hybrid, Tacoma, Tacoma Hybrid, 2023-2024 BZ4X, Corolla Cross Hybrid, GR Corolla, GR86, Highlander, Highlander Hybrid, Prius, Prius Prime, Sequoia Hybrid, Tundra, Tundra Hybrid, Venza Hybrid, 2023-2025 Crown, and 2025 Camry Hybrid vehicles equipped with GST accessories. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+    "remedy": "GST will mail new labels to owners, free of charge. Owner notification letters were mailed September 16, 2024. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 24R2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V452000",
+    "date": "2024-06-18",
+    "component": "TIRES",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain 2021-2024 Highlander vehicles. The 20-inch accessory tires with an insufficient load rating for the vehicle's Gross Axle Weight Rating (GAWR) were installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "Tires with an insufficient load rating can be overloaded and fail, increasing the risk of a crash.",
+    "remedy": "SET will inspect and replace the tires and information placard, as necessary free of charge. Owner notification letters were mailed August 16, 2024. Owners may contact SET's customer service at 1-866-405-4226. SET's number for this recall is SET24A.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V419000",
+    "date": "2024-06-06",
+    "component": "TIRES",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain 2022-2024 model year Highlander L and Highlander LE vehicles equipped with the Blackout Package that includes 20\" black alloy wheels and tires. The installed tires have an insufficient load rating. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "Tires with an insufficient load rating may be overloaded and fail, increasing the risk of a crash.",
+    "remedy": "GST will inspect and replace the tires as necessary, and install a new tire information label as necessary, free of charge. Owner notification letters were mailed August 8, 2024. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 24R1.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V720000",
+    "date": "2023-10-26",
+    "component": "STRUCTURE:BODY:BUMPERS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2023 Highlander & Highlander Hybrid vehicles. During normal vehicle operation, minor impact to the front lower bumper cover may result in the cover coming loose or detaching.",
+    "consequence": "A detached front bumper cover can become a road hazard, increasing the risk of a crash.",
+    "remedy": "Dealers will repair or replace the upper and lower front bumper covers as necessary, free of charge. Owner letters were mailed April 22, 2024. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 23TB12/23TA12.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V480000",
+    "date": "2023-07-12",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, 2023 Lexus RX350, RX350 Hybrid, RX500 Hybrid, 2023-2024 Lexus NX250, NX350, and NX350 Hybrid vehicles. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag that does not deploy as intended increases the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly, if necessary, free of charge. Owner notification letters were mailed September 8, 2023. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 23TA08. Lexus' number for this recall is 23LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 196,
+  "crashes": 12,
+  "fires": 0,
+  "injuries": 12,
+  "deaths": 0,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "STRUCTURE",
+    "count": 33,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 29,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SEATS",
+    "count": 23,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 22,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 20,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18606,
+    "description": "2023 Toyota HIGHLANDER SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.4
+   },
+   {
+    "vehicleId": 18605,
+    "description": "2023 Toyota HIGHLANDER SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:20.153Z"
+}

@@ -1,0 +1,148 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2016,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "17V425000",
+    "date": "2017-07-03",
+    "component": "STRUCTURE:BODY:HOOD:HINGE AND ATTACHMENTS",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain 2011-2016 Toyota Tacoma and 4Runner vehicles equipped with accessory hood scoops installed by SET or SET dealers. The adhesive attaching the hood scoop may weaken, allowing the hood scoop to detach from the vehicle.",
+    "consequence": "If the hood scoop detaches, it may become a road hazard, increasing the risk of a crash.",
+    "remedy": "SET will notify owners, and dealers will mechanically fasten the scoop to the hood, free of charge. The recall began on September 1, 2017. Owners may contact SET customer service at 1-954-429-2000. SET's number for this recall is SET17B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V356000",
+    "date": "2017-06-01",
+    "component": "ENGINE",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2016-2017 Tacoma vehicles equipped with a six-cylinder engine. The affected vehicles have a crank position sensor that may malfunction, potentially resulting in an engine stall.",
+    "consequence": "An engine stall may increase the risk of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will replace the crank position sensor with an improved design, free of charge. The recall began July 26, 2017. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is H0H.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V285000",
+    "date": "2017-04-27",
+    "component": "POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2016-2017 Tacoma vehicles. Oil may leak from the area where the rear differential carrier is assembled to rear axle housing.",
+    "consequence": "If the vehicle is operated with an insufficient amount of oil in the rear differential, the differential may seize and cause a loss of control, increasing the risk of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will inspect the rear differential for oil leakage. Based on the inspection, dealers will either tightening the fastening nuts or replace the fastening nuts and gasket. If the rear differential components are damaged, the rear differential carrier assembly will be replaced. The repairs will be performed free of charge. The recall June 19, 2017. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is H0G.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V656000",
+    "date": "2015-10-14",
+    "component": "AIR BAGS:KNEE BOLSTER",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2016 Tacoma trucks manufactured August 20, 2015, to September 10, 2015. In the affected vehicles, incorrect bolts were used to install the driver's knee air bag module.",
+    "consequence": "The incorrect bolts may loosen over time and affect the performance of the driver's knee air bag, increasing the risk of driver injury during a crash that necessitates deployment of the air bags.",
+    "remedy": "Toyota will notify owners, and dealers will install the correct driver's knee air bag module mounting bolts, free of charge. The recall began on November 19, 2015. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is F0T.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 325,
+  "crashes": 4,
+  "fires": 4,
+  "injuries": 1,
+  "deaths": 0,
+  "latestFiled": "2026-11-13",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 136,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 47,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 37,
+    "crashes": 0,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SEATS",
+    "count": 22,
+    "crashes": 0,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 22,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10132,
+    "description": "2016 Toyota Tacoma PU/EC 2WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   },
+   {
+    "vehicleId": 10131,
+    "description": "2016 Toyota Tacoma PU/EC 4WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10130,
+    "description": "2016 Toyota Tacoma PU/CC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10129,
+    "description": "2016 Toyota Tacoma PU/CC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:13.349Z"
+}

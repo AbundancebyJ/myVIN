@@ -1,0 +1,108 @@
+{
+ "make": "Kia",
+ "model": "Sorento",
+ "year": 2024,
+ "nhtsaModel": "Sorento",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V006000",
+    "date": "2025-01-13",
+    "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2024-2025 Sorento, 2025 Sorento Hybrid, and 2025 Sorento Plug-In Hybrid vehicles. A software error in the Body Domain Control Unit (BDC) may cause a loss of low beam headlights and taillights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "A loss of headlights and taillights can reduce visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will update the BDC software, free of charge. Owner notification letters were mailed February 21, 2025. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC331.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V287000",
+    "date": "2024-04-23",
+    "component": "ELECTRICAL SYSTEM:WIRING",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2024 Sorento vehicles. The motor driven power steering (MDPS) wiring harness may be incorrectly assembled, which can result in a loss of power steering assist.",
+    "consequence": "A loss of power steering assist increases the risk of a crash.",
+    "remedy": "Dealers will inspect and repair, or replace the MDPS wiring harness as necessary, free of charge. Owner notification letters were mailed May 7, 2024. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC309.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 44,
+  "crashes": 4,
+  "fires": 1,
+  "injuries": 4,
+  "deaths": 0,
+  "latestFiled": "2026-10-27",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 11,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 7,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 5,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 5,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 5,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19266,
+    "description": "2024 Kia Sorento SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   },
+   {
+    "vehicleId": 19265,
+    "description": "2024 Kia Sorento SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:56.950Z"
+}

@@ -1,0 +1,119 @@
+{
+ "make": "Honda",
+ "model": "CR-V",
+ "year": 2023,
+ "nhtsaModel": "CR-V",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V744000",
+    "date": "2024-10-04",
+    "component": "STEERING",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2025 Acura Integra, Civic Type R, CR-V Hybrid, CR-V, HR-V, 2022-2025 Civic, Civic Hatchback, 2024-2025 Acura Integra Type S, 2025 CR-V Fuel Cell EV, Civic Hybrid, and Civic Hatchback Hybrid vehicles. The steering gearbox assembly may have been manufactured incorrectly, which can cause excessive internal friction and lead to difficulty steering the vehicle.",
+    "consequence": "Difficulty steering can increase the risk of a crash.",
+    "remedy": "Dealers will replace the worm gear spring and redistribute or add grease as necessary, free of charge. Owner notification letters were mailed November 18, 2024. Owners may contact Honda Customer Service at 1-888-234-2138. Honda's numbers for this recall are SJS, MJU, QJT and VJV.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V858000",
+    "date": "2023-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V, HR-V, Ridgeline, Odyssey, Acura ILX, MDX, MDX Hybrid, RDX, RLX, TLX, 2019-2022 Honda Insight, Passport, 2020 Honda CR-V Hybrid, 2018-2019 Honda Clarity PHEV, Fit, and 2015-2020 Honda Accord Hybrid, Pilot, Acura NSX vehicles. The fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the fuel pump module, free of charge. Owner letters were mailed September 6, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are KGC and KGD. This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V092000",
+    "date": "2023-02-16",
+    "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023 CR-V vehicles. The front passenger seat back frame may not have been welded properly, which can cause the seat back position to fail in the event of a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 201, \"Occupant Protection in Interior Impact.\"",
+    "consequence": "A seat back position that fails may not adequately restrain the occupant during a crash, increasing the risk of injury.",
+    "remedy": "Dealers will replace the front passenger seat back frame assembly, free of charge. Owner notification letters were mailed March 27, 2023. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is 6PK.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 525,
+  "crashes": 21,
+  "fires": 1,
+  "injuries": 21,
+  "deaths": 0,
+  "latestFiled": "2026-11-28",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 326,
+    "crashes": 6,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 39,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 31,
+    "crashes": 7,
+    "fires": 0,
+    "injuries": 12,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 30,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "LANE DEPARTURE",
+    "count": 30,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18485,
+    "description": "2023 Honda CR-V SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   },
+   {
+    "vehicleId": 18484,
+    "description": "2023 Honda CR-V SUV FWD",
+    "overall": null,
+    "frontal": 4,
+    "side": 5,
+    "rollover": null,
+    "rolloverRiskPct": null
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:39.443Z"
+}

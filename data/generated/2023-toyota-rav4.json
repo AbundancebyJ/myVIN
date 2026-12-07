@@ -1,0 +1,119 @@
+{
+ "make": "Toyota",
+ "model": "RAV4",
+ "year": 2023,
+ "nhtsaModel": "RAV4",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V744000",
+    "date": "2025-10-30",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Toyota, Lexus, and Subaru Solterra vehicles equipped with a Panoramic View Monitor (PVM) system. Please see the recall report for a complete list of models. A software error may cause the rearview camera to freeze or display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Dealers will update the parking assist software, free of charge. Owner letters were mailed January 2, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB13 and 25LB06. Subaru's number for this recall is WRE25.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V595000",
+    "date": "2025-09-11",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Toyota Venza, 2023-2025 RAV4 Prime, RAV4, Highlander, GR Corolla, Crown, 2024-2025 Lexus TX, LS, Toyota Tacoma, Grand Highlander, and 2025 Lexus RX, Toyota Crown Signia, Camry, RAV 4 Plug-in Hybrid (PHEV), and 4 Runner vehicles. Due to an error in the instrument panel software at vehicle startup, the instrument panel may fail to display vehicle speed, brake system, and tire pressure warning lights.",
+    "consequence": "An instrument panel display that does not show critical information can increase the risk of a crash or injury.",
+    "remedy": "Dealers will update the instrument panel software over-the-air (OTA) for non-PHEV vehicles, free of charge. For PHEV vehicles, dealers will inspect the instrument panel assembly, and either replace it, or update the software, free of charge. Owner letters were mailed December 5, 2025. Additional letters will be sent, anticipated in May 2026. This is a phased recall. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB08 and 25TA08. Lexus' numbers for this recall are 25LB05 and 25LA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V485000",
+    "date": "2023-07-11",
+    "component": "TIRES:VALVE",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain 2023 Toyota RAV4 vehicles equipped with 17\" black alloy accessory wheels. During installation of the alloy wheels, the tire valve stem may have been improperly installed or damaged. In addition, the load carrying capacity label may state the incorrect weight. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A damaged or improperly installed valve stem may allow air to leak and/or the tires to be underinflated, increasing the risk of tire failure and a crash.",
+    "remedy": "Dealers will inspect and, if necessary, replace the wheel valve stems and replace the load carrying capacity modification labels, free of charge. Owner notification letters were mailed on August 18, 2023. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 23R1.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 176,
+  "crashes": 21,
+  "fires": 1,
+  "injuries": 15,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 50,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 29,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 27,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 21,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 19,
+    "crashes": 7,
+    "fires": 1,
+    "injuries": 4,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18598,
+    "description": "2023 Toyota RAV4 SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   },
+   {
+    "vehicleId": 18597,
+    "description": "2023 Toyota RAV4 SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:42.241Z"
+}

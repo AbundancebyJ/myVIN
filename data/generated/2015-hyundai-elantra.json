@@ -1,0 +1,119 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2015,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V307000",
+    "date": "2026-05-15",
+    "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2015-2016 Elantra and 2016 Elantra GT vehicles. The driver's air bag inflator may rupture during deployment.",
+    "consequence": "An air bag inflator that ruptures may result in sharp metal fragments striking the driver or passengers, increasing the risk of injury or death.",
+    "remedy": "Dealers will inspect and replace the air bag inflator, as necessary, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed July 3, 2026. Additional letters will be sent once the final remedy is available, anticipated August, 2026. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 300. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on May 16, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V146000",
+    "date": "2024-02-24",
+    "component": "LATCHES/LOCKS/LINKAGES:TRUNK LID:LATCH",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2015-2016 Elantra vehicles. The trunk latch may become damaged, preventing the opening of the trunk from the inside. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 401, \"Internal Trunk Release.\"",
+    "consequence": "A person inside the trunk compartment may become trapped, increasing their risk of injury.",
+    "remedy": "Dealers will replace the trunk latch base sub-assembly, free of charge. Owner notification letters were mailed April 5, 2024. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 256.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V651000",
+    "date": "2023-09-22",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2011-2015 Elantra, Genesis Coupe, Sonata Hybrid, 2012-2015 Accent, Azera, Veloster, 2013-2015 Elantra Coupe, Santa Fe, 2014-2015 Equus, 2010-2012 Veracruz, 2010-2013 Tucson, 2015 Tucson Fuel Cell, and 2013 Santa Fe Sport vehicles. The Anti-Lock Brake System (ABS) module may leak brake fluid internally and cause an electrical short, which can result in an engine compartment fire while parked or driving.",
+    "consequence": "An engine compartment fire while parked or driving can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will replace the ABS fuse, free of charge. Owner notification letters were mailed April 10, 2024 through October 11, 2024. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 251.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 262,
+  "crashes": 27,
+  "fires": 8,
+  "injuries": 25,
+  "deaths": 0,
+  "latestFiled": "2026-09-22",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 92,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 29,
+    "crashes": 5,
+    "fires": 1,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES, HYDRAULIC",
+    "count": 26,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 26,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 23,
+    "crashes": 17,
+    "fires": 2,
+    "injuries": 21,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9810,
+    "description": "2015 Hyundai Elantra 2 DR FWD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   },
+   {
+    "vehicleId": 9151,
+    "description": "2015 Hyundai Elantra 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:00.481Z"
+}

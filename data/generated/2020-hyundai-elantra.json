@@ -1,0 +1,110 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2020,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "21V301000",
+    "date": "2021-04-28",
+    "component": "ENGINE",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2019-2020 Elantra, 2019-2021 Kona and Veloster vehicles equipped with 2.0L Nu MPI engines. The piston oil rings may not have been properly heat-treated, which could result in engine damage.",
+    "consequence": "A damaged engine may stall, increasing the risk of a crash. In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",
+    "remedy": "Dealers will inspect and, if necessary, replace the engine, free of charge. In addition, Hyundai will deploy Piston Ring Noise Sensing System (PNSS) software. Owner notification letters were mailed August 24, 2021. Owners may contact Hyundai customer service at 1-855-371-9460.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V720000",
+    "date": "2019-10-09",
+    "component": "WHEELS:LUGS/NUTS/BOLTS/STUDS",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2019 Ioniq Hybrid and 2020 Elantra vehicles. The right-side rear wheel lug nuts may have been insufficiently tightened, allowing the wheel to detach from the vehicle.",
+    "consequence": "A wheel detaching from the vehicle increases the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will inspect and, if necessary, tighten the lug nuts, free of charge. The recall began November 15, 2019. Owners may contact Hyundai customer service at 1-800-251-0871. Hyundai's number for this recall is 184.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V721000",
+    "date": "2019-10-09",
+    "component": "SUSPENSION:FRONT:CONTROL ARM:LOWER BALL JOINT",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2020 Elantra vehicles. The lower control arm ball joint fasteners may have been insufficiently tightened allowing the ball joint to detach from the lower control arm.",
+    "consequence": "A detached ball joint can cause a loss of vehicle control, increasing the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will inspect and, as necessary, tighten the ball joint fasteners, free of charge. The recall began November 20, 2019. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 185.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 260,
+  "crashes": 22,
+  "fires": 6,
+  "injuries": 17,
+  "deaths": 2,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 112,
+    "crashes": 3,
+    "fires": 4,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 49,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 28,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 27,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 20,
+    "crashes": 5,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 14108,
+    "description": "2020 Hyundai Elantra 4 DR FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 10.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:02.549Z"
+}

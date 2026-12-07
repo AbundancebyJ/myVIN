@@ -1,0 +1,130 @@
+{
+ "make": "Toyota",
+ "model": "Highlander",
+ "year": 2020,
+ "nhtsaModel": "Highlander",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V865000",
+    "date": "2023-12-20",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2021 Avalon, Avalon Hybrid, Corolla, Highlander, Highlander Hybrid, RAV4, RAV4 Hybrid, Lexus ES350, Lexus RX350, Lexus RX450H, 2021 Sienna Hybrid, Lexus ES250, 2020-2022 Camry, Camry Hybrid, and ES300H vehicles. A short circuit may develop in the Occupant Classification System (OCS) sensor, preventing the front passenger air bag from deploying.",
+    "consequence": "An air bag that does not deploy during a crash increases the risk of injury.",
+    "remedy": "Dealers will inspect and replace the sensor as necessary, free of charge. Interim letters notifying owners of the safety risk were mailed in February 2024. Some final remedy owner letters were mailed October 31, 2024. Letters will continue to be mailed in phases through January 2026. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 23TB15/23TA15 Lexus 23LB03/23LA03.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V720000",
+    "date": "2023-10-26",
+    "component": "STRUCTURE:BODY:BUMPERS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020-2023 Highlander & Highlander Hybrid vehicles. During normal vehicle operation, minor impact to the front lower bumper cover may result in the cover coming loose or detaching.",
+    "consequence": "A detached front bumper cover can become a road hazard, increasing the risk of a crash.",
+    "remedy": "Dealers will repair or replace the upper and lower front bumper covers as necessary, free of charge. Owner letters were mailed April 22, 2024. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 23TB12/23TA12.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V633000",
+    "date": "2020-10-14",
+    "component": "AIR BAGS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020 Highlander and Highlander hybrid vehicles. Incorrect seat trim covers on one or both of the front seats can prevent the seat-mounted side air bag from deploying properly.",
+    "consequence": "Improper deployment of the seat-mounted side air bag increases the risk of injury in the event of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will inspect the front seats and replace the seat trim covers as necessary, free of charge. The recall began December 11, 2020. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 20TB14 / 20TA14.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V162000",
+    "date": "2020-03-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2020 Highlander vehicles equipped with a 3.5 L, V6 (2GR-FKS) gasoline engine. Due to an Engine Control Unit (ECU) programming error, fuel may not be correctly supplied to the engine while using the stop and restart feature.",
+    "consequence": "Improper fuel supply programming can result in a vehicle stall, increasing the risk of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will reprogram the ECU, free of charge. The recall began May 15, 2020. Owners may contact Toyota customer service at 1-888-270-9371. Toyota's number for this recall is 20TA06.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 329,
+  "crashes": 17,
+  "fires": 0,
+  "injuries": 21,
+  "deaths": 0,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 131,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 40,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 9,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 32,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 30,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 19,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15108,
+    "description": "2020 Toyota HIGHLANDER SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.4
+   },
+   {
+    "vehicleId": 15106,
+    "description": "2020 Toyota HIGHLANDER SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:18.741Z"
+}

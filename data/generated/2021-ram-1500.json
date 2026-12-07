@@ -1,0 +1,269 @@
+{
+ "make": "Ram",
+ "model": "1500",
+ "year": 2021,
+ "nhtsaModel": "1500",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V495000",
+    "date": "2026-07-30",
+    "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2026 Ram 1500 vehicles. The second-row center and left-side seat belt buckle anchors may have been improperly installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+    "consequence": "An improperly installed seat belt buckle anchor may fail to properly restrain occupants, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and attach the seat belt buckle anchor to the body structure as necessary, free of charge. Owner notification letters are expected to be mailed August 18, 2026. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 67D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on August 6, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V765000",
+    "date": "2025-11-06",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2022 Ram 1500, Ram 2500, Ram 3500, Ram 4500, and Ram 5500 vehicles. The steering column control module may cause the driver's side air bag not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A driver's side air bag that does not deploy as intended increases the risk of injury in a crash.",
+    "remedy": "Dealers will replace the steering column control module, free of charge. Owner notification letters were mailed beginning December 11, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 14C. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov beginning November 13, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V298000",
+    "date": "2025-05-08",
+    "component": "AIR BAGS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2024 Ram 1500 vehicles. The driver's side air bag may not be connected properly, which can cause the air bag not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A driver's side air bag that does not deploy as intended increases the risk of injury in a crash.",
+    "remedy": "Dealers secured the connectors for the air bag, free of charge. All vehicles have been remedied. Owner notification letters were mailed May 27, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 08C.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V754000",
+    "date": "2024-10-10",
+    "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2023 Ram 1500 Classic vehicles equipped with heated trailer tow rearview mirrors. The mirror glass may detach from the driver's side heated trailer tow rearview mirror. As such these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "Detached mirror glass can reduce driver visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the mirror glass, free of charge. Owner notification letters were mailed December 5, 2024. Owners may contact FCA Customer Service at 1-800-853-1403. FCA's number for this recall is 86B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V653000",
+    "date": "2024-09-05",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019, 2021-2024 Ram 1500 vehicles. Due to a software malfunction, the anti-lock brake system (ABS) control module may disable the electronic stability control system. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, \"Electronic Stability Control Systems.\"",
+    "consequence": "Driving with a disabled electronic stability control system can increase the risk of a crash.",
+    "remedy": "Dealers will update the ABS control module software, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed October 10, 2024. Owner notification letters were mailed beginning September 26, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 85B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V265000",
+    "date": "2023-04-13",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021 Ram 1500 vehicles equipped with 5.7L eTorque engines. The powertrain control module software may cause an incorrect fuel mixture condition in the engine, and result in an engine stall.",
+    "consequence": "An engine stall can increase the risk of a crash.",
+    "remedy": "Dealers will update the Powertrain Control Module calibration software, free of charge. Owner notification letters were mailed April 27, 2023. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 37A.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V059000",
+    "date": "2023-02-09",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2023 Ram 1500 and 2023 Ram 2500 vehicles. The trailer reverse steering control module (TRSCM) may prevent the rearview image from displaying when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview image that does not display while in reverse decreases the driver's visibility of the rear view, increasing the risk of injury or crash.",
+    "remedy": "Dealers will update the TRSCM software, free of charge. Owner notification letters were mailed March 1, 2023. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 14A. This recall supersedes and expands previous recall numbers 21V-438 and 21V-918. FCA US Recall ID 63A is a vehicle population expansion of FCA US Recall ID 14A (NHTSA Recall ID 23V-059).",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V904000",
+    "date": "2022-12-08",
+    "component": "STRUCTURE:BODY:TAILGATE:HINGE AND ATTACHMENTS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2022 Ram 1500, 2500, and 3500 pickup trucks. The tailgate may not latch properly due to misaligned tailgate strikers, which could result in the tailgate opening while driving.",
+    "consequence": "An unintended tailgate opening while driving may result in a loss of unsecured cargo, possibly creating a road hazard and increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the tailgate striker alignment to the box latch and adjust, if necessary, free of charge. Owner notification letters were mailed December 22, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is ZB8.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V767000",
+    "date": "2022-10-13",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2022 Jeep Wrangler, Ram 1500, and 2021-2022 Jeep Gladiator vehicles equipped with 3.0L diesel engines. The high pressure fuel pump (HPFP) may fail, causing an engine stall.",
+    "consequence": "An engine stall can increase the risk of a crash.",
+    "remedy": "Dealers will replace the HPFP and inspect and replace additional fuel system components, as necessary, free of charge. Owner notification letters were mailed October 17, 2023. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is Z96.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V638000",
+    "date": "2022-08-25",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2021 Jeep Wrangler, RAM 1500 and 2021 Jeep Gladiator vehicles. A radio software error may prevent the rearview image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will update the radio software, free of charge. Owner notification letters were mailed October 6, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA, LLC's number for this recall is Z86.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V925000",
+    "date": "2021-11-24",
+    "component": "AIR BAGS:SIDE/WINDOW:CURTAIN",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2022 Ram 2500, Ram 3500, and 2021 Ram 1500 Classic pickup trucks. The side air bag inflatable curtain (SABIC) assemblies may have been manufactured with the incorrect amount of compressed gas, which can result in an improper air bag deployment.",
+    "consequence": "An air bag that deploys improperly can increase the risk of injury in a crash.",
+    "remedy": "Dealers will replace the SABIC assemblies, free of charge. Owner notification letters were mailed January 17, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is Y99.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V918000",
+    "date": "2021-11-23",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021 Ram 1500 pickup trucks. The Trailer Reverse Steering Control Module (TRSCM) may prevent the rearview image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will update the TRSCM software. Interim owner notification letters were mailed on January 19, 2022. Owner notification letters were mailed on February 22, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is Y80. This recall was superseded by 23V-059.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V698000",
+    "date": "2021-09-09",
+    "component": "TIRES:TEMPORARY/EMERGENCY SPARE TIRE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021 Ram 1500 vehicles. The incorrect-size spare tire may have been installed, which does not match the tire size and inflation pressure information on the tire placard. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection And Rims.\"",
+    "consequence": "A driver that relies on the incorrect spare tire inflation pressure on the tire placard label may inflate the spare tire incorrectly, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the spare tire assembly, free of charge. The owner notification letter was mailed on September 9, 2021. Owners may contact FCA US LLC customer service at 1-800-853-1403. FCA US LLC's number for this recall is Y62.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V438000",
+    "date": "2021-06-10",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021 Ram 1500 vehicles equipped with a trailer reverse steering module (TRSCM). The rearview camera image may not display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash or injury.",
+    "remedy": "Dealers will update the TRSCM software, free of charge. Owner notification letters were mailed June 24, 2021. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA, US, LLC's number for this recall is Y30. This recall was superseded by recall number 21V-918.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V037000",
+    "date": "2021-02-01",
+    "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2021 Ram 1500 Classic SLT trucks. Certain vehicles were built without the retaining clip that secures the master cylinder push rod to the brake pedal, which can cause the brake pedal to separate from the brake system.",
+    "consequence": "A separated brake pedal can result in the driver being unable to apply the service brakes, increasing the risk of a crash.",
+    "remedy": "Owners are advised to not drive their vehicles until they receive instructions on the inspection and repair, as necessary. FCA US will notify owners, and dealers will inspect and install the push rod clip, free of charge. The recall began February 9, 2021. Owners may contact FCA US customer service at 1-800-853-1403. FCA US number for this recall is Y04.",
+    "parkIt": true,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 703,
+  "crashes": 30,
+  "fires": 4,
+  "injuries": 23,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 281,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 204,
+    "crashes": 2,
+    "fires": 3,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 104,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 73,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 56,
+    "crashes": 6,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15507,
+    "description": "2021 Ram 1500 Crew PU/CC 4WD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 15506,
+    "description": "2021 Ram 1500 Quad PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 15484,
+    "description": "2021 Ram 1500 Crew PU/CC 2WD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 15483,
+    "description": "2021 Ram 1500 Quad PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:41.687Z"
+}

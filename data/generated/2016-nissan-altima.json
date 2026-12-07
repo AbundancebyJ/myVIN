@@ -1,0 +1,121 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2016,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V315000",
+    "date": "2020-05-28",
+    "component": "LATCHES/LOCKS/LINKAGES:HOOD:LATCH",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain model year 2013-2018 Nissan Altima vehicles. If the primary hood latch is inadvertently released, there is an increased likelihood that the secondary hood latch may corrode over time.",
+    "consequence": "Corrosion to the secondary latch may cause it to bind and remain in the unlatched position when the hood is closed. If the primary latch is inadvertently released again and the secondary latch is not engaged, the hood could unexpectedly open while driving, increasing the risk of a vehicle crash.",
+    "remedy": "Nissan will notify owners, and dealers will install a stronger release spring in the hood release lever, a warning label near the secondary hood latch, and an Owners Manual addendum card with instructions on how to lubricate and maintain the secondary hood latch mechanism, free of charge. Owner notification letters were mailed June 30, 2021. Owners may contact Nissan customer service at 1-800-867-7669. Note: Recall 16V-029 remains open for any unremedied 2013-2015 Altimas and this recall applies to all vehicles covered by 16V-029 even if those repairs have already been performed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V915000",
+    "date": "2018-12-19",
+    "component": "STRUCTURE:EMERGENCY:ESCAPE/EGRESS/EXIT",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2015-2017 Altima vehicles, previously remedied under recall number 17V-040. The door latch-lock cable may not have been routed properly in the rear door when the remedy was applied. As a result, the cable may interfere with the window regulator causing the rear passenger door to unlatch and inadvertently open without warning when the window is lowered.",
+    "consequence": "If the rear passenger door opens while the vehicle is moving, the rear passengers have an increased risk of injury.",
+    "remedy": "Nissan will notify owners, and dealers will secure the latch-lock cables in the correct position using the new remedy procedure, free of charge. The recall began February 5, 2019. Owners may contact Nissan customer service at 1-800-647-7669.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V040000",
+    "date": "2017-01-18",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2015-2017 Altima vehicles. The rear door latch/lock cable on the vehicles may have been improperly routed. As a result, lowering a rear window may inadvertently cause that door to unlatch and open.",
+    "consequence": "If the rear passenger doors inadvertently open while the vehicle is in motion, it may increase the risk of injury to the rear passengers.",
+    "remedy": "Nissan will notify owners, and dealers will correct the rear door latch/lock cable routing, free of charge. The recall began on February 16, 2017. Owners may contact Nissan customer service at 1-800-647-7261.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V244000",
+    "date": "2016-04-26",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain model year 2016-2017 Nissan Maxima, 2013-2016 Nissan Altima, NV200, LEAF, Sentra, and Pathfinder, 2014-2016 Nissan NV200 Taxi, Infiniti QX60, QX60 Hybrid, and Q50 Hybrid, 2014-2017 Nissan Rogue and Infiniti Q50, 2015-2016 Nissan Murano, Murano Hybrid, and Chevrolet City Express, 2014-2015 Nissan Pathfinder Hybrid, and 2013 Infiniti JX35 vehicles. In these vehicles, the front seat passenger Occupant Classification System (OCS) may incorrectly classify an adult passenger as a child or classify the seat as empty despite it being occupied. As a result, the passenger frontal air bag may be turned off and not deploy in the event of a crash.",
+    "consequence": "If the passenger frontal air bag does not deploy as intended in the event of a crash, the passenger is at an increased risk of injury.",
+    "remedy": "Nissan will notify their owners. Chevrolet City Express owners will be notified by General Motors. Dealers will reprogram the Air Bag Control Unit (ACU) and OCS Electronic Control Unit (ECU) in Altima, Maxima, Murano, Rogue, and Sentra vehicles, and replace the OCS ECU in LEAF, NV200, NV200 Taxi, Pathfinder, Infiniti Q50, JX35, and QX60 and Chevrolet City Express vehicles, free of charge. Interim notices were sent to owners on May 31, 2016. Owners will receive a second notice when remedy parts become available. Owners may contact Nissan customer service at 1-800-867-7669, Infiniti customer service at 1-888-833-3216 or Chevrolet customer service at 1-800-222-1020.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 558,
+  "crashes": 29,
+  "fires": 3,
+  "injuries": 32,
+  "deaths": 1,
+  "latestFiled": "2026-11-25",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 235,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 86,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 73,
+    "crashes": 12,
+    "fires": 1,
+    "injuries": 15,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 65,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 42,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 1
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10819,
+    "description": "2016 Nissan Altima 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.3
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:52.254Z"
+}

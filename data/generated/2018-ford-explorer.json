@@ -87,12 +87,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 736,
+  "total": 739,
   "crashes": 16,
   "fires": 7,
   "injuries": 12,
   "deaths": 0,
-  "latestFiled": "2026-11-19",
+  "latestFiled": "2026-11-30",
   "top": [
    {
     "component": "STRUCTURE",
@@ -104,7 +104,7 @@
    },
    {
     "component": "ENGINE",
-    "count": 95,
+    "count": 96,
     "crashes": 2,
     "fires": 2,
     "injuries": 4,
@@ -112,7 +112,7 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 58,
+    "count": 59,
     "crashes": 4,
     "fires": 2,
     "injuries": 2,
@@ -120,7 +120,7 @@
    },
    {
     "component": "POWER TRAIN",
-    "count": 51,
+    "count": 52,
     "crashes": 1,
     "fires": 0,
     "injuries": 0,
@@ -159,5 +159,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:39.847Z"
+ "fetchedAt": "2026-12-07T04:54:38.957Z"
 }

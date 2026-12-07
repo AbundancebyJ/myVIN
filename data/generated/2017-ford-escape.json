@@ -1,0 +1,130 @@
+{
+ "make": "Ford",
+ "model": "Escape",
+ "year": 2017,
+ "nhtsaModel": "Escape",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V374000",
+    "date": "2026-06-09",
+    "component": "VISIBILITY:POWER WINDOW DEVICES AND CONTROLS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2017 Escape vehicles previously repaired incorrectly under recall number 16V617. The power-operated windows may exert excessive force when encountering an object, before they automatically reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 118, \"Power-Operated Window Systems.\"",
+    "consequence": "A closing window that does not reverse direction as expected can pinch a driver or passenger before retracting, increasing the risk of injury.",
+    "remedy": "Dealers will update the power window operating system software, free of charge. Owner notification letters were mailed July 22, 2026. Owners may contact customer service at 1-866-436-7332. Ford's number for this recall is 26C29. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on July 6, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V011000",
+    "date": "2026-01-16",
+    "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Focus, 2013-2019 Escape, and 2015-2016 MKC vehicles equipped with a 2.0L engine. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+    "consequence": "An electrical short circuit can increase the risk of a fire.",
+    "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V413000",
+    "date": "2022-06-10",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2019 Escape, 2013-2018 C-Max, 2013-2016 Fusion, 2013-2021 Transit Connect, and 2015-2018 Edge vehicles. The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+    "consequence": "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction. Additionally, the vehicle may roll after the driver selects the 'Park' position. Either scenario increases the risk of a crash or injury.",
+    "remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge. Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022. Remedy parts are expected to be available in 4th Quarter 2022. Owner notification letters were mailed October 27, 2022. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S43.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V617000",
+    "date": "2016-08-24",
+    "component": "VISIBILITY:POWER WINDOW DEVICES AND CONTROLS",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2017 Ford Escape Titanium and SE vehicles manufactured October 5, 2015, to May 12, 2016. The settings for the closing-force of the power-operated windows may allow the windows to close on an object such as a body part and injure it before the windows auto-reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 118, \"Power-Operated Window Systems.\"",
+    "consequence": "If a window closes on a body part, it can increase the risk of injury.",
+    "remedy": "Ford has notified owners, and dealers will update the power window operating system software, free of charge. The recall began on September 6, 2016. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 16C12.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 2722,
+  "crashes": 39,
+  "fires": 15,
+  "injuries": 56,
+  "deaths": 0,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 1597,
+    "crashes": 7,
+    "fires": 10,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE AND ENGINE COOLING",
+    "count": 514,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 393,
+    "crashes": 5,
+    "fires": 3,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 156,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "WHEELS",
+    "count": 76,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11078,
+    "description": "2017 Ford Escape SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 11077,
+    "description": "2017 Ford Escape SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:45.332Z"
+}

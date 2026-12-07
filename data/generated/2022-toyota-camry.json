@@ -21,24 +21,24 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 68,
-  "crashes": 14,
+  "total": 70,
+  "crashes": 15,
   "fires": 1,
-  "injuries": 9,
+  "injuries": 12,
   "deaths": 0,
-  "latestFiled": "2026-11-19",
+  "latestFiled": "2026-11-26",
   "top": [
    {
     "component": "AIR BAGS",
-    "count": 11,
-    "crashes": 8,
+    "count": 12,
+    "crashes": 9,
     "fires": 0,
-    "injuries": 5,
+    "injuries": 8,
     "deaths": 0
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 10,
+    "count": 11,
     "crashes": 0,
     "fires": 0,
     "injuries": 0,
@@ -53,17 +53,17 @@
     "deaths": 0
    },
    {
-    "component": "FORWARD COLLISION AVOIDANCE",
-    "count": 7,
-    "crashes": 1,
+    "component": "SERVICE BRAKES",
+    "count": 8,
+    "crashes": 2,
     "fires": 0,
     "injuries": 1,
     "deaths": 0
    },
    {
-    "component": "SERVICE BRAKES",
+    "component": "FORWARD COLLISION AVOIDANCE",
     "count": 7,
-    "crashes": 2,
+    "crashes": 1,
     "fires": 0,
     "injuries": 1,
     "deaths": 0
@@ -93,5 +93,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:15.872Z"
+ "fetchedAt": "2026-12-07T04:54:19.774Z"
 }

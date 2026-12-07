@@ -65,16 +65,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 603,
+  "total": 605,
   "crashes": 57,
   "fires": 9,
   "injuries": 59,
   "deaths": 0,
-  "latestFiled": "2026-11-17",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "POWER TRAIN",
-    "count": 123,
+    "count": 124,
     "crashes": 6,
     "fires": 0,
     "injuries": 11,
@@ -106,7 +106,7 @@
    },
    {
     "component": "AIR BAGS",
-    "count": 72,
+    "count": 73,
     "crashes": 23,
     "fires": 0,
     "injuries": 24,
@@ -137,5 +137,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:23.144Z"
+ "fetchedAt": "2026-12-07T04:54:25.075Z"
 }

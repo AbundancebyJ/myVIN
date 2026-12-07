@@ -1,0 +1,99 @@
+{
+ "make": "Toyota",
+ "model": "Camry",
+ "year": 2016,
+ "nhtsaModel": "Camry",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "16V420000",
+    "date": "2016-06-09",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain model year 2016 Toyota Camry and Highlander, 2015-2016 Toyota Tundra, Scion FR-S, and tC vehicles. The Load Carrying Capacity Modification Label may not reflect the correct added weight of the installed accessories. As a result, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims for Passenger Cars.\"",
+    "consequence": "An incorrect label may lead an owner to overload the vehicle, increasing the risk of a crash.",
+    "remedy": "SET will notify owners, and provide a corrected label for placement over the inaccurate label, free of charge. The recall began on July 14, 2016. Owners may contact SET customer service at 1-866-405-4226.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V215000",
+    "date": "2016-04-14",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2016 Avalon and Camry vehicles manufactured November 30, 2015 to March 4, 2016. The occupant classification system (OCS) that activates or deactivates the front passenger seat air bag system may have been improperly calibrated. As a result, the front passenger air bag and the front passenger knee air bag may not deploy as intended in certain crash scenarios. As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard (FMVSS) number 208, \"Occupant Crash Protection.\"",
+    "consequence": "Air bags that do not deploy as intended during a crash increase the risk of injury.",
+    "remedy": "Toyota will notify owners, and dealers will recalibrate the OCS, free of charge. The recall began by May 13, 2016. Owners may contact Toyota customer service at 1-888-270-9371. Toyota's number for this recall is G0J.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 190,
+  "crashes": 41,
+  "fires": 2,
+  "injuries": 35,
+  "deaths": 0,
+  "latestFiled": "2026-11-26",
+  "top": [
+   {
+    "component": "AIR BAGS",
+    "count": 31,
+    "crashes": 24,
+    "fires": 0,
+    "injuries": 26,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 25,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 22,
+    "crashes": 7,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 21,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 20,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 7,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10106,
+    "description": "2016 Toyota Camry 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 11.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:50.301Z"
+}

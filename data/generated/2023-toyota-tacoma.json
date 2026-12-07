@@ -1,0 +1,148 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2023,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V040000",
+    "date": "2025-01-29",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 25TA02. Lexus' number for this recall is 25LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V152000",
+    "date": "2024-02-27",
+    "component": "POWER TRAIN:AXLE ASSEMBLY",
+    "summary": "Toyota Motor Engineering & Manufacturer (Toyota) is recalling certain 2022-2023 Tacoma vehicles. The axle shaft sub-assembly may separate from the axle housing due to debris causing improperly secured fasteners.",
+    "consequence": "Axle shaft separation can cause a loss of vehicle stability and brake performance, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the rear axle assembly, tighten the axle retaining nuts as necessary, and repair or replace any damaged components, free of charge. Owner notification letters were mailed April 17, 2024. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's numbers for this recall are 24TB05 and 24TA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V480000",
+    "date": "2023-07-12",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, 2023 Lexus RX350, RX350 Hybrid, RX500 Hybrid, 2023-2024 Lexus NX250, NX350, and NX350 Hybrid vehicles. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag that does not deploy as intended increases the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly, if necessary, free of charge. Owner notification letters were mailed September 8, 2023. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 23TA08. Lexus' number for this recall is 23LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V520000",
+    "date": "2022-07-21",
+    "component": "CHILD SEAT:VEHICLE LATCH ANCHOR",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2023 Tacoma vehicles. One or more of the individual welds in the upper child seat anchors may be insufficient. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage System.\"",
+    "consequence": "An insufficient weld may prevent the child seat from being anchored properly, allowing the seat to move during a sudden stop or crash, increasing the risk of injury.",
+    "remedy": "Dealers will inspect the upper child seat anchors and reweld the child seat anchors, as necessary. Owner notification letters are expected to be mailed September 02, 2022. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 22TB09/ 22TA09.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 57,
+  "crashes": 6,
+  "fires": 1,
+  "injuries": 5,
+  "deaths": 0,
+  "latestFiled": "2026-11-19",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 13,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 8,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 7,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18618,
+    "description": "2023 Toyota TACOMA PU/CC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 18617,
+    "description": "2023 Toyota TACOMA PU/CC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   },
+   {
+    "vehicleId": 18616,
+    "description": "2023 Toyota TACOMA PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 18615,
+    "description": "2023 Toyota TACOMA PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:15.402Z"
+}

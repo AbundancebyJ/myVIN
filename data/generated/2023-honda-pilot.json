@@ -1,0 +1,152 @@
+{
+ "make": "Honda",
+ "model": "Pilot",
+ "year": 2023,
+ "nhtsaModel": "Pilot",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V721000",
+    "date": "2026-10-29",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.",
+    "consequence": "A loss of power steering assist can increase the risk of a crash or injury.",
+    "remedy": "Dealers will reprogram the EPS control unit, free of charge. Owner notification letters are expected to be mailed December 14, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's numbers for this recall are KQB and TQA. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 11, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V391000",
+    "date": "2025-06-13",
+    "component": "SERVICE BRAKES, HYDRAULIC:PEDALS AND LINKAGES",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2023-2025 Acura MDX, and 2023-2025 Honda Pilot vehicles. The brake pedal pivot pin was not secured properly, which can cause the pedal to shift out of position. As such, these vehicles fail to comply with Federal Motor Vehicle Safety Standard numbers 108, \"Lamps, Reflective Devices, and Associated Equipment\" and 135, \"Light Vehicle Brake Systems.\"",
+    "consequence": "A brake pedal that shifts out of position can prevent the driver from applying the brakes as intended, increasing the risk of a crash or injury.",
+    "remedy": "Dealers will inspect and replace the brake pedal assembly as necessary, free of charge. Owner notification letters were mailed July 29, 2025. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are FLX and XLY.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V031000",
+    "date": "2025-01-24",
+    "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2022-2025 Acura MDX Type-S, 2023-2025 Honda Pilot, and 2021-2025 Acura TLX Type-S vehicles. A software error in the fuel injection electronic control unit (FI-ECU) may cause an engine stall or a loss of power.",
+    "consequence": "An engine stall or loss of power can increase the risk of a crash or injury.",
+    "remedy": "Dealers will reprogram the FI-ECU software, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are EL1 and AL0.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V900000",
+    "date": "2024-11-28",
+    "component": "FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:FILLER PIPE AND CAP",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Passport and 2023-2025 Pilot vehicles. The fuel filler neck tube and fuel filler pipe may separate, allowing fuel to leak.",
+    "consequence": "A fuel leak in the presence of an ignition source increases the risk of a fire.",
+    "remedy": "Dealers will inspect and repair the fuel filler neck tube and pipe as necessary, free of charge. Owner notification letters were mailed January 7, 2025. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is OKM.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V859000",
+    "date": "2024-11-15",
+    "component": "SEATS:CRITICAL FASTENERS",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, Civic Sedan, Civic Hatchback, Pilot, and 2024 HR-V, Acura Integra and Acura Integra Type S vehicles. The driver's seat cushion frame may not have been tightened properly, which can result in an unsecured seat. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+    "consequence": "An unsecured driver's seat may not adequately restrain the driver during a crash, increasing the risk of injury.",
+    "remedy": "Dealers will replace the driver's seat cushion frame, free of charge. Owner notification letters were mailed January 6, 2025. Owners may contact Honda customer service at 1-888-234-2138.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V735000",
+    "date": "2023-11-02",
+    "component": "STEERING:RACK AND PINION:RACK",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Pilot vehicles. Due to a manufacturing error, the gear box assembly may contain a loose ball bearing, which can result in a loss of steering control or steering lock-up.",
+    "consequence": "A loss of steering control or steering lock-up can increase the risk of a crash.",
+    "remedy": "Dealers will replace the electric power steering rack, free of charge. Owner notification letters were mailed December 18, 2023. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is FFX.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 162,
+  "crashes": 3,
+  "fires": 1,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "SEAT BELTS",
+    "count": 41,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 31,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 20,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 19,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 18,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18934,
+    "description": "2023 Honda PILOT SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.3
+   },
+   {
+    "vehicleId": 18933,
+    "description": "2023 Honda PILOT SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:35.662Z"
+}

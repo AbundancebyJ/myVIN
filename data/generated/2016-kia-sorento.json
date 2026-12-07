@@ -1,0 +1,174 @@
+{
+ "make": "Kia",
+ "model": "Sorento",
+ "year": 2016,
+ "nhtsaModel": "Sorento",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "22V703000",
+    "date": "2022-09-19",
+    "component": "TRAILER HITCHES",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2016-2022 Sorento, 2021-2022 Sorento Hybrid (HEV), 2022-2023 Sorento Plug-In Hybrid (PHEV), and 2017-2022 Sportage vehicles equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Kia dealership. Debris and moisture accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+    "consequence": "A fire while parked or driving can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will inspect the vehicle, and, as necessary, replace the fuse and/or tow hitch harness module, free of charge. Owner notification letters were mailed August 11, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC249.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V612000",
+    "date": "2022-08-10",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:LEVER AND LINKAGE:COLUMN SHIFT",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2016 Sedona and Sorento vehicles. The vehicles may have been manufactured with faulty automatic transmission shift lever assembly components, preventing the shift lever from locking, which can allow the vehicle to rollaway.",
+    "consequence": "A vehicle rollaway increases the risk of a crash and injury.",
+    "remedy": "Dealers will inspect and replace the automatic transmission shift lever assembly components, as necessary, free of charge. Owner notification letters were mailed October 7, 2022. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC246.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V907000",
+    "date": "2018-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+    "summary": "Kia Motors America (Kia) is recalling certain 2011-2017 Optima, 2012-2017 Sorento and 2011-2018 Sportage vehicles that previously received an engine replacement under recall number 17V-224, warranty, or the Knock Sensor Detection System (KSDS) Product Improvement Campaign. The high pressure fuel pipe that connects to the fuel pump outlet may have been damaged, misaligned or improperly torqued during the engine replacement procedure, possibly causing a fuel leak.",
+    "consequence": "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+    "remedy": "Kia has notified owners, and dealers will inspect and replace the fuel pipe, as necessary, free of charge. The recall began January 17, 2019. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC172.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V862000",
+    "date": "2016-11-30",
+    "component": "TRAILER HITCHES",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016-2017 Sorento vehicles manufactured October 27, 2014, to August 25, 2016, and 2017 Sportage vehicles manufactured December 10, 2015, to August 26, 2016. The affected vehicles are equipped with an accessory trailer hitch wiring harness that, due to a malfunction of the tow hitch module, may result in the trailer brake lights being constantly illuminated. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "If the trailer brake lights stay illuminated while being used, other drivers may be confused, increasing the risk of a crash.",
+    "remedy": "Kia will notify owners, and dealers will replace the trailer tow hitch harness, free of charge. The recall began January 18, 2017. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC142.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V770000",
+    "date": "2016-10-24",
+    "component": "SEATS",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016 Kia Sorento vehicles manufactured March 3, 2016 to March 21, 2016. The driver's seatback frame may have been produced with inadequate weld joints and, as a result, the seatback may not function as designed in the event of a rear-end collision.",
+    "consequence": "In the event of a crash, the driver seatback frame could break and fail to restrain a seat occupant, increasing the risk of injury.",
+    "remedy": "Kia will notify owners, and dealers will inspect the welds and replace the driver seatback frame, as necessary, free of charge. The recall began on December 9, 2016. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC140.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V480000",
+    "date": "2016-06-29",
+    "component": "SUSPENSION:REAR",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016 Sorento vehicles. A component of the rear suspension may not be properly welded.",
+    "consequence": "The improper weld may break, affecting the rear suspension alignment, thereby increasing the risk of a crash.",
+    "remedy": "Kia will notify owners, and dealers will inspect the welds at the rear suspension cross-member, replacing the rear cross-member assembly, as necessary, free of charge. The recall began July 27, 2016. Owners may contact Kia Customer Service Department at 1-800-333-4542. Kia's number for this recall is SC137.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V446000",
+    "date": "2015-07-14",
+    "component": "SEAT BELTS:FRONT:BUCKLE ASSEMBLY",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016 Kia Sorento vehicles manufactured October 23, 2014, to December 10, 2014. The affected vehicles have a front passenger seat belt whose buckle latch assembly may prevent the front passenger from fastening the seat belt.",
+    "consequence": "If the front passenger seat belt cannot be latched, an occupant sitting in the front passenger seat has an increased risk of injury in the event of a crash.",
+    "remedy": "Kia will notify owners, and dealers will replace the front passenger seat belt buckle cover, free of charge. The recall began on August 18, 2015. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC123.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V089000",
+    "date": "2015-02-13",
+    "component": "VEHICLE SPEED CONTROL:ACCELERATOR PEDAL",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016 Sorento vehicles manufactured October 27, 2014, to January 29, 2015. Due to an improperly soldered component in the accelerator pedal assembly, the driver may not be able to accelerate the vehicle.",
+    "consequence": "If the vehicle is unable to be accelerated, there is an increased risk of a crash.",
+    "remedy": "Kia will notify owners, and dealers will replace the accelerator assembly, free of charge. The recall began on February 19, 2015. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC115.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1270,
+  "crashes": 29,
+  "fires": 50,
+  "injuries": 19,
+  "deaths": 0,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 702,
+    "crashes": 4,
+    "fires": 33,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 127,
+    "crashes": 6,
+    "fires": 4,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 113,
+    "crashes": 2,
+    "fires": 4,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 109,
+    "crashes": 3,
+    "fires": 8,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 82,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10023,
+    "description": "2016 Kia Sorento SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15
+   },
+   {
+    "vehicleId": 10022,
+    "description": "2016 Kia Sorento SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:53.958Z"
+}

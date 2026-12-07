@@ -1,0 +1,103 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2021,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "nodata",
+  "items": []
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 81,
+  "crashes": 9,
+  "fires": 0,
+  "injuries": 15,
+  "deaths": 1,
+  "latestFiled": "2026-10-09",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 14,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 12,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 12,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 9,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15856,
+    "description": "2021 Toyota TACOMA PU/CC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 15855,
+    "description": "2021 Toyota TACOMA PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 15834,
+    "description": "2021 Toyota TACOMA PU/CC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   },
+   {
+    "vehicleId": 15833,
+    "description": "2021 Toyota TACOMA PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:14.801Z"
+}

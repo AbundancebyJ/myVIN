@@ -1,0 +1,130 @@
+{
+ "make": "Ford",
+ "model": "Escape",
+ "year": 2018,
+ "nhtsaModel": "Escape",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V011000",
+    "date": "2026-01-16",
+    "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Focus, 2013-2019 Escape, and 2015-2016 MKC vehicles equipped with a 2.0L engine. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+    "consequence": "An electrical short circuit can increase the risk of a fire.",
+    "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V413000",
+    "date": "2022-06-10",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2019 Escape, 2013-2018 C-Max, 2013-2016 Fusion, 2013-2021 Transit Connect, and 2015-2018 Edge vehicles. The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+    "consequence": "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction. Additionally, the vehicle may roll after the driver selects the 'Park' position. Either scenario increases the risk of a crash or injury.",
+    "remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge. Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022. Remedy parts are expected to be available in 4th Quarter 2022. Owner notification letters were mailed October 27, 2022. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S43.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V104000",
+    "date": "2018-02-12",
+    "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:HOSES, LINES/PIPING, AND FITTINGS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2018 Ford Escape and Lincoln MKC vehicles. These vehicles may be equipped with incorrect front brake hoses that may chafe against other components, possibly resulting in a brake fluid leak.",
+    "consequence": "A brake fluid leak may lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",
+    "remedy": "Ford will notify owners, and dealers will inspect the brake hoses, replacing any that are incorrect, free of charge. The recall is expected to begin March 2018. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 18S04.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V803000",
+    "date": "2017-12-18",
+    "component": "AIR BAGS:SIDE/WINDOW",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2018 Ford Escape vehicles. The side curtain air bags on these vehicles have a component that may detach during deployment of the inflatable curtain air bag.",
+    "consequence": "If the component detaches during deployment, it may enter the passenger compartment and be a projectile within the vehicle cabin, increasing the risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will replace the driver and passenger side curtain air bags, as necessary, free of charge. The recall is expected to begin January 2018. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 17S44.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1836,
+  "crashes": 26,
+  "fires": 6,
+  "injuries": 30,
+  "deaths": 0,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 1183,
+    "crashes": 5,
+    "fires": 5,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE AND ENGINE COOLING",
+    "count": 345,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 279,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 57,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 47,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 4,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 12116,
+    "description": "2018 Ford Escape SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   },
+   {
+    "vehicleId": 12115,
+    "description": "2018 Ford Escape SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:40.819Z"
+}

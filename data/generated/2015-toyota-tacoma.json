@@ -1,0 +1,148 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2015,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "17V425000",
+    "date": "2017-07-03",
+    "component": "STRUCTURE:BODY:HOOD:HINGE AND ATTACHMENTS",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain 2011-2016 Toyota Tacoma and 4Runner vehicles equipped with accessory hood scoops installed by SET or SET dealers. The adhesive attaching the hood scoop may weaken, allowing the hood scoop to detach from the vehicle.",
+    "consequence": "If the hood scoop detaches, it may become a road hazard, increasing the risk of a crash.",
+    "remedy": "SET will notify owners, and dealers will mechanically fasten the scoop to the hood, free of charge. The recall began on September 1, 2017. Owners may contact SET customer service at 1-954-429-2000. SET's number for this recall is SET17B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V099000",
+    "date": "2015-02-23",
+    "component": "TIRES",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2015 Tacoma pickup trucks manufactured August 7, 2014, to December 22, 2014. The affected vehicles may have had their tires and wheels changed to TRD PRO accessory tires and wheels, causing the inflation information on the tire placard to be incorrect which may result in the tire being improperly inflated. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) No. 110, \"Tire Selection and Rims and Motor Home/Recreation Vehicle Trailer Load Carrying Capacity Information for Motor Vehicles with a GVWR of 4,536 kilograms (10,000 pounds) or less.\"",
+    "consequence": "Improperly inflated tires may increase the risk of a vehicle crash.",
+    "remedy": "Toyota will notify owners, and dealers will send a revised tire placard with correct tire size and inflation information to owners, free of charge. The recall began March 13, 2015. Owners may contact Toyota customer service at 1-800-331-4331.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "14V828000",
+    "date": "2014-12-30",
+    "component": "EQUIPMENT",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain model year 2014-2015 Toyota 4Runner, Tacoma, FJ Cruiser, Land Cruiser, RAV4, Scion FRS, and XB vehicles. The affected vehicles may have accessories installed by SET, such as running boards or other items, that were incorrectly installed. The accessory attaching fasteners were not tightened with the proper torque, possibly causing the accessory to detach from the vehicle.",
+    "consequence": "Accessories that detach from a vehicle may result in a vehicle crash and/or personal injury.",
+    "remedy": "SET will notify owners, and dealers will inspect and tighten the affected bolts, free of charge. The recall began February 23, 2015. Owners may contact SET customer service at 1-866-405-4226. SET's number for this recall is SET-14B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "14V663000",
+    "date": "2014-10-22",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Gulf States Toyota, Inc. (Gulf States) is recalling certain model year 2015 Toyota Tacoma vehicles manufactured September 2, 2014, to October 15, 2014. The affected vehicles may contain an incorrect Load Carrying Capacity Modification Label. As a result, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard No. 110, \"Tire Selection and Rims for Passenger Cars.\"",
+    "consequence": "An incorrect label may result in the vehicle being overloaded, increasing the risk of a crash.",
+    "remedy": "Gulf States has notified owners, and dealers will install an accurate label, free of charge. The recall began December 1, 2014. Owners may contact Gulf States customer service at 1-800-444-1074.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 103,
+  "crashes": 15,
+  "fires": 2,
+  "injuries": 11,
+  "deaths": 0,
+  "latestFiled": "2026-11-16",
+  "top": [
+   {
+    "component": "STRUCTURE",
+    "count": 15,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 12,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 11,
+    "crashes": 7,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 11,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 9,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9790,
+    "description": "2015 Toyota Tacoma PU/CC 4WD",
+    "overall": 4,
+    "frontal": 3,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 9789,
+    "description": "2015 Toyota Tacoma PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 9788,
+    "description": "2015 Toyota Tacoma PU/CC 2WD",
+    "overall": 4,
+    "frontal": 3,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   },
+   {
+    "vehicleId": 9787,
+    "description": "2015 Toyota Tacoma PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 14.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:12.639Z"
+}

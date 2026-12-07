@@ -1,0 +1,108 @@
+{
+ "make": "Honda",
+ "model": "CR-V",
+ "year": 2024,
+ "nhtsaModel": "CR-V",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V744000",
+    "date": "2024-10-04",
+    "component": "STEERING",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2025 Acura Integra, Civic Type R, CR-V Hybrid, CR-V, HR-V, 2022-2025 Civic, Civic Hatchback, 2024-2025 Acura Integra Type S, 2025 CR-V Fuel Cell EV, Civic Hybrid, and Civic Hatchback Hybrid vehicles. The steering gearbox assembly may have been manufactured incorrectly, which can cause excessive internal friction and lead to difficulty steering the vehicle.",
+    "consequence": "Difficulty steering can increase the risk of a crash.",
+    "remedy": "Dealers will replace the worm gear spring and redistribute or add grease as necessary, free of charge. Owner notification letters were mailed November 18, 2024. Owners may contact Honda Customer Service at 1-888-234-2138. Honda's numbers for this recall are SJS, MJU, QJT and VJV.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V508000",
+    "date": "2024-07-02",
+    "component": "TIRES:MARKINGS",
+    "summary": "Honda (America Honda Motor Co.) is recalling certain 2024 CR-V vehicles. The tire identification number (TIN) is missing the four-digit date code. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 139, \"New Pneumatic Radial Tires for Light Vehicles.\"",
+    "consequence": "An owner whose TIN information is missing may not recognize that their vehicle is involved in a safety recall and continue to drive on recalled tires, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the tires as necessary, free of charge. Owner notification letters were mailed August 27, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is BIS.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 407,
+  "crashes": 28,
+  "fires": 2,
+  "injuries": 17,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 128,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 52,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 50,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 38,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 27,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19599,
+    "description": "2024 Honda CR-V SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   },
+   {
+    "vehicleId": 19598,
+    "description": "2024 Honda CR-V SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:38.513Z"
+}

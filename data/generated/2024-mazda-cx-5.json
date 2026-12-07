@@ -1,0 +1,76 @@
+{
+ "make": "Mazda",
+ "model": "CX-5",
+ "year": 2024,
+ "nhtsaModel": "CX-5",
+ "recalls": {
+  "status": "nodata",
+  "items": []
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 47,
+  "crashes": 4,
+  "fires": 1,
+  "injuries": 2,
+  "deaths": 0,
+  "latestFiled": "2026-10-28",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 7,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 7,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 6,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SEATS",
+    "count": 5,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 5,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19375,
+    "description": "2024 Mazda CX-5 SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:49.850Z"
+}

@@ -43,16 +43,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 273,
+  "total": 278,
   "crashes": 5,
   "fires": 1,
   "injuries": 7,
   "deaths": 0,
-  "latestFiled": "2026-11-18",
+  "latestFiled": "2026-12-02",
   "top": [
    {
     "component": "STEERING",
-    "count": 145,
+    "count": 147,
     "crashes": 1,
     "fires": 0,
     "injuries": 0,
@@ -76,7 +76,7 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 16,
+    "count": 17,
     "crashes": 0,
     "fires": 1,
     "injuries": 1,
@@ -115,5 +115,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:54:53.779Z"
+ "fetchedAt": "2026-12-07T04:54:02.140Z"
 }

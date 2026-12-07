@@ -1,0 +1,148 @@
+{
+ "make": "Hyundai",
+ "model": "Tucson",
+ "year": 2024,
+ "nhtsaModel": "Tucson",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V893000",
+    "date": "2025-12-19",
+    "component": "TRAILER HITCHES",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2022-2024 Tucson vehicles equipped with an optional Mobis tow hitch wiring harness. The wiring harness may have been installed incorrectly, allowing water into the control module. Moisture accumulation may cause the trailer lighting to fail or an electrical short circuit.",
+    "consequence": "Nonfunctioning trailer lights can increase the risk of a crash. A short circuit can increase the risk of a fire.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will remove the trailer wiring harness and install a dust cap over the wiring receptacle, free of charge. Owner notification letters were mailed May 11, 2026. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 290. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on December 20, 2025.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V412000",
+    "date": "2024-06-05",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2024 Tucson and Santa Cruz vehicles. The circuit board in the motor-driven power steering assembly may short circuit, resulting in a loss of power steering assist.",
+    "consequence": "A loss of power steering assist can increase the risk of a crash.",
+    "remedy": "Dealers will replace the motor-driven power steering electric power pack, free of charge. Owner notification letters were mailed July 11, 2024. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 261.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V556000",
+    "date": "2023-08-04",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2024 Tucson vehicles. The tire and loading information label may incorrectly indicate information about a spare tire. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A label that incorrectly states spare tire pressure when there is no spare tire on-board may cause confusion during an emergency tire replacement, increasing the risk of a crash or injury.",
+    "remedy": "Dealers will inspect and replace the tire and loading information label, as necessary, free of charge. Owner notification letters were mailed September 5, 2023. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 247.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V526000",
+    "date": "2023-07-27",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:FLUID/LUBRICANT:PUMP",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2023-2024 Palisade Tucson, 2023 Sonata, Elantra, and Kona vehicles. The electronic controller for the Idle Stop & Go oil pump assembly may contain damaged electrical components that can cause the pump controller to overheat.",
+    "consequence": "An electric oil pump assembly that overheats increases the risk of a vehicle fire.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will inspect and replace the electric oil pump controller, as necessary, free of charge. Owner notification letters were mailed starting September 7, 2023. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 246.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 105,
+  "crashes": 13,
+  "fires": 0,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 24,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 21,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 17,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 15,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 11,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 20788,
+    "description": "2024 Hyundai Tucson SUV Later Release AWD",
+    "overall": null,
+    "frontal": 5,
+    "side": null,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 20787,
+    "description": "2024 Hyundai Tucson SUV Later Release FWD",
+    "overall": null,
+    "frontal": 5,
+    "side": null,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   },
+   {
+    "vehicleId": 19533,
+    "description": "2024 Hyundai Tucson SUV Early Release AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 19532,
+    "description": "2024 Hyundai Tucson SUV Early Release FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:13.582Z"
+}

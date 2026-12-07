@@ -1,0 +1,97 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2024,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V882000",
+    "date": "2023-12-21",
+    "component": "STEERING:RACK AND PINION",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024 Altima vehicles. The bolts connecting the electronic power steering unit to the steering rack may loosen, resulting in a loss of steering control or steering lock-up.",
+    "consequence": "A loss of steering control or steering lock-up can increase the risk of a crash.",
+    "remedy": "Dealers will replace the steering gear assembly, free of charge. Owner notification letters were mailed February 9, 2024. Owners may contact Nissan customer service at 1-800-867-7669. Nissan's number for this recall is PC997.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 44,
+  "crashes": 7,
+  "fires": 1,
+  "injuries": 6,
+  "deaths": 0,
+  "latestFiled": "2026-11-02",
+  "top": [
+   {
+    "component": "SERVICE BRAKES",
+    "count": 6,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 5,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 5,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 5,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 5,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19561,
+    "description": "2024 Nissan Altima 4 DR AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   },
+   {
+    "vehicleId": 19560,
+    "description": "2024 Nissan Altima 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:59.903Z"
+}

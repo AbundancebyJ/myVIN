@@ -1,0 +1,176 @@
+{
+ "make": "Jeep",
+ "model": "Wrangler",
+ "year": 2019,
+ "nhtsaModel": "Wrangler",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V676000",
+    "date": "2024-09-12",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2024 Jeep Wrangler vehicles. The wiring harness for the rearview camera and the center brake light may short circuit, which can disable the rearview camera image and center brake light. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 111, \"Rear Visibility\" and 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "A rearview camera image that does not display decreases the driver's visibility, increasing the risk of a crash. Additionally, a center brake light that fails to illuminate can fail to indicate to other drivers that the vehicle is slowing down, increasing the risk of a crash.",
+    "remedy": "Dealers replaced the harness for the center brake light and rearview camera and/or the spare tire carrier/harness assembly, as necessary, free of charge. All vehicles were repaired by January 15, 2024. Owner notification letters were mailed September 26, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 77B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V652000",
+    "date": "2024-09-05",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2024 Jeep Gladiator and 2018-2024 Jeep Wrangler vehicles. The instrument panel cluster may experience an internal short circuit and fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 101, \"Controls and Displays.\"",
+    "consequence": "An instrument panel that fails to display critical safety information, such as the speedometer or warning lights, can increase the risk of a crash.",
+    "remedy": "Dealers will replace the instrument panel cluster, free of charge. Owner notification letters were mailed between October 3, 2024, and January 23, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is 30B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V116000",
+    "date": "2023-02-23",
+    "component": "POWER TRAIN:CLUTCH ASSEMBLY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2023 Jeep Wrangler, and 2020-2023 Jeep Gladiator vehicles equipped with manual transmissions. The clutch pressure plate may overheat and fracture.",
+    "consequence": "Overheated clutch components may increase the risk of a fire. Additionally, damage to other nearby components can result in debris falling onto the road or a loss of drive, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the clutch assembly and update the software, free of charge. Owner notification letters were mailed from November 16, 2023 through July 25, 2024. Owners may contact (FCA US, LLC) customer service at 1-800-853-1403. FCA US LLC's number for this recall is 19A. This recall expands and replaces previous recall 21V-028. Vehicles previously repaired under recall 21V-028 will need to have the new remedy completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V028000",
+    "date": "2021-01-28",
+    "component": "POWER TRAIN:CLUTCH ASSEMBLY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2021 Jeep Wrangler and 2020-2021 Jeep Gladiator vehicles equipped with manual transmissions. The clutch pressure plate may overheat and fracture.",
+    "consequence": "Overheated clutch components may increase the risk of a fire. Additionally, damage to other nearby components can result in debris falling onto the road or a loss of drive, increasing the risk of a crash.",
+    "remedy": "FCA US LLC will notify owners, and dealers will add software to reduce engine torque capability when clutch assembly temperatures rise to a level that may damage the inner pressure plate, free of charge.\" FCA has ordered a stop sale for the affected vehicles as of February 25, 2021. Owner notification letters were mailed on March 4, 2021.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V580000",
+    "date": "2020-09-24",
+    "component": "SEAT BELTS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019 Jeep Wrangler and Ram 2500, 2019-2020 Ram 1500 and 2020 Jeep Gladiator vehicles. In the event of a crash, a front seat belt retractor may not properly slow the occupant's forward movement after locking.",
+    "consequence": "In the event of a crash, if the front seat belts fail to lock, there is an increased risk of injury.",
+    "remedy": "Chrysler will notify owners, and dealers will replace the front seat belt retractors, free of charge. The recall began November 12, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W67.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V191000",
+    "date": "2020-09-10",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2020 Jeep Gladiator and Jeep Cherokee, 2019-2020 Ram 1500 Pickup, Ram 2500 Pickup, Ram 3500 Pickup, Chrysler Pacifica, Dodge Durango, Jeep Grand Cherokee, Jeep Wrangler, and Jeep Renegade and 2019 Dodge Challenger vehicles equipped with 8.4\" or 12\" radio displays. A software error can cause the rearview camera image to remain displayed after the vehicle has been shifted out of reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rearview Mirrors.\"",
+    "consequence": "The lingering rearview image can distract the driver, increasing the risk of a crash.",
+    "remedy": "Chrysler has notified owners, and dealers will update the radio display software, free of charge. Optionally, owners can choose to remotely update their software via an Over-The-Air (OTA) update available as of May 1, 2020. The recall began April 27, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W30-W37.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "20V124000",
+    "date": "2020-03-03",
+    "component": "POWER TRAIN:CLUTCH ASSEMBLY",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2018-2020 Jeep Wrangler and 2020 Gladiator vehicles equipped with manual transmissions. The clutch pressure plate may overheat and fracture.",
+    "consequence": "The overheated clutch components may increase the risk of a fire. Additionally, damage to other nearby components can result in debris falling onto the road or a loss of drive, increasing the risk of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will reroute a wire harness and inspect the clutch system, and replace components as needed. The recall began April 30, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W12.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V201000",
+    "date": "2019-03-14",
+    "component": "STEERING",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019 Jeep Wrangler and 2019 Ram 1500 vehicles. These vehicles have improperly machined steering column stub shafts that may break, possibly causing the steering wheel to detach from the steering column.",
+    "consequence": "If the steering wheel detaches from the steering column, the driver may lose control of the vehicle, increasing the risk of crash.",
+    "remedy": "Chrysler will notify owners, and dealers will inspect the steering column, replacing it, as necessary, free of charge. The recall began April 5, 2019. Owners may contact FCA US customer service at 1-800-853-1403. Chrysler's number for this recall is V29.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V675000",
+    "date": "2018-09-28",
+    "component": "STRUCTURE:FRAME AND MEMBERS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2018-2019 Jeep Wrangler vehicles. The front track bar brackets may be improperly welded, which can cause the bracket to separate from the frame, reducing steering capability.",
+    "consequence": "An unexpected reduction in steering ability, can increase the risk of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will inspect and repair the track bar bracket welds, as necessary, free of charge. The recall is expected to begin November 17, 2018. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is UA5.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 753,
+  "crashes": 10,
+  "fires": 11,
+  "injuries": 8,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 450,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 154,
+    "crashes": 3,
+    "fires": 3,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "SUSPENSION",
+    "count": 134,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 81,
+    "crashes": 1,
+    "fires": 6,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 46,
+    "crashes": 1,
+    "fires": 7,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 13570,
+    "description": "2019 Jeep Wrangler 2 DR 4WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:29.683Z"
+}

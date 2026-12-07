@@ -1,0 +1,141 @@
+{
+ "make": "Hyundai",
+ "model": "Tucson",
+ "year": 2016,
+ "nhtsaModel": "Tucson",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V543000",
+    "date": "2020-09-04",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Hyundai Motor America (Hyundai) recalled certain 2019-2021 Tucson vehicles on September 4, 2020. On December 30, 2020, Hyundai expanded the recall population, and added certain 2016-2018 Tucson vehicles. The Anti-lock Brake Hydraulic Electronic Control Unit (HECU) could corrode internally and cause an electrical short, possibly resulting in an engine compartment fire.",
+    "consequence": "An engine compartment fire can increase the risk of injury or crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the HECU fuse. For 2019-2021 model years, the Electronic Stability Control (ESC) software will also be updated. Recall repairs will be performed free of charge. Owners are advised to park outside and away from structures as a precaution until the recall repair is complete. The recall began November 2, 2020. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 195.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V842000",
+    "date": "2016-11-21",
+    "component": "ELECTRICAL SYSTEM:WIRING",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain model year 2016-2017 Tucson vehicles manufactured May 19, 2015, to November 14, 2016, and 2017 Santa Fe vehicles manufactured November 28, 2015, to November 14, 2016. The affected vehicles may be equipped with an accessory trailer hitch wiring harness that, due to a malfunction of the tow hitch module, may result, in the trailer brake lights being constantly illuminated. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "If the trailer brake lights stay illuminated while being used, other drivers may be confused, increasing the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the affected accessory trailer hitch wiring harnesses, free of charge. The recall is expected to begin January 13, 2017. Owners may contact Hyundai customer service at 1-800-633-5151. Hyundai's number for this recall is 153.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V628000",
+    "date": "2016-08-30",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "summary": "Hyundai Motor Company (Hyundai) is recalling certain model year 2016 Tucson vehicles manufactured May 20, 2015 through May 31, 2016 and equipped with a 7-speed EcoShift Dual Clutch Transmission. Certain driving conditions and high temperatures may cause the vehicle to not move if the accelerator pedal is pressed and released repeatedly.",
+    "consequence": "Inability to move the vehicle while in traffic may increase the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will update the Transmission Control Module software, free of charge. The recall is expected to begin on October 28, 2016. Owners may contact Hyundai customer service at 1-855-671-3059. Hyundai's number for this recall is 149.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V348000",
+    "date": "2016-05-24",
+    "component": "LATCHES/LOCKS/LINKAGES:HOOD:LATCH",
+    "summary": "Hyundai Motor Company (Hyundai) is recalling certain model year 2016 Tucson vehicles manufactured May 19, 2015 to March 14, 2016. In the affected vehicles, if the primary hood latch has been released, and the vehicle is driven, the secondary hood latch may not hold adequately secure the hood to prevent it from opening while the vehicle is in motion.",
+    "consequence": "If the primary hood latch is inadvertently released and the secondary latch cannot secure the hood, the hood may unexpectedly open while driving, increasing the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the secondary hood latch, free of charge. The recall began on June 30, 2016. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 145.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V147000",
+    "date": "2016-03-10",
+    "component": "EXTERIOR LIGHTING:TAIL LIGHTS",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain model year 2016 Hyundai Tucson vehicles manufactured May 26, 2015 to January 15, 2016 and equipped with an accessory trailer hitch harness either included with the accessory trailer hitch or sold as a service part. In the affected vehicles, when the vehicle's engine is running and the brake lights are illuminated, if the turn signal is activated, the trailer turn signal lights will either turn off or remain continuously illuminated (not flash). As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard Number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "Failure to illuminate the trailer's turn signal lights would prevent the communication of the driver's intent, increasing the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will update the tow hitch harness, free of charge. The recall began on May 2, 2016. Owners may contact Hyundai customer service at 1-855-371-9640. Hyundai's number for this recall is 142.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1628,
+  "crashes": 14,
+  "fires": 26,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 518,
+    "crashes": 4,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 426,
+    "crashes": 2,
+    "fires": 17,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 227,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 217,
+    "crashes": 2,
+    "fires": 7,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "LATCHES/LOCKS/LINKAGES",
+    "count": 158,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10702,
+    "description": "2016 Hyundai Tucson SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.2
+   },
+   {
+    "vehicleId": 10701,
+    "description": "2016 Hyundai Tucson SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:11.500Z"
+}

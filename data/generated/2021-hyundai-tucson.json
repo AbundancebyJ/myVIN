@@ -1,0 +1,97 @@
+{
+ "make": "Hyundai",
+ "model": "Tucson",
+ "year": 2021,
+ "nhtsaModel": "Tucson",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V543000",
+    "date": "2020-09-04",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Hyundai Motor America (Hyundai) recalled certain 2019-2021 Tucson vehicles on September 4, 2020. On December 30, 2020, Hyundai expanded the recall population, and added certain 2016-2018 Tucson vehicles. The Anti-lock Brake Hydraulic Electronic Control Unit (HECU) could corrode internally and cause an electrical short, possibly resulting in an engine compartment fire.",
+    "consequence": "An engine compartment fire can increase the risk of injury or crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the HECU fuse. For 2019-2021 model years, the Electronic Stability Control (ESC) software will also be updated. Recall repairs will be performed free of charge. Owners are advised to park outside and away from structures as a precaution until the recall repair is complete. The recall began November 2, 2020. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 195.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 85,
+  "crashes": 2,
+  "fires": 3,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2026-11-13",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 42,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 13,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 10,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 8,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 8,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15128,
+    "description": "2021 Hyundai Tucson SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.2
+   },
+   {
+    "vehicleId": 15119,
+    "description": "2021 Hyundai Tucson SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:11.709Z"
+}

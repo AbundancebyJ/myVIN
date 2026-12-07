@@ -1,0 +1,262 @@
+{
+ "make": "Jeep",
+ "model": "Grand Cherokee",
+ "year": 2024,
+ "nhtsaModel": "Grand Cherokee",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V559000",
+    "date": "2026-09-01",
+    "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2024-2025 Jeep Wagoneer, 2024-2026 Jeep Grand Cherokee, Jeep Grand Cherokee L, Jeep Grand Cherokee 4XE, Jeep Grand Wagoneer, 2025 Jeep Wagoneer L, 2025-2026 Jeep Grand Wagoneer L, and 2026 Jeep Cherokee vehicles. Due to a software error, the tire pressure monitoring system may fail to detect low tire pressure and/or fail to illuminate the tire pressure monitoring system (TPMS) warning light as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 138, \"Tire Pressure Monitoring System.\"",
+    "consequence": "A TPMS warning light that fails to notify the driver of low tire pressure increases the risk of a crash.",
+    "remedy": "Dealers will update the radio frequency hub software, free of charge. Owner notification letters were mailed beginning September 17, 2026. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 54D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on September 9, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V413000",
+    "date": "2026-06-30",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Jeep Grand Cherokee, 2023 Jeep Wagoneer, 2024 Jeep Grand Cherokee L, and Jeep Wagoneer L vehicles. A software error may cause the transmission gear selection indicator not to display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 102, \"Transmission shift lever sequence, starter interlock, and transmission braking effect.\"",
+    "consequence": "A missing gear selection indicator may lead to unintended vehicle movement or a vehicle rollaway, increasing the risk of a crash.",
+    "remedy": "Dealers will update the shifter module software, free of charge. Owner notification letters were mailed August 20, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 30D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning July 9, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V328000",
+    "date": "2026-05-21",
+    "component": "AIR BAGS: AIR BAG/RESTRAINT CONTROL MODULE:SOFTWARE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2026 Jeep Grand Cherokee and 2023-2025 Jeep Grand Cherokee L vehicles. A software error in the occupant restraint controller module may cause the delayed deployment of the side air bags during a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 214, \"Side Impact Protection.\"",
+    "consequence": "Delayed air bag deployment during a crash increases the risk of injury.",
+    "remedy": "Dealers will update the occupant restraint controller module software, free of charge. Some owner notification letters are expected to be mailed June 18, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 01D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on May 28, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V741000",
+    "date": "2025-10-30",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2025 Jeep Wrangler 4Xe and 2022-2026 Grand Cherokee 4Xe vehicles. The high voltage battery may fail internally and lead to a vehicle fire while parked or driving.",
+    "consequence": "A vehicle fire can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures and not to charge their vehicles until the remedy is completed. Dealers will update the high voltage battery software, and replace the high voltage battery, as necessary, free of charge. Some owner notification letters were mailed beginning December 17, 2025. The remaining owner notification letters will be mailed at a later date. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 68C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 6, 2025. Vehicles that were previously recalled for the same issue under NHTSA Recalls 24V720 and 23V787 will need to have the new remedy performed.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V576000",
+    "date": "2025-09-04",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2026 Jeep Grand Cherokee Plug-In Hybrid Electric (PHEV) vehicles. A software error within the hybrid control processor may result in a loss of drive power.",
+    "consequence": "A loss of drive power increases the risk of a crash.",
+    "remedy": "Dealers will update the hybrid control processer software, free of charge. Owner notification letters were mailed October 14, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 73C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 11, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V472000",
+    "date": "2025-07-17",
+    "component": "SEATS:MID/REAR ASSEMBLY:HEAD RESTRAINT",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2024 Jeep Grand Cherokee and Jeep Grand Cherokee L vehicles. The second-row seat head restraints may not lock in the upright position. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+    "consequence": "Head restraints that do not lock can result in an increased risk of injury to seat occupants during a crash.",
+    "remedy": "Dealers will inspect and replace both second-row seat head restraints, as necessary, free of charge. Owner notification letters were mailed September 5, 2025. Owners may contact FCA US LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 20C.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V944000",
+    "date": "2024-12-19",
+    "component": "BACK OVER PREVENTION:SOFTWARE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Wagoneer, Grand Wagoneer, Grand Cherokee, and Grand Cherokee L vehicles. Incorrect software in the rearview camera module may cause the rearview camera image not to display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera image that does not display decreases the driver's visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will update the rearview camera module software, free of charge. Owner notification letters were mailed January 21, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is D5B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V926000",
+    "date": "2024-12-12",
+    "component": "ENGINE AND ENGINE COOLING:COOLING SYSTEM:RADIATOR ASSEMBLY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee and Grand Cherokee L vehicles. The radiator crossmember bolts may not be properly secured, which can lead to improper air bag deployments and a fuel leak during a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 208, \"Occupant Crash Protection\" and 301, \"Fuel System Integrity.\"",
+    "consequence": "An improper air bag deployment can increase the risk of injury. A fuel leak can increase the risk of a fire.",
+    "remedy": "Dealers will inspect and secure the crossmember bolts as necessary, free of charge. Owner notification letters were mailed January 9, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is D1B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V897000",
+    "date": "2024-11-27",
+    "component": "AIR BAGS:SIDE/WINDOW",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Jeep Grand Cherokee and 2021-2024 Jeep Grand Cherokee L vehicles. An improperly secured connector for the front seat side air bags (SAB) may prevent the air bags from deploying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 214, \"Side Impact Protection.\"",
+    "consequence": "An air bag that does not deploy during a crash increases the risk of injury.",
+    "remedy": "Dealers secured the connector, free of charge. All affected vehicles have been remedied. Owner notification letters were mailed December 17, 2024. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is B3B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V872000",
+    "date": "2024-11-19",
+    "component": "ELECTRICAL SYSTEM:INSTRUMENT PANEL:SPEEDOMETER/ODOMETER",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee and Grand Cherokee L vehicles. A software error in the instrument panel cluster may cause the speedometer to display the incorrect vehicle speed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 101, \"Displays and Controls.\"",
+    "consequence": "Driving without knowing the vehicle's actual speed increases the risk of a crash.",
+    "remedy": "Dealers will inspect and update the instrument panel cluster software as necessary, free of charge. Owner notification letters were mailed December 3, 2024. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is B8B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V586000",
+    "date": "2024-08-08",
+    "component": "CHILD SEAT:VEHICLE TETHER ANCHOR",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee L vehicles. The child seat tether welds on the second-row seat back frame may be insufficient, which can reduce the seat's ability to properly restrain a child during a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\"",
+    "consequence": "A child that is not properly restrained during a crash can have an increased risk of injury.",
+    "remedy": "Dealers will reinforce the child seat tether welds on the seat back frame, free of charge. Owner notification letters were mailed October 3, 2024. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is 85B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V346000",
+    "date": "2024-05-16",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee vehicles. The front bumper may be missing energy absorbing foam, which can cause the front air bags not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "Front air bags that do not deploy as intended can increase the risk of injury in a crash.",
+    "remedy": "Dealers will inspect the vehicles and install the foam as necessary, free of charge. Owner notification letters were mailed May 30, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 41B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V289000",
+    "date": "2024-04-25",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2023 Jeep Grand Cherokee and 2023-2024 Jeep Grand Cherokee L vehicles. An improperly connected coaxial cable may prevent the rearview camera image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera image that does not display decreases the driver's visibility, increasing the risk of injury or crash.",
+    "remedy": "Dealers will secure the coaxial cable connection, free of charge. All affected vehicles have been remedied. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 40B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V130000",
+    "date": "2024-02-22",
+    "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2024 Jeep Grand Cherokee and Jeep Grand Cherokee L vehicles. When the master headlight switch is set to the AUTO position, the driver may be unable to quickly activate the high beams. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "High beam headlights that do not activate as intended can reduce visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will reconfigure the vehicle high beam parameters, free of charge. Owner notification letters were mailed March 7, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA's number for this recall is 12B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V131000",
+    "date": "2024-02-22",
+    "component": "STEERING:LINKAGES:KNUCKLE:SPINDLE:ARM",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee vehicles. An improperly machined steering knuckle may separate between the ball joint and knuckle, causing the wheel to fall outward and resulting in a loss of control.",
+    "consequence": "A loss of vehicle control increases the risk of a crash.",
+    "remedy": "Dealers will replace the steering knuckle, free of charge. Owner notification letters were mailed April 11, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA's number for this recall is 07B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V111000",
+    "date": "2024-02-15",
+    "component": "VISIBILITY:DEFROSTER/DEFOGGER/HVAC SYSTEM",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2024 Jeep Wrangler and 2022-2024 Jeep Grand Cherokee vehicles. A hybrid control processor (HCP) software error may cause the defrosting and defogging system to be inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 103, \"Windshield Defrosting and Defogging Systems.\"",
+    "consequence": "An inoperative windshield defrosting and defogging system may decrease the driver's visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will update the HCP software, free of charge. Owner notification letters were mailed February 29, 2024. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 04B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 269,
+  "crashes": 10,
+  "fires": 1,
+  "injuries": 2,
+  "deaths": 1,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 126,
+    "crashes": 3,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 117,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 51,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 34,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 33,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19307,
+    "description": "2024 Jeep Grand Cherokee SUV 4WD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   },
+   {
+    "vehicleId": 19306,
+    "description": "2024 Jeep Grand Cherokee SUV RWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:59.876Z"
+}

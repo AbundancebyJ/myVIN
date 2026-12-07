@@ -65,10 +65,10 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 240,
-  "crashes": 16,
+  "total": 241,
+  "crashes": 17,
   "fires": 1,
-  "injuries": 15,
+  "injuries": 16,
   "deaths": 0,
   "latestFiled": "2026-11-19",
   "top": [
@@ -98,10 +98,10 @@
    },
    {
     "component": "AIR BAGS",
-    "count": 29,
-    "crashes": 5,
+    "count": 30,
+    "crashes": 6,
     "fires": 1,
-    "injuries": 5,
+    "injuries": 6,
     "deaths": 0
    },
    {
@@ -137,5 +137,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:19.384Z"
+ "fetchedAt": "2026-12-07T04:54:21.561Z"
 }

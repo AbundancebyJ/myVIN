@@ -1,0 +1,130 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2017,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "17V213000",
+    "date": "2017-03-28",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2017 Elantra vehicles. The affected vehicles may have a damaged Electronic Power Steering (MDPS) connector resulting in a loss of electric power steering assistance.",
+    "consequence": "Loss of power steering assist would require higher steering effort, especially at lower speeds, which may increase the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the EPS motor, free of charge. The recall is expected to begin April 28, 2017. Owners may contact Hyundai customer service at 1-800-243-7766. Hyundai's number for this recall 161.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V063000",
+    "date": "2017-01-26",
+    "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST:HYDRAULIC",
+    "summary": "Hyundai Motor Company (Hyundai) is recalling certain 2017 Elantra vehicles. In the affected vehicles, the brake booster may fail, resulting in a loss of power brake assist.",
+    "consequence": "A loss of power brake assist can lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",
+    "remedy": "Hyundai has notified owners, and dealers will replace the brake system booster assembly, free of charge. The recall began on February 6, 2017. Owners may contact Hyundai customer service at 1-800-633-5151. Hyundai's number for this recall is 157.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V956000",
+    "date": "2016-12-30",
+    "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "summary": "Hyundai Motor Company (Hyundai) is recalling certain model year 2017 Hyundai Elantra vehicles manufactured April 15, 2016, to September 13, 2016, and Sonata vehicles manufactured May 27, 2016 to September 16, 2016. In these vehicles, the end seal for the driver's frontal air bag inflator may not have been properly installed, possibly resulting in reduced inflation of the frontal air bag in the event of a crash.",
+    "consequence": "In the event of a crash, an air bag that does not inflate fully increases the risk of injury.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the driver's frontal air bag module, free of charge. The recall began February 13, 2017. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 156.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V232000",
+    "date": "2016-04-21",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "Hyundai Motor Company (Hyundai) is recalling certain model year 2015-2016 Sonata vehicles manufactured May 29, 2014 to February 11, 2016, 2017 Elantra vehicles manufactured January 12, 2016 to February 22, 2016, and one 2016 Sonata Hybrid vehicle manufactured October 15, 2015. In these vehicles, the driver's frontal air bag may be missing a chemical enhancer required for the second stage air bag deployment, resulting in the second stage not deploying in certain crashes. The primary stage will deploy as intended.",
+    "consequence": "An air bag that does not inflate increases the risk of injury.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the driver's frontal air bag module, free of charge. The recall began on May 5,2016. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 144.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 771,
+  "crashes": 37,
+  "fires": 6,
+  "injuries": 24,
+  "deaths": 0,
+  "latestFiled": "2026-11-09",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 292,
+    "crashes": 4,
+    "fires": 5,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 134,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 112,
+    "crashes": 6,
+    "fires": 2,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 71,
+    "crashes": 7,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 62,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11835,
+    "description": "2017 Hyundai Elantra 4 DR FWD Later Release",
+    "overall": 4,
+    "frontal": 4,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 10.7
+   },
+   {
+    "vehicleId": 11377,
+    "description": "2017 Hyundai Elantra 4 DR FWD Early Release",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.7
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:02.943Z"
+}

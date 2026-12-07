@@ -45,7 +45,7 @@
     "component": "STRUCTURE:BODY",
     "summary": "Ford Motor Company (Ford) is recalling certain 2016-2017 Explorer vehicles. The driver and front passenger B-Pillar door trim may detach while driving.",
     "consequence": "Door trim that detaches while driving can create a road hazard, increasing the risk of a crash.",
-    "remedy": "Dealers will repair the B-pillar trim, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 5, 2025. A second notice will be sent once the final remedy is available, anticipated November 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S53.",
+    "remedy": "Dealers will repair the B-pillar trim, free of charge. Interim letters, notifying owners of the safety risk, were mailed June 5, 2025. A second notice will be sent once the final remedy is available, anticipated February 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S53.",
     "parkIt": false,
     "parkOutside": false,
     "overTheAir": false
@@ -164,16 +164,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 1719,
+  "total": 1722,
   "crashes": 34,
   "fires": 11,
   "injuries": 52,
   "deaths": 0,
-  "latestFiled": "2026-11-18",
+  "latestFiled": "2026-12-02",
   "top": [
    {
     "component": "STRUCTURE",
-    "count": 668,
+    "count": 671,
     "crashes": 7,
     "fires": 2,
     "injuries": 8,
@@ -181,7 +181,7 @@
    },
    {
     "component": "ENGINE",
-    "count": 242,
+    "count": 243,
     "crashes": 7,
     "fires": 3,
     "injuries": 12,
@@ -197,7 +197,7 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 94,
+    "count": 95,
     "crashes": 3,
     "fires": 6,
     "injuries": 0,
@@ -236,5 +236,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:38.795Z"
+ "fetchedAt": "2026-12-07T04:54:38.068Z"
 }

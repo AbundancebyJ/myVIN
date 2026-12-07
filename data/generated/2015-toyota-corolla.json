@@ -1,0 +1,97 @@
+{
+ "make": "Toyota",
+ "model": "Corolla",
+ "year": 2015,
+ "nhtsaModel": "Corolla",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V024000",
+    "date": "2020-01-17",
+    "component": "AIR BAGS: AIR BAG/RESTRAINT CONTROL MODULE",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2011-2019 Corolla, 2011-2013 Matrix, 2012-2018 Avalon, and 2013-2018 Avalon Hybrid vehicles. During certain crashes, the air bag electronic control unit (ECU) may malfunction, possibly disabling the deployment of the air bags and/or seat belt pretensioners.",
+    "consequence": "In the event of a crash, air bags and/or seat belt pretensioners that do not deploy as intended may increase the risk of injury.",
+    "remedy": "Toyota will notify owners, and dealers will inspect the ECU and install a noise filter between the air bag control module and its wire harness, as necessary, free of charge. Owners were notified of the safety risk beginning March 2, 2020. A second letter notifying owners of the remedy repair will be mailed between March 16, 2020 and June 27, 2020. Owners may contact Toyota customer service at 1-888-270-9371. Toyota's numbers for this recall are 20TB03, 20TA03 and 20TA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 221,
+  "crashes": 60,
+  "fires": 1,
+  "injuries": 50,
+  "deaths": 0,
+  "latestFiled": "2026-11-11",
+  "top": [
+   {
+    "component": "AIR BAGS",
+    "count": 56,
+    "crashes": 40,
+    "fires": 0,
+    "injuries": 38,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 33,
+    "crashes": 12,
+    "fires": 1,
+    "injuries": 13,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 30,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 18,
+    "crashes": 4,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 18,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9831,
+    "description": "2015 Toyota Corolla 4 DR FWD Later Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 11.8
+   },
+   {
+    "vehicleId": 9123,
+    "description": "2015 Toyota Corolla 4 DR FWD Early Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 11.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:03.734Z"
+}

@@ -43,12 +43,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 278,
+  "total": 279,
   "crashes": 15,
   "fires": 2,
   "injuries": 23,
   "deaths": 0,
-  "latestFiled": "2026-11-14",
+  "latestFiled": "2026-11-26",
   "top": [
    {
     "component": "ELECTRICAL SYSTEM",
@@ -115,5 +115,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:15.282Z"
+ "fetchedAt": "2026-12-07T04:54:18.510Z"
 }

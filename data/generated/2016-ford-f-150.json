@@ -1,0 +1,276 @@
+{
+ "make": "Ford",
+ "model": "F-150",
+ "year": 2016,
+ "nhtsaModel": "F-150",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V237000",
+    "date": "2026-04-14",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150 vehicles. A loss of signal between the transmission range sensor and the powertrain control module can cause the transmission to unexpectedly downshift into second gear.",
+    "consequence": "Unexpectedly downshifting into second gear may result in a loss of vehicle control, increasing the risk of a crash.",
+    "remedy": "Dealers will update the powertrain control module software, free of charge. Owner notification letters were mailed July 24, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S28. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on April 15, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V150000",
+    "date": "2022-03-11",
+    "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2016-2017 Ford Expedition, Lincoln Navigator, and 2016-2018 F-150 vehicles equipped with 3.5L Ecoboost engines. The brake master cylinder may allow brake fluid to leak from the front wheel circuit into the brake booster.",
+    "consequence": "A loss of brake fluid may result in a change in brake pedal travel, increased pedal effort and reduced front brake function, requiring greater effort and distance to stop the vehicle. These conditions can increase the risk of a crash.",
+    "remedy": "Dealers will replace the brake master cylinder. If the master cylinder is leaking, the brake booster will also be replaced. Repairs will be performed free of charge. An interim owner notification letter notifying customers of the safety defect were mailed on April 29, 2022. Owner notification letters were mailed April 29, 2022. This recall is an expansion of NHTSA recall number 20V-332. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S11.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21E027000",
+    "date": "2021-04-12",
+    "component": "SUSPENSION:FRONT:CONTROL ARM:UPPER BALL JOINT",
+    "summary": "Tenneco Automotive (DRiV) is recalling certain MOOG K500359 ball joints, for aftermarket installation on 2015-2018 Ford F-150 trucks. The ball joint may have a misaligned dust boot and may be missing alignment hole and installation warning tag, which may lead to improper alignment of the ball joint.",
+    "consequence": "An incorrectly installed ball joint may cause the ball joint stud to break, which can compromise front wheel control, increasing the risk of a crash.",
+    "remedy": "DRiV will notify owners, and dealers will inspect, and if necessary replace the ball joint, free of charge. Owner letters were mailed May 5, 2021. Owners may contact Tenneco Automotive customer service at 1-877-489-6659.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V332000",
+    "date": "2020-06-08",
+    "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2014-2017 F-150 pickup trucks equipped with 3.5L Ecoboost engines. The brake master cylinder may leak brake fluid into the brake booster.",
+    "consequence": "A loss of brake fluid may result in a change in brake pedal travel and feel, increased pedal effort and reduced front brake function, possibly requiring greater effort and distance to stop the vehicle. These conditions can increase the risk of a crash.",
+    "remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and inspect the brake booster, replacing it as necessary, free of charge. Ford issued owners an interim notification on June 30, 2020. The recall began on October 28, 2020. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 20S31.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V098000",
+    "date": "2020-02-21",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2016 F-150 pick-up trucks equipped with 3.5L GTDI engines and block immersion heaters that were potentially relocated from their originally installed location. The incorrect location could put the heater too close to hot engine components, possibly resulting in a damaged cable.",
+    "consequence": "A damaged cable could cause a resistive short, increasing the risk of overheated or melted wiring, increasing the risk of a fire.",
+    "remedy": "Ford will notify owners, and dealers will inspect the block heater's location and its cable, replacing components as necessary, free of charge. If the replacement parts are not available, dealers will disable the existing block heater cable from being used until parts become available. The recall began April 9, 2020. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 20S08.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V278000",
+    "date": "2019-04-08",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Ford F-150 and 2017-2019 Ford F-250 Super Duty, F-350 Super Duty, F-450 Super Duty, and F-550 Super Duty pick-up trucks equipped with an engine block heater and previously remedied under recall 18V894. During the previous repair, the block heater cable's splice connector may have been damaged.",
+    "consequence": "A damaged cable could cause a resistive short, increasing the risk of overheated or melted wiring, increasing the risk of a fire.",
+    "remedy": "Ford will notify owners, and dealers will disable the engine block heater from being used. When replacement cables become available, a second notice will be mailed and dealers will replace the engine block heater cord, free of charge. The recall began May 31, 2019. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 19S11.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V894000",
+    "date": "2018-12-18",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Ford F-150 and 2017-2019 Ford F-250 Super Duty, F-350 Super Duty, F-450 Super Duty, and F-550 Super Duty pick-up trucks equipped with an engine block heater. Water and contaminants may get into the block heater cable's splice connector causing corrosion and damage.",
+    "consequence": "When the heater is plugged in, prolonged corrosion could cause a resistive short, increasing the risk of overheated or melted wiring which can increase the risk of a fire.",
+    "remedy": "Ford will notify owners, and dealers will disable the block heater cable, free of charge. Once parts are available, Dealers will replace the engine block heater cable, free of charge. The recall began June 3, 2019. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 18S45.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V568000",
+    "date": "2018-08-31",
+    "component": "SEAT BELTS:PRETENSIONER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2018 Ford F-150 Regular Cab and SuperCrew Cab vehicles. If a front seat belt pretensioner deploys as the result of a crash, the sparks may ignite materials such as carpeting or insulation within the B-pillar area.",
+    "consequence": "A vehicle fire could result if materials ignite inside the vehicle.",
+    "remedy": "Ford will notify owners, and dealers will remove the B-pillar insulation material and wiring harness tape, and install heat resistant tape, free of charge. The recall began September 28, 2018. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 18S27.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V767000",
+    "date": "2017-11-29",
+    "component": "SEATS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2016 F-150 and Explorer vehicles. Loose power seat adjuster pivot bolts may cause the front seat cushions to detach and not properly restrain the seat occupant in the event of a crash.",
+    "consequence": "In the event of a crash, a seat occupant that is not properly restrained has an increased risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will inspect the tightness of the power seat track upper pivot link bolt, either applying threadlocker or replacing the lift link and hardware, free of charge. Interim letters are expected to go out January 15, 2018. Owners will receive a second notice when the remedy becomes available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 17S40.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V652000",
+    "date": "2017-10-16",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 Ford F-150, and 2017 F-250, F-350, F-450, and F-550 Super Duty trucks. The doors on these vehicles may have a bent or kinked actuation cable or the door latches may freeze after water gets into the latch. Either condition can result in the doors opening while driving although they appear to be closed.",
+    "consequence": "A door that opens while driving can increase the risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will inspect the door latch actuation cables and repair if necessary, and install water shields over the door latches, free of charge. The recall began October 12, 2018. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 17S33.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V526000",
+    "date": "2017-08-28",
+    "component": "SEAT BELTS:REAR/OTHER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150, and 2017 F-250 and F-350 trucks equipped with a crew cab. The left rear inflatable seat belt buckle assembly may be inadequately attached to its mounting bracket. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+    "consequence": "If the left rear inflatable seat belt buckle separates from it's mounting bracket, the seat occupant may not be adequately restrained, increasing their risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will inspect the seat belt assembly, replacing the attaching rivet as necessary, free of charge. Interim notices informing owners of the safety risk were mailed October 18, 2017. Owners will receive a second notice when the remedy becomes available. Owners may contact Ford Customer Service at 1-866-436-7332. Ford's number for this recall is 17C12.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V331000",
+    "date": "2017-05-22",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150, and 2017 F-250, F-350, F-450, and F-550 vehicles originally produced with black or body colored exterior door handles that may have been subsequently equipped with a chrome exterior door handle cover accessory kit purchased from a Ford dealer. These accessory door handle covers may cause the doors to unlatch in a side impact collision. As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 206, \"Door Locks and Door Retention Components.\"",
+    "consequence": "If the doors unlatch and open in a side impact collision, the occupants have an increased risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will remove the accessory covers and refund the purchase price. The recall began July 13, 2017. Owners may contact Ford at 1-866-436-7332. Ford's number for the recall is 17C09.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V475000",
+    "date": "2016-06-28",
+    "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2016 Ford Explorer and F-150 vehicles equipped with a manual recline driver's seat. The seat back frame may have insufficient welds which may not meet the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 202, \"Head Restraints\" and 207, \"Seating Systems.\"",
+    "consequence": "The seat back may not adequately restrain the occupant during a crash, increasing the risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will inspect and, if necessary, replace the seat back frame, free of charge. The recall begin on August 18, 2016. Owners may contact Ford at 1-800-392-3673. Ford's number for this recall is 16C11.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V110000",
+    "date": "2016-02-25",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2016 F-150 trucks manufactured April 27, 2015, to November 22, 2015, and equipped with Multi-Contour Seats (MCS). The front passenger seat Occupant Classification System (OCS) that calibrates the air bag deployment level may incorrectly classify an adult as a child when the seat massage feature is activated.",
+    "consequence": "If an adult is incorrectly classified as a child, the passenger frontal air bag will not deploy during a crash, increasing the risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will update the Occupant Classification System Module (OCSM) with new software, free of charge. The recall began on March 11, 2016. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 16S05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 151,
+  "crashes": 7,
+  "fires": 3,
+  "injuries": 6,
+  "deaths": 2,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 120,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 2
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 16,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 12,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 11,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 6,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10237,
+    "description": "2016 Ford F-150 Regular Cab PU/RC 4x2",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10236,
+    "description": "2016 Ford F-150 Regular Cab PU/RC 4x4",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10239,
+    "description": "2016 Ford F-150 Super Crew PU/CC 4x2",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10238,
+    "description": "2016 Ford F-150 Super Crew PU/CC 4x4",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10241,
+    "description": "2016 Ford F-150 Supercab PU/EC 4x2",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 10240,
+    "description": "2016 Ford F-150 Supercab PU/EC 4x4",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:45.778Z"
+}

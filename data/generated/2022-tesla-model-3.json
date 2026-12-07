@@ -208,16 +208,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 775,
-  "crashes": 57,
+  "total": 780,
+  "crashes": 58,
   "fires": 4,
-  "injuries": 47,
+  "injuries": 49,
   "deaths": 1,
-  "latestFiled": "2026-11-12",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "FORWARD COLLISION AVOIDANCE",
-    "count": 537,
+    "count": 539,
     "crashes": 16,
     "fires": 0,
     "injuries": 11,
@@ -233,7 +233,7 @@
    },
    {
     "component": "SERVICE BRAKES",
-    "count": 168,
+    "count": 169,
     "crashes": 14,
     "fires": 0,
     "injuries": 14,
@@ -241,7 +241,7 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 62,
+    "count": 63,
     "crashes": 6,
     "fires": 4,
     "injuries": 8,
@@ -249,7 +249,7 @@
    },
    {
     "component": "LANE DEPARTURE",
-    "count": 45,
+    "count": 47,
     "crashes": 8,
     "fires": 0,
     "injuries": 1,
@@ -280,5 +280,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:38.006Z"
+ "fetchedAt": "2026-12-07T04:54:36.516Z"
 }

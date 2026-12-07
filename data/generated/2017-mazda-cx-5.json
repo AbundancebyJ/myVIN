@@ -1,0 +1,97 @@
+{
+ "make": "Mazda",
+ "model": "CX-5",
+ "year": 2017,
+ "nhtsaModel": "CX-5",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "17V744000",
+    "date": "2017-11-21",
+    "component": "TRAILER HITCHES",
+    "summary": "Mazda North American Operations (Mazda) is recalling certain 2017 CX-5 vehicles equipped with an accessory trailer hitch wiring harness. This harness may be routed such that there is insufficient clearance between the harness and the exhaust muffler, allowing the wiring harness to contact the muffler.",
+    "consequence": "Contact with the muffler may damage the trailer wiring harness, potentially resulting in the trailer lighting being inoperative, thereby increasing the risk of a crash.",
+    "remedy": "Mazda will notify owners, and dealers will reroute the trailer hitch harness away from the muffler, replacing the harness if it is damaged, free of charge. The recall is expected to begin January 20, 2018. Owners may contact Mazda customer service at 1-800-222-5500. Mazda's number for this recall is 1617K.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 150,
+  "crashes": 5,
+  "fires": 0,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-10-12",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 44,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 16,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 15,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 14,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 12,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11762,
+    "description": "2017 Mazda CX-5 SUV FWD",
+    "overall": 4,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 11761,
+    "description": "2017 Mazda CX-5 SUV AWD",
+    "overall": 4,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:46.255Z"
+}

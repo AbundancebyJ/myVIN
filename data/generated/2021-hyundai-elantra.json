@@ -1,0 +1,143 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2021,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V879000",
+    "date": "2024-11-21",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2021-2022 Santa Fe, Santa Fe HEV, Elantra, Elantra HEV and 2022 Elantra N and Santa Fe PHEV vehicles. Due to a damaged printed circuit board, the rearview camera image may fail to display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview image that does not display reduces the driver's visibility and increases the risk of a crash.",
+    "remedy": "Dealers will replace the rearview camera, free of charge. Owner notification letters were mailed January 14, 2025. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 271.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V354000",
+    "date": "2022-05-19",
+    "component": "SEAT BELTS:FRONT",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2020-2022 Accent, 2021-2022 Elantra, and 2021-2022 Elantra HEV vehicles. In the event of a crash, the front driver-side and/or passenger-side seat belt pretensioners may explode upon deployment.",
+    "consequence": "An exploding seat belt pretensioner can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+    "remedy": "Dealers will secure the seat belt pretensioner(s) with a cap, free of charge. Owner notification letters were mailed August 28, 2022. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 229. This recall expands and replaces NHTSA recall numbers 21V-796, 22V-069, 22V-218, and 22V-123 for Accent, Elantra, and Elantra HEV vehicles. All Accent, Elantra, and Elantra HEV vehicles already repaired under the previous recalls will need to have the new remedy completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V218000",
+    "date": "2022-04-01",
+    "component": "SEAT BELTS:FRONT",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2021-2022 Elantra and 2020 Accent vehicles. In the event of a crash, the front driver and passenger-side seat belt pretensioners may explode upon deployment.",
+    "consequence": "Exploding seat belt pretensioners can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+    "remedy": "Dealers will replace the seat belt pretensioners, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed on May 31, 2022. A second notice will be sent once remedy parts become available. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 223. This recall is replaced by NHTSA recall number 22V-354. Vehicles already repaired under this recall will need to have the new remedy completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V00M000",
+    "date": "2021-12-28",
+    "component": "VISIBILITY:WINDSHIELD",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2020-2021 Santa Fe, 2021 Sonata, and Elantra vehicles. During manufacturing, the windshield may not have been properly bonded to the vehicle, allowing it to detach in a crash.",
+    "consequence": "A windshield that detaches from a vehicle during a crash can increase the risk of injury.",
+    "remedy": "Dealers will remove and reinstall the front windshield panel, free of charge. Owner notification letters were mailed June 20, 2022. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 216.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V796000",
+    "date": "2021-10-13",
+    "component": "SEAT BELTS:FRONT",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2021 Elantra, Elantra HEV, Venue, Genesis GV80 and 2022 Genesis GV70 vehicles. In the event of a crash, the front driver-side and/or passenger-side seat belt pretensioner(s) may explode upon deployment.",
+    "consequence": "An exploding seat belt pretensioner could project metal fragments into the vehicle, striking vehicle occupants and resulting in injury.",
+    "remedy": "Dealers will replace the seat belt pretensioners, free of charge. Owner notification letters were mailed February 10, 2022. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's numbers for this recall are 211 and 009G. This recall is replaced by NHTSA recall numbers 22V-354 for Elantra and Elantra HEV vehicles, 22V-458 for Venue vehicles, and 23V-094 for Genesis vehicles. Elantra, Elantra HEV, Venue, and Genesis vehicles already repaired under this recall will need to have the new remedies completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V302000",
+    "date": "2021-04-28",
+    "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2021 Elantra vehicles. The driver and front passenger seat back recliners may have been improperly welded.",
+    "consequence": "An improperly welded seat back recliner could separate from the seat back frame during a crash, increasing the risk of injury.",
+    "remedy": "Dealers will inspect and if necessary, replace the seat back frame assembly, free of charge. Owner notification letters were mailed on June 21, 2021. Owners may contact Hyundai customer service at 1-888-371-9460. Hyundai's number for this recall is 204.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 132,
+  "crashes": 8,
+  "fires": 1,
+  "injuries": 3,
+  "deaths": 1,
+  "latestFiled": "2026-10-14",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 32,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 31,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SEAT BELTS",
+    "count": 27,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 1
+   },
+   {
+    "component": "ENGINE",
+    "count": 13,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 10,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15697,
+    "description": "2021 Hyundai Elantra 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 10.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:05.255Z"
+}

@@ -1,0 +1,119 @@
+{
+ "make": "Hyundai",
+ "model": "Tucson",
+ "year": 2017,
+ "nhtsaModel": "Tucson",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "21V727000",
+    "date": "2021-09-17",
+    "component": "ENGINE",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2017 Tucson and Sonata Hybrid vehicles. The connecting rod bearings inside the engine may wear prematurely, which can result in engine damage.",
+    "consequence": "A damaged engine can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the engine. If bearing damage is found, the engine will be replaced. Dealers will also install a software update containing a new Knock Sensor Detection System (KSDS). Repairs will be performed free of charge. Owners were notified of the defect on November 16, 2021. Owner notification letters were mailed January 15, 2022. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 209.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V543000",
+    "date": "2020-09-04",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Hyundai Motor America (Hyundai) recalled certain 2019-2021 Tucson vehicles on September 4, 2020. On December 30, 2020, Hyundai expanded the recall population, and added certain 2016-2018 Tucson vehicles. The Anti-lock Brake Hydraulic Electronic Control Unit (HECU) could corrode internally and cause an electrical short, possibly resulting in an engine compartment fire.",
+    "consequence": "An engine compartment fire can increase the risk of injury or crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the HECU fuse. For 2019-2021 model years, the Electronic Stability Control (ESC) software will also be updated. Recall repairs will be performed free of charge. Owners are advised to park outside and away from structures as a precaution until the recall repair is complete. The recall began November 2, 2020. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 195.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V842000",
+    "date": "2016-11-21",
+    "component": "ELECTRICAL SYSTEM:WIRING",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain model year 2016-2017 Tucson vehicles manufactured May 19, 2015, to November 14, 2016, and 2017 Santa Fe vehicles manufactured November 28, 2015, to November 14, 2016. The affected vehicles may be equipped with an accessory trailer hitch wiring harness that, due to a malfunction of the tow hitch module, may result, in the trailer brake lights being constantly illuminated. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "If the trailer brake lights stay illuminated while being used, other drivers may be confused, increasing the risk of a crash.",
+    "remedy": "Hyundai will notify owners, and dealers will replace the affected accessory trailer hitch wiring harnesses, free of charge. The recall is expected to begin January 13, 2017. Owners may contact Hyundai customer service at 1-800-633-5151. Hyundai's number for this recall is 153.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1099,
+  "crashes": 13,
+  "fires": 26,
+  "injuries": 14,
+  "deaths": 1,
+  "latestFiled": "2026-11-24",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 606,
+    "crashes": 3,
+    "fires": 21,
+    "injuries": 6,
+    "deaths": 1
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 294,
+    "crashes": 5,
+    "fires": 2,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 88,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 85,
+    "crashes": 4,
+    "fires": 5,
+    "injuries": 2,
+    "deaths": 1
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 77,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11012,
+    "description": "2017 Hyundai Tucson SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.2
+   },
+   {
+    "vehicleId": 11011,
+    "description": "2017 Hyundai Tucson SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:10.510Z"
+}

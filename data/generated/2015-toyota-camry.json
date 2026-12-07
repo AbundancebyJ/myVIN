@@ -1,0 +1,88 @@
+{
+ "make": "Toyota",
+ "model": "Camry",
+ "year": 2015,
+ "nhtsaModel": "Camry",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "15V144000",
+    "date": "2015-03-13",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2015 Camry, Camry Hybrid, Highlander, and Highlander Hybrid, and 2014-2015 Rav4 vehicles. A component of the electric power steering (EPS) electronic control unit (ECU) may have been damaged during the manufacturing process. Over time, this damage may result in failure of the electric power steering system.",
+    "consequence": "An unexpected loss of power steering increases the risk of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will inspect the serial number of the EPS ECU or steering column assembly. If the number is within the affected range, the EPS ECU will be replaced, free of charge. The recall began on May 7, 2015. Owners may contact Toyota customer service at 1-800-331-4331.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 273,
+  "crashes": 33,
+  "fires": 3,
+  "injuries": 18,
+  "deaths": 1,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 105,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 1
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 37,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 36,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 32,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 24,
+    "crashes": 1,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9121,
+    "description": "2015 Toyota Camry 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 11.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:49.561Z"
+}
