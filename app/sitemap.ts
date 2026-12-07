@@ -15,7 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   for (const mk of makesIn(index)) {
     const models = modelsIn(mk.slug, index);
-    if (hubIndexable(models.length)) entries.push({ url: abs(makePath(mk.name)), lastModified: latest, priority: 0.5 });
+    // make pages carry the VIN check, so they are always indexable
+    entries.push({ url: abs(makePath(mk.name)), lastModified: latest, priority: 0.6 });
     for (const m of models) {
       if (hubIndexable(m.years.length)) entries.push({ url: abs(modelPath(m.make, m.name)), lastModified: latest, priority: 0.6 });
     }

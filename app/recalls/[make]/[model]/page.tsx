@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { YearComparison } from "@/components/YearComparison";
-import { getIndex, hubIndexable, modelsIn } from "@/lib/data";
+import { clientCatalog, getIndex, hubIndexable, modelsIn } from "@/lib/data";
+import { VinTool } from "@/components/VinTool";
 import { compareYears, comparisonFaq, comparisonSummary } from "@/lib/compare";
 import { makePath, modelPath, slugify } from "@/lib/slug";
 
@@ -69,8 +70,15 @@ export default async function ModelHub({ params }: { params: Promise<Params> }) 
         </p>
       </header>
 
+      <section className="hub-vin" aria-labelledby="hub-vin-h">
+        <h2 id="hub-vin-h" className="section-title">
+          Check a specific {m.name} by VIN
+        </h2>
+        <VinTool catalog={clientCatalog()} compact />
+      </section>
+
       {c && (
-        <section className="page-section first" aria-labelledby="compare-h">
+        <section className="page-section" aria-labelledby="compare-h">
           <h2 id="compare-h">Compare {m.name} model years</h2>
           <p className="muted small">
             Counts come from NHTSA. Recalls apply to every vehicle of that model year; check a specific car with its VIN.
