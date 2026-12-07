@@ -1,0 +1,121 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2016,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "19V910000",
+    "date": "2019-12-19",
+    "component": "AIR BAGS: AIR BAG/RESTRAINT CONTROL MODULE",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2016-2017 Outback vehicles. A replacement air bag control module may have been installed that is not compatible with the passenger air bag module, possibly affecting air bag deployment.",
+    "consequence": "In the event of a crash necessitating passenger frontal air bag deployment, the air bag may not deploy properly, increasing the risk of injury.",
+    "remedy": "Subaru will notify owners, and dealers will replace the passenger air bag module, free of charge. The recall began February 3, 2020. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WUX-09.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V292000",
+    "date": "2016-05-11",
+    "component": "STEERING:COLUMN",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain model year 2016-2017 Legacy and Outback vehicles manufactured February 29, 2016, to May 6, 2016. The steering column on the affected vehicles may have been improperly machined, and as a result, turning the steering wheel may have no effect on the direction of the wheels.",
+    "consequence": "The loss of steering ability would increase the risk of a crash.",
+    "remedy": "Subaru will notify owners, and dealers will inspect the lot number on the steering column, replacing the steering column, as necessary, free of charge. The recall began May 13, 2016. Owners may contact Subaru customer service at 1-800-782-2783 or by visiting http://www.wtd65.service-campaign.com. Subaru's number for this recall is WTD-65. Note: Until the vehicles have been inspected, owners are advised not to drive their vehicles.",
+    "parkIt": true,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V794000",
+    "date": "2015-11-24",
+    "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain model year 2016 Legacy vehicles manufactured October 24, 2015, to November 16, 2015, and Outback vehicles manufactured October 24, 2015, to November 17, 2015. Due to the improper tightening of the securing nuts, the drive shaft may separate from the rear differential.",
+    "consequence": "If the drive shaft detaches from the rear differential, it may strike the fuel tank and result in a fuel leak, increasing the risk of a fire.",
+    "remedy": "Subaru has notified owners, and dealers will inspect the fastening nuts, and tighten or replace them, as necessary, free of charge. The recall began on December 10, 2015. Owners may contact Subaru customer service at 1-856-488-8500. Subaru's number for this recall is WQV-57.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V502000",
+    "date": "2015-08-10",
+    "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2015 and 2016 model year Subaru Legacy 4-Door and Outback vehicles manufactured July 3, 2015, to July 27, 2015. Transmission oil may leak from a deformed seal cap on the propeller shaft yoke.",
+    "consequence": "If the transmission oil leaks onto the exhaust pipe, there is a possible risk of fire.",
+    "remedy": "Subaru will notify owners, and dealers will replace the propeller shaft, free of charge. The recall began on August 28, 2015. Owners may contact 1-800-782-2783. Subaru's number for this recall is WQU-56.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 645,
+  "crashes": 22,
+  "fires": 3,
+  "injuries": 13,
+  "deaths": 0,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 310,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 83,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 53,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 45,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 24,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10177,
+    "description": "2016 Subaru Outback SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:15.668Z"
+}

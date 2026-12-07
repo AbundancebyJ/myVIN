@@ -1,0 +1,231 @@
+{
+ "make": "Jeep",
+ "model": "Wrangler",
+ "year": 2023,
+ "nhtsaModel": "Wrangler",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V363000",
+    "date": "2026-06-04",
+    "component": "STEERING:HYDRAULIC POWER ASSIST:PUMP",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2025 Jeep Wrangler, Wrangler 4XE, and Jeep Gladiator vehicles. The electric hydraulic power steering pump wiring may overheat and cause a vehicle fire, even when the vehicle is parked with the ignition in the \"Off\" position.",
+    "consequence": "A vehicle fire increases the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures, until their vehicle is repaired. Dealers will inspect and replace the wiring and electric hydraulic power steering pump, as necessary, free of charge. Owner notification letters are expected to be mailed July 9, 2026. Owners may contact FCA US LLC customer service at 1-800-853-1403. FCA US LLC's number for this recall is 21D. The Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov on June 11, 2026.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V741000",
+    "date": "2025-10-30",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2025 Jeep Wrangler 4Xe and 2022-2026 Grand Cherokee 4Xe vehicles. The high voltage battery may fail internally and lead to a vehicle fire while parked or driving.",
+    "consequence": "A vehicle fire can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures and not to charge their vehicles until the remedy is completed. Dealers will update the high voltage battery software, and replace the high voltage battery, as necessary, free of charge. Some owner notification letters were mailed beginning December 17, 2025. The remaining owner notification letters will be mailed at a later date. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 68C. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 6, 2025. Vehicles that were previously recalled for the same issue under NHTSA Recalls 24V720 and 23V787 will need to have the new remedy performed.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V676000",
+    "date": "2024-09-12",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2024 Jeep Wrangler vehicles. The wiring harness for the rearview camera and the center brake light may short circuit, which can disable the rearview camera image and center brake light. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 111, \"Rear Visibility\" and 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "A rearview camera image that does not display decreases the driver's visibility, increasing the risk of a crash. Additionally, a center brake light that fails to illuminate can fail to indicate to other drivers that the vehicle is slowing down, increasing the risk of a crash.",
+    "remedy": "Dealers replaced the harness for the center brake light and rearview camera and/or the spare tire carrier/harness assembly, as necessary, free of charge. All vehicles were repaired by January 15, 2024. Owner notification letters were mailed September 26, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 77B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V652000",
+    "date": "2024-09-05",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2024 Jeep Gladiator and 2018-2024 Jeep Wrangler vehicles. The instrument panel cluster may experience an internal short circuit and fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 101, \"Controls and Displays.\"",
+    "consequence": "An instrument panel that fails to display critical safety information, such as the speedometer or warning lights, can increase the risk of a crash.",
+    "remedy": "Dealers will replace the instrument panel cluster, free of charge. Owner notification letters were mailed between October 3, 2024, and January 23, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is 30B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V199000",
+    "date": "2024-03-14",
+    "component": "AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE",
+    "summary": "Chrysler (FCA US, LLC) (Stellantis) is recalling certain 2023-2024 Ram 1500, Jeep Wrangler, Jeep Wagoneer, Jeep Grand Wagoneer, Chrysler Pacifica, Ram 3500, Ram 3500 cab chassis, Ram 2500, Ram 4500 cab chassis, Ram 5500 cab chassis, 2023 Jeep Gladiator, Jeep Grand Cherokee, Jeep Grand Cherokee L, Ram 3500 Cab Chassis with a GVWR less than 10,000 lbs., and Chrysler Voyager vehicles. The steering column control module may not be welded properly, which can prevent the driver's air bag from deploying in a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "An air bag that does not deploy in a crash can increase the risk of injury.",
+    "remedy": "Dealers will inspect and replace the steering column control module, as necessary free of charge. Some owner notification letters were mailed April 11, 2024 through June 20, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's numbers for this recall are 14B, 33B, 34B, 35B, 36B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V111000",
+    "date": "2024-02-15",
+    "component": "VISIBILITY:DEFROSTER/DEFOGGER/HVAC SYSTEM",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2024 Jeep Wrangler and 2022-2024 Jeep Grand Cherokee vehicles. A hybrid control processor (HCP) software error may cause the defrosting and defogging system to be inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 103, \"Windshield Defrosting and Defogging Systems.\"",
+    "consequence": "An inoperative windshield defrosting and defogging system may decrease the driver's visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will update the HCP software, free of charge. Owner notification letters were mailed February 29, 2024. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 04B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V787000",
+    "date": "2023-11-22",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2023 Jeep Wrangler Plug-In Hybrid Electric (PHEV) vehicles. The high voltage battery may fail internally and lead to a vehicle fire while parked or driving.",
+    "consequence": "A vehicle fire while parked or driving can increase the risk of injury.",
+    "remedy": "Owners are advised not to recharge their vehicles, and to park outside and away from structures, until they are repaired. Dealers will update the high voltage battery pack software and replace the battery pack assembly if necessary, free of charge. Owner notification letters were mailed March 7, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 89A. This recall is superseded by NHTSA Recall 24V-720.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V641000",
+    "date": "2023-09-18",
+    "component": "POWER TRAIN:MANUAL TRANSMISSION",
+    "summary": "Chrysler (FCA US), LLC is recalling certain 2022-2023 Jeep Wrangler and Gladiator vehicles equipped with a manual transmission. The rearview camera may fail to display the rearview image and the reverse lights may not illuminate when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 111, \"Rear Visibility\" and 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "A disabled rearview image can decrease the driver's visibility of the rear view, and disabled reverse lights may not alert others that the vehicle is reversing, increasing the risk of injury or crash.",
+    "remedy": "Dealers will replace the gear position sensor, free of charge. Owner notification letters were mailed November 16, 2023. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 92A.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V565000",
+    "date": "2023-08-10",
+    "component": "EXTERIOR LIGHTING:BRAKE LIGHTS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2023 Jeep Wrangler vehicles. The spare tire may obstruct the view of the center high-mount brake light. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "A brake light that is obstructed may not be visible to other drivers to indicate the intention to slow or stop, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the spare tire carrier assembly, free of charge. Owner notification letters were mailed September 28, 2023. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 84A.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V303000",
+    "date": "2023-04-27",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2023 Jeep Wrangler Plug-In Hybrid Electric vehicles (PHEV). The high voltage (HV) battery pack assembly was built with incorrect fasteners to secure the 200-amp fuse, which can generate excessive heat.",
+    "consequence": "Excessive heat may cause the fuse to fail and result in a loss of drive power, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the HV battery fuse, as necessary. Dealers will also inspect the battery assembly for damage and replace it, if necessary. Repairs will be performed free of charge. Owner notification letters were mailed May 23, 2023. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 53A. This recall is an expansion of previous recall 22V-768.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V263000",
+    "date": "2023-04-13",
+    "component": "FUEL SYSTEM, DIESEL:DELIVERY:FUEL PUMP",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2023 Jeep Wrangler, Gladiator, and 2022-2023 Ram 1500 vehicles equipped with a 3.0L diesel engine. The high pressure fuel pump (HPFP) may fail.",
+    "consequence": "Fuel pump failure can result in an engine stall, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the HPFP and replace additional fuel system components, as necessary, free of charge. Owner notification letters were mailed October 17, 2023. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 01A.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V116000",
+    "date": "2023-02-23",
+    "component": "POWER TRAIN:CLUTCH ASSEMBLY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2023 Jeep Wrangler, and 2020-2023 Jeep Gladiator vehicles equipped with manual transmissions. The clutch pressure plate may overheat and fracture.",
+    "consequence": "Overheated clutch components may increase the risk of a fire. Additionally, damage to other nearby components can result in debris falling onto the road or a loss of drive, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the clutch assembly and update the software, free of charge. Owner notification letters were mailed from November 16, 2023 through July 25, 2024. Owners may contact (FCA US, LLC) customer service at 1-800-853-1403. FCA US LLC's number for this recall is 19A. This recall expands and replaces previous recall 21V-028. Vehicles previously repaired under recall 21V-028 will need to have the new remedy completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V865000",
+    "date": "2022-11-23",
+    "component": "ENGINE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2021-2023 Jeep Wrangler 4xe vehicles equipped with 2.0L Plug-In Hybrid Electric Vehicle engines. A loss of communication may cause an engine shutdown.",
+    "consequence": "An engine shutdown can cause a loss of drive power, increasing the risk of a crash.",
+    "remedy": "There is more than one involved component and calibration software. Updating the calibration software in the Transmission Control Module, Hybrid Control Processor and Auxiliary Hybrid Control Processor that changes fail safe from shut down to limp home. Dealers will update the transmission control module software, Hybrid Control Processor and Auxiliary Hybrid Control Processor, free of charge. Owner notification letters were mailed December 22, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall ZB7.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V768000",
+    "date": "2022-10-13",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2023 Jeep Wrangler Plug-In Hybrid Electric (PHEV) vehicles. The high voltage (HV) battery pack assembly was built with incorrect fasteners to secure the 200-amp fuse, which can generate excessive heat.",
+    "consequence": "Excessive heat may cause the fuse to fail and result in a loss of drive power, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the HV battery fuse, as necessary. Dealers will also inspect the battery assembly for damage and replace it, if necessary. Repairs will be performed free of charge. Owner notification letters were mailed December 8, 2022. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is Z71.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 383,
+  "crashes": 12,
+  "fires": 7,
+  "injuries": 8,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 201,
+    "crashes": 3,
+    "fires": 5,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 109,
+    "crashes": 3,
+    "fires": 3,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 67,
+    "crashes": 1,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 59,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 53,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 17261,
+    "description": "2023 Jeep Wrangler SUV 4WD",
+    "overall": null,
+    "frontal": 4,
+    "side": null,
+    "rollover": 3,
+    "rolloverRiskPct": 27.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:32.026Z"
+}

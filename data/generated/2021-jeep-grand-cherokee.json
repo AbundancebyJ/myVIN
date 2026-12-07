@@ -142,12 +142,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 416,
+  "total": 420,
   "crashes": 20,
   "fires": 8,
   "injuries": 13,
   "deaths": 0,
-  "latestFiled": "2026-11-18",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "ELECTRICAL SYSTEM",
@@ -175,7 +175,7 @@
    },
    {
     "component": "POWER TRAIN",
-    "count": 61,
+    "count": 62,
     "crashes": 0,
     "fires": 0,
     "injuries": 0,
@@ -183,7 +183,7 @@
    },
    {
     "component": "EXTERIOR LIGHTING",
-    "count": 43,
+    "count": 44,
     "crashes": 0,
     "fires": 1,
     "injuries": 0,
@@ -214,5 +214,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:30.680Z"
+ "fetchedAt": "2026-12-07T04:54:29.482Z"
 }

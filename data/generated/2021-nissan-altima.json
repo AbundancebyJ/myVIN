@@ -1,0 +1,108 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2021,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V628000",
+    "date": "2023-09-08",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2019-2021 Altima and 2020-2021 Sentra vehicles. Damage to the camera harness can cause distortion or loss of the rearview camera display image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the rearview camera and harness for damage and replace them as necessary. If no damage is found, the dealer will apply protective tape and reroute the rearview camera harness. Repairs will be performed free of charge. Owner notification letters are expected to be mailed October 19, 2023. Owners may contact Nissan's customer service at 1-800-867-7669. Nissan's number for this recall is R23C3.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V138000",
+    "date": "2021-03-04",
+    "component": "STEERING:LINKAGES:TIE ROD ASSEMBLY",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020-2021 Nissan Altima vehicles. The tie rod ball joint fastener was not tightened properly, which could result in the tie rod ball joint detaching from the steering knuckle.",
+    "consequence": "A detached tie rod ball joint can cause a loss of steering control, and increase the risk of a crash.",
+    "remedy": "Nissan will notify owners, and dealers will tighten the left and right-side tie rod ball joint fasteners, or install new fasteners as necessary, free of charge. The began March 31, 2021. Owners may contact Nissan customer service at 1-800-867-7769. Nissan's number for this recall is PC795.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 72,
+  "crashes": 8,
+  "fires": 1,
+  "injuries": 4,
+  "deaths": 0,
+  "latestFiled": "2026-11-11",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 22,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 22,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 18,
+    "crashes": 3,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 8,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 7,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15545,
+    "description": "2021 Nissan Altima 4 DR AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   },
+   {
+    "vehicleId": 15525,
+    "description": "2021 Nissan Altima 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:58.217Z"
+}

@@ -76,12 +76,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 646,
+  "total": 647,
   "crashes": 18,
   "fires": 5,
   "injuries": 14,
   "deaths": 0,
-  "latestFiled": "2026-11-19",
+  "latestFiled": "2026-12-02",
   "top": [
    {
     "component": "ENGINE",
@@ -109,7 +109,7 @@
    },
    {
     "component": "STRUCTURE",
-    "count": 62,
+    "count": 63,
     "crashes": 2,
     "fires": 2,
     "injuries": 1,
@@ -148,5 +148,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:54:57.747Z"
+ "fetchedAt": "2026-12-07T04:54:04.767Z"
 }

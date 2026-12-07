@@ -87,16 +87,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 842,
-  "crashes": 49,
+  "total": 845,
+  "crashes": 50,
   "fires": 15,
-  "injuries": 21,
+  "injuries": 22,
   "deaths": 0,
-  "latestFiled": "2026-11-17",
+  "latestFiled": "2026-11-28",
   "top": [
    {
     "component": "POWER TRAIN",
-    "count": 224,
+    "count": 225,
     "crashes": 1,
     "fires": 2,
     "injuries": 1,
@@ -195,5 +195,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:07.889Z"
+ "fetchedAt": "2026-12-07T04:54:12.876Z"
 }

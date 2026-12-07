@@ -98,16 +98,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 761,
+  "total": 765,
   "crashes": 46,
   "fires": 4,
   "injuries": 45,
   "deaths": 0,
-  "latestFiled": "2026-11-17",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "POWER TRAIN",
-    "count": 204,
+    "count": 206,
     "crashes": 3,
     "fires": 1,
     "injuries": 1,
@@ -123,7 +123,7 @@
    },
    {
     "component": "SERVICE BRAKES",
-    "count": 131,
+    "count": 132,
     "crashes": 19,
     "fires": 1,
     "injuries": 21,
@@ -161,5 +161,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:14.735Z"
+ "fetchedAt": "2026-12-07T04:54:19.405Z"
 }

@@ -1,0 +1,159 @@
+{
+ "make": "Toyota",
+ "model": "Tacoma",
+ "year": 2024,
+ "nhtsaModel": "Tacoma",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V514000",
+    "date": "2026-08-06",
+    "component": "SUSPENSION:REAR:SHOCK ABSORBER",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.",
+    "consequence": "An oil reservoir that detaches can create a road hazard, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the front and rear shock absorber assemblies, as necessary, free of charge. Interim letters notifying owners of the safety risk were mailed September 30, 2026. Additional letters will be sent once the final remedy is available, anticipated in March 2027. This is a phased recall. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB14 and 26TA14.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V179000",
+    "date": "2026-03-24",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Toyota Tundra, Tacoma Hybrid, Tacoma, RAV4 Hybrid, Land Cruiser Hybrid, Lexus GX550, 2024-2026 Tundra Hybrid, 2025 Sequoia Hybrid, Crown Signia, Grand Highlander, Lexus TX500 Hybrid, Lexus NX350 Hybrid, 2025-2026 Grand Highlander Hybrid, and Lexus TX350 vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+    "remedy": "Dealers will replace the load carrying capacity modification label, free of charge. Owner letters were mailed May 26, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26LB04, 26LA04, 26TB07, and 26TA07.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V595000",
+    "date": "2025-09-11",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Toyota Venza, 2023-2025 RAV4 Prime, RAV4, Highlander, GR Corolla, Crown, 2024-2025 Lexus TX, LS, Toyota Tacoma, Grand Highlander, and 2025 Lexus RX, Toyota Crown Signia, Camry, RAV 4 Plug-in Hybrid (PHEV), and 4 Runner vehicles. Due to an error in the instrument panel software at vehicle startup, the instrument panel may fail to display vehicle speed, brake system, and tire pressure warning lights.",
+    "consequence": "An instrument panel display that does not show critical information can increase the risk of a crash or injury.",
+    "remedy": "Dealers will update the instrument panel software over-the-air (OTA) for non-PHEV vehicles, free of charge. For PHEV vehicles, dealers will inspect the instrument panel assembly, and either replace it, or update the software, free of charge. Owner letters were mailed December 5, 2025. Additional letters will be sent, anticipated in May 2026. This is a phased recall. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB08 and 25TA08. Lexus' numbers for this recall are 25LB05 and 25LA05.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V058000",
+    "date": "2025-02-06",
+    "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:HOSES, LINES/PIPING, AND FITTINGS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2024-2025 Tacoma 4-wheel drive vehicles. The rear brake hoses can be damaged if mud and dirt builds up inside the rear wheels. This can result in a brake fluid leak.",
+    "consequence": "A brake fluid leak can reduce braking ability and increase the risk of a crash.",
+    "remedy": "Dealers will replace both rear brake hoses, free of charge. Owner letters were mailed August 1, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 25TB04 and 25TA04.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V548000",
+    "date": "2024-07-23",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain Toyota 2023 GR Supra, 2024 4 Runner, Corolla, Grand Highlander, Grand Highlander Hybrid, Land Cruiser Hybrid, Tacoma, Tacoma Hybrid, 2023-2024 BZ4X, Corolla Cross Hybrid, GR Corolla, GR86, Highlander, Highlander Hybrid, Prius, Prius Prime, Sequoia Hybrid, Tundra, Tundra Hybrid, Venza Hybrid, 2023-2025 Crown, and 2025 Camry Hybrid vehicles equipped with GST accessories. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+    "remedy": "GST will mail new labels to owners, free of charge. Owner notification letters were mailed September 16, 2024. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 24R2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 161,
+  "crashes": 7,
+  "fires": 1,
+  "injuries": 33,
+  "deaths": 0,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 55,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 20,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 17,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES, HYDRAULIC",
+    "count": 15,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 10,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 20018,
+    "description": "2024 Toyota TACOMA PU/EC 4WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   },
+   {
+    "vehicleId": 20017,
+    "description": "2024 Toyota TACOMA PU/EC 2WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   },
+   {
+    "vehicleId": 20016,
+    "description": "2024 Toyota TACOMA PU/CC 4WD",
+    "overall": null,
+    "frontal": 3,
+    "side": 5,
+    "rollover": null,
+    "rolloverRiskPct": null
+   },
+   {
+    "vehicleId": 20015,
+    "description": "2024 Toyota TACOMA PU/CC 2WD",
+    "overall": null,
+    "frontal": 3,
+    "side": 5,
+    "rollover": null,
+    "rolloverRiskPct": null
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:16.326Z"
+}

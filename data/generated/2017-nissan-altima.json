@@ -1,0 +1,110 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2017,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V315000",
+    "date": "2020-05-28",
+    "component": "LATCHES/LOCKS/LINKAGES:HOOD:LATCH",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain model year 2013-2018 Nissan Altima vehicles. If the primary hood latch is inadvertently released, there is an increased likelihood that the secondary hood latch may corrode over time.",
+    "consequence": "Corrosion to the secondary latch may cause it to bind and remain in the unlatched position when the hood is closed. If the primary latch is inadvertently released again and the secondary latch is not engaged, the hood could unexpectedly open while driving, increasing the risk of a vehicle crash.",
+    "remedy": "Nissan will notify owners, and dealers will install a stronger release spring in the hood release lever, a warning label near the secondary hood latch, and an Owners Manual addendum card with instructions on how to lubricate and maintain the secondary hood latch mechanism, free of charge. Owner notification letters were mailed June 30, 2021. Owners may contact Nissan customer service at 1-800-867-7669. Note: Recall 16V-029 remains open for any unremedied 2013-2015 Altimas and this recall applies to all vehicles covered by 16V-029 even if those repairs have already been performed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V915000",
+    "date": "2018-12-19",
+    "component": "STRUCTURE:EMERGENCY:ESCAPE/EGRESS/EXIT",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2015-2017 Altima vehicles, previously remedied under recall number 17V-040. The door latch-lock cable may not have been routed properly in the rear door when the remedy was applied. As a result, the cable may interfere with the window regulator causing the rear passenger door to unlatch and inadvertently open without warning when the window is lowered.",
+    "consequence": "If the rear passenger door opens while the vehicle is moving, the rear passengers have an increased risk of injury.",
+    "remedy": "Nissan will notify owners, and dealers will secure the latch-lock cables in the correct position using the new remedy procedure, free of charge. The recall began February 5, 2019. Owners may contact Nissan customer service at 1-800-647-7669.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V040000",
+    "date": "2017-01-18",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2015-2017 Altima vehicles. The rear door latch/lock cable on the vehicles may have been improperly routed. As a result, lowering a rear window may inadvertently cause that door to unlatch and open.",
+    "consequence": "If the rear passenger doors inadvertently open while the vehicle is in motion, it may increase the risk of injury to the rear passengers.",
+    "remedy": "Nissan will notify owners, and dealers will correct the rear door latch/lock cable routing, free of charge. The recall began on February 16, 2017. Owners may contact Nissan customer service at 1-800-647-7261.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 395,
+  "crashes": 24,
+  "fires": 8,
+  "injuries": 24,
+  "deaths": 0,
+  "latestFiled": "2026-11-05",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 133,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 74,
+    "crashes": 10,
+    "fires": 0,
+    "injuries": 11,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 41,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 40,
+    "crashes": 1,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 28,
+    "crashes": 1,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11086,
+    "description": "2017 Nissan Altima 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.3
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:53.888Z"
+}

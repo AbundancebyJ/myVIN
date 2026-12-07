@@ -1,0 +1,141 @@
+{
+ "make": "Jeep",
+ "model": "Wrangler",
+ "year": 2016,
+ "nhtsaModel": "Wrangler",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V196000",
+    "date": "2024-03-14",
+    "component": "AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE",
+    "summary": "Chrysler (FCA US, LLC) (Stellantis) is recalling certain right hand drive 2016 Jeep Wrangler vehicles. Debris contamination may cause the clockspring to fail, preventing the driver's air bag from deploying in a crash.",
+    "consequence": "An air bag that does not deploy in a crash can increase the risk of injury.",
+    "remedy": "Dealers will replace the clockspring, steering wheel back cover, and steering column shrouds, free of charge. Owner notification letters were mailed April 4, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 27B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V680000",
+    "date": "2019-09-26",
+    "component": "SEAT BELTS:FRONT:ANCHORAGE",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2011-2018 Jeep Wrangler right hand drive vehicles. The driver's seat belt buckle mounting strap may fracture and separate from the seat frame.",
+    "consequence": "A separated or severed seat belt buckle strap will result in an inoperable seat belt, increasing the risk of injury in the event of a crash.",
+    "remedy": "FCA US will notify owners, and dealers will replace the driver's seat belt buckle, free of charge. Interim notices informing owners of the safety risk were mailed November 19, 2019. Owners will received a second letter and the recall began March 26, 2020. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is VA6.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V018000",
+    "date": "2019-01-15",
+    "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2010 Dodge Ram 3500, Ram 4500/5500, 2010-2011 Dodge Dakota, 2010-2014 Dodge Challenger, 2010-2015 Dodge Challenger, Chrysler 300, and 2010-2016 Jeep Wrangler vehicles. Upon deployment of the driver's frontal air bag, excessive internal pressure may cause the inflator to explode.",
+    "consequence": "In the event of a crash necessitating deployment of the passenger's frontal air bag, the inflator could explode with metal fragments striking the vehicle occupants potentially resulting in serious injury or death.",
+    "remedy": "Owners are advised not to drive their vehicle until the recall repair is complete. Chrysler will notify owners, and dealers will replace the passenger frontal air bag inflator, free of charge. The recall began February 4, 2019. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is V01.",
+    "parkIt": true,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V734000",
+    "date": "2016-10-13",
+    "component": "AIR BAGS:FRONTAL:SENSOR/CONTROL MODULE-INACTIVE",
+    "summary": "Chrysler (FCA US LLC) is recalling certain model year 2016-2017 Jeep Wrangler vehicles manufactured June 16, 2015, to August 14, 2016. In certain crash conditions, the front impact sensor wiring may be pulled until it detaches before a signal can be received by the Occupant Restraint Controller (ORC).",
+    "consequence": "If the ORC module does not receive a signal from the front impact sensor, both frontal air bags and the seat belt pretensioners will not deploy in the event of a crash, increasing the risk of injury.",
+    "remedy": "Chrysler will notify owners, and dealers will reroute the front impact sensor wiring and relocate the impact sensor branch, free of charge. The recall began on November 10, 2016. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is S76.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V288000",
+    "date": "2016-05-11",
+    "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "summary": "Chrysler (FCA US LLC) is recalling certain model year 2011-2016 Right Hand Drive Jeep Wrangler vehicles manufactured February 16, 2010, to May 2, 2016. The clockspring assembly may become contaminated with dust and cause the air bag circuit to fail.",
+    "consequence": "Failure of the air bag circuit may prevent the driver's frontal air bag from deploying in the event of a crash, increasing the risk of injury.",
+    "remedy": "Chrysler will notify owners, and dealers will replace the clockspring, wheel back cover, and column shroud, free of charge. The recall began on August 11, 2016. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is S40.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 467,
+  "crashes": 29,
+  "fires": 15,
+  "injuries": 38,
+  "deaths": 0,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "SERVICE BRAKES",
+    "count": 121,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 88,
+    "crashes": 1,
+    "fires": 4,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 78,
+    "crashes": 21,
+    "fires": 1,
+    "injuries": 27,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 74,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 57,
+    "crashes": 1,
+    "fires": 7,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10167,
+    "description": "2016 Jeep Wrangler 4DR 4WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": 3,
+    "rolloverRiskPct": 27.9
+   },
+   {
+    "vehicleId": 10166,
+    "description": "2016 Jeep Wrangler 2DR 4WD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": 3,
+    "rolloverRiskPct": 27.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:24.077Z"
+}

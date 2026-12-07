@@ -1,0 +1,85 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2022,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "nodata",
+  "items": []
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 20,
+  "crashes": 4,
+  "fires": 1,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2025-08-02",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 7,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 5,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 5,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 3,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 3,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 16821,
+    "description": "2022 Nissan Altima 4DR AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   },
+   {
+    "vehicleId": 16804,
+    "description": "2022 Nissan Altima 4DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:58.372Z"
+}

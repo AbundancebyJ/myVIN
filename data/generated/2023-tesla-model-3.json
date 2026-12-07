@@ -1,0 +1,218 @@
+{
+ "make": "Tesla",
+ "model": "Model 3",
+ "year": 2023,
+ "nhtsaModel": "Model 3",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V507000",
+    "date": "2026-08-05",
+    "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2023 Model 3 and 2020-2023 Model Y vehicles. The headlight low beams may be too bright and exceed the maximum light output. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "Headlight low beams that are too bright can reduce visibility for oncoming drivers, increasing the risk of a crash.",
+    "remedy": "Tesla Service will replace the headlights, free of charge. Interim owner notification letters explaining the safety risk were be mailed October 3, 2026. Another notice will be sent once the repair becomes available. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-17-003.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V283000",
+    "date": "2026-05-05",
+    "component": "BACK OVER PREVENTION:SOFTWARE",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2017, 2021-2023 Model 3, 2020-2023 Model Y, 2021-2023 Model S, and Model X vehicles operating software version 2026.8.6. The rearview camera image may be delayed when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A delayed rearview image reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed July 3, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-00-001.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V092000",
+    "date": "2025-02-15",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and Model Y vehicles operating software prior to 2023.38.4. The printed circuit board for the electronic power steering assist may experience an overstress condition, causing a loss of power steering assist when the vehicle reaches a stop and then accelerates again.",
+    "consequence": "A loss of power steering assist can require greater steering effort, especially at low speeds, increasing the risk of a crash.",
+    "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed March 25, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-00-004.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V935000",
+    "date": "2024-12-17",
+    "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck, 2017-2025 Model 3, and 2020-2025 Model Y vehicles. The tire pressure monitoring system (TPMS) warning light may not remain illuminated between drive cycles, failing to warn the driver of low tire pressure. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 138, \"Tire Pressure Monitoring Systems.\"",
+    "consequence": "Driving with improperly inflated tires increases the risk of a crash.",
+    "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed February 15, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-018.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V554000",
+    "date": "2024-07-24",
+    "component": "LATCHES/LOCKS/LINKAGES:HOOD:LATCH",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2024 Model 3, Model S, Model X, and 2020-2024 Model Y vehicles. The hood latch assembly may fail to detect an unlatched hood condition after the hood has been opened.",
+    "consequence": "An unlatched hood can fully open, obstructing the driver's view and increasing the risk of a crash.",
+    "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed September 24, 2024. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-012.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V376000",
+    "date": "2024-05-28",
+    "component": "SEAT BELTS:FRONT:WARNING LIGHT/DEVICES",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2024 Model S, 2015-2024 Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles. In the event of an unbelted driver, the seat belt warning light and audible chime may not activate as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A seat belt warning system that fails to alert occupants of an unbelted seat belt can increase the risk of injury during a crash.",
+    "remedy": "Tesla will release an over-the-air (OTA) software update. Owner notification letters were mailed July 26, 2024. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-008.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V051000",
+    "date": "2024-01-30",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2023 Model S, 2016-2024 Model X, 2017-2023 Model 3, 2019-2024 Model Y, and 2024 Cybertruck vehicles. An incorrect font size is displayed on the instrument panel for the Brake, Park, and Antilock Brake System (ABS) warning lights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 105, \"Hydraulic and Electric Brake Systems\" and 135, \"Light Vehicle Brake Systems.\"",
+    "consequence": "Warning lights with a smaller font size can make critical safety information on the instrument panel difficult to read, increasing the risk of a crash.",
+    "remedy": "Tesla began releasing an over-the-air (OTA) software update, free of charge. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-003.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "23V838000",
+    "date": "2023-12-12",
+    "component": "ELECTRICAL SYSTEM:ADAS:AUTONOMOUS/SELF DRIVING:SOFTWARE",
+    "summary": "Tesla, Inc. (Tesla) is recalling 2012-2023 Model S, 2016-2023 Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles equipped with all versions of Autosteer leading up to the version(s) that contains the recall remedy. In certain circumstances when Autosteer is engaged, the prominence and scope of the feature's controls may not be sufficient to prevent driver misuse of the SAE Level 2 advanced driver-assistance feature.",
+    "consequence": "In certain circumstances when Autosteer is engaged, and the driver does not maintain responsibility for vehicle operation and is unprepared to intervene as necessary or fails to recognize when Autosteer is canceled or not engaged, there may be an increased risk of a crash.",
+    "remedy": "Tesla will release an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed February 10, 2024. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-23-00-008.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "23V434000",
+    "date": "2023-06-19",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and Model Y vehicles. The pyrotechnic battery disconnect may be defective.",
+    "consequence": "A defective battery disconnect may not isolate the vehicle's high voltage battery after a crash or fault detection, increasing the risk of electrical shock and injury.",
+    "remedy": "Tesla Service will replace the pyrotechnic battery disconnect, free of charge. Owner notification letters were mailed August 18, 2023. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-23-16-005.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V085000",
+    "date": "2023-02-15",
+    "component": "STEERING:AUTOMATED/ADAPTIVE STEERING",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2016-2023 Model S, Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles equipped with Full Self-Driving Beta (FSD Beta) software or pending installation. The FSD Beta system may allow the vehicle to act unsafe around intersections, such as traveling straight through an intersection while in a turn-only lane, entering a stop sign-controlled intersection without coming to a complete stop, or proceeding into an intersection during a steady yellow traffic signal without due caution. In addition, the system may respond insufficiently to changes in posted speed limits or not adequately account for the driver's adjustment of the vehicle's speed to exceed posted speed limits.",
+    "consequence": "FSD Beta software that allows a vehicle to exceed speed limits or travel through intersections in an unlawful or unpredictable manner increases the risk of a crash.",
+    "remedy": "Tesla will release an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed April 15, 2023. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-23-00-001.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "22V844000",
+    "date": "2022-11-15",
+    "component": "EXTERIOR LIGHTING:TAIL LIGHTS",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and 2020-2023 Model Y vehicles. One or both taillights may intermittently fail to illuminate.",
+    "consequence": "A taillight that fails to illuminate may reduce the visibility of the vehicle, increasing the risk of a crash.",
+    "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed January 14, 2023. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-22-00-016.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "21V834000",
+    "date": "2021-10-25",
+    "component": "AIR BAGS:SIDE/WINDOW:CURTAIN",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2021, 2023 Model 3 vehicles. The left and/or right side curtain air bag may have been improperly secured to the roof rail, which could result in a twisted air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 214, \"Side Impact Protection\" and 226, \"Ejection Mitigation.\"",
+    "consequence": "A twisted side curtain air bag may improperly deploy, increasing the risk of injury or occupant ejection during a crash.",
+    "remedy": "Tesla Service will inspect and realign the left and right side curtain air bag as necessary, free of charge. Owner notification letters were mailed December 23, 2021. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-21-20-006.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 438,
+  "crashes": 75,
+  "fires": 1,
+  "injuries": 52,
+  "deaths": 1,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 184,
+    "crashes": 32,
+    "fires": 1,
+    "injuries": 15,
+    "deaths": 1
+   },
+   {
+    "component": "STEERING",
+    "count": 93,
+    "crashes": 16,
+    "fires": 0,
+    "injuries": 9,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 71,
+    "crashes": 22,
+    "fires": 0,
+    "injuries": 18,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 55,
+    "crashes": 21,
+    "fires": 0,
+    "injuries": 10,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 52,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19945,
+    "description": "2023 Tesla Model 3 4 DR AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 6.6
+   },
+   {
+    "vehicleId": 19944,
+    "description": "2023 Tesla Model 3 4 DR RWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 6.6
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:00.896Z"
+}

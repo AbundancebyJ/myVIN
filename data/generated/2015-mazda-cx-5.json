@@ -1,0 +1,130 @@
+{
+ "make": "Mazda",
+ "model": "CX-5",
+ "year": 2015,
+ "nhtsaModel": "CX-5",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "16V644000",
+    "date": "2016-09-06",
+    "component": "STRUCTURE:BODY:HATCHBACK/LIFTGATE",
+    "summary": "Mazda North American Operations (Mazda) is recalling certain model year 2010-2013 Mazda3 and Mazdaspeed3 vehicles manufactured November 18, 2008, to June 8, 2013, 2012-2015 Mazda5 vehicles manufactured October 26, 2010, to June 22, 2015, 2016 CX-3 vehicles manufactured June 1, 2015, to December 26, 2015, and 2013-2016 CX-5 vehicles manufactured December 15, 2011, to December 26, 2015. On the affected vehicles, the lift gate support struts may corrode, possibly causing the struts to break and/or the lift gate to drop unexpectedly.",
+    "consequence": "If the lift gate falls unexpectedly, it may hit the user, increasing their risk of injury.",
+    "remedy": "Mazda dealers will replace the both lift gate supports, free of charge, however parts are not currently available. The recall began April 2017. Owners may contact Mazda customer service at 1-800-222-5500. Mazda's number for this recall is 9916H.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V203000",
+    "date": "2016-04-11",
+    "component": "STEERING",
+    "summary": "Mazda North American Operations (Mazda) is recalling certain model year 2016 CX-3 vehicles manufactured June 1, 2015, to December 2, 2015, 2013-2014 Mazda2 vehicles manufactured July 3, 2013, to August 8, 2014, 2014-2016 CX-5 vehicles manufactured January 19, 2013, to December 2, 2015, and 2013-2015 CX-9 vehicles manufactured December 6, 2012, to July 31, 2015. The lower mounting nuts and bolts that attach the front strut assembly to the steering knuckle may loosen, allowing the steering knuckle to separate.",
+    "consequence": "If the steering knuckle separates from the strut assembly, it can cause a loss of steering control, increasing the risk of a crash.",
+    "remedy": "Mazda will notify owners, and dealers will inspect the lower mounting nuts and bolts that secure the front strut assembly to the steering knuckle. If the bolts are loose, they will be replaced and then correctly tightened, free of charge. The recall is expected to begin May 20, 2016. Owners may contact Mazda customer service at 1-800-222-5500. Mazda's number for this recall is 9316D.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V064000",
+    "date": "2016-02-03",
+    "component": "FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:FILLER PIPE AND CAP",
+    "summary": "Mazda North American Operations (Mazda) is recalling certain model year 2014-2016 Mazda CX-5 vehicles manufactured June 27, 2013, to February 2, 2016. The affected vehicles have a fuel filler pipe that may rupture in the event of a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 301, \"Fuel System Integrity.\"",
+    "consequence": "A rupture of the fuel filler pipe may result in a fuel leak, increasing the risk of a fire.",
+    "remedy": "Mazda will notify owners, and dealers will alter the attachment between the fuel filler pipe and the left rear side of the bracket of the fuel filler pipe, free of charge. The recall began on February 25, 2016. Owners may contact Mazda customer service at 1-800-222-5500, option 6. Mazda's number for this recall is 9216B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16E002000",
+    "date": "2016-01-19",
+    "component": "VISIBILITY:WINDSHIELD",
+    "summary": "Pilkington North America, Inc. (Pilkington) is recalling certain replacement windshields, model FW04026 GTY, manufactured November 23, 2015, to December 16, 2015 for use in Mazda CX-5 vehicles that are equipped with the Smart City Brake Support system. The affected windshields have a bracket mounted on the inside to hold a laser sensor or LIDAR device for the Smart City Brake Support system. These brackets were improperly affixed with only tape instead of tape and urethane and therefore may loosen.",
+    "consequence": "If the bracket loosens or detaches from the windshield, the safety features of the Smart City Brake Support system may be disabled and therefore increase the risk of a crash.",
+    "remedy": "Pilkington will contact the wholesalers and retailers that purchased the windshields to try to identify the affected customers. The affected windshields will be replaced, free of charge. This recall began on February 15, 2016. Owners may contact Pilkington at 1-844-278-7230.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 133,
+  "crashes": 11,
+  "fires": 0,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2025-09-10",
+  "top": [
+   {
+    "component": "STRUCTURE",
+    "count": 27,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 19,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 14,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 14,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 12,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9008,
+    "description": "2015 Mazda CX-5 SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   },
+   {
+    "vehicleId": 9007,
+    "description": "2015 Mazda CX-5 SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:45.643Z"
+}

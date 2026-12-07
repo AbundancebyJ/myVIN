@@ -1,0 +1,85 @@
+{
+ "make": "Mazda",
+ "model": "CX-5",
+ "year": 2021,
+ "nhtsaModel": "CX-5",
+ "recalls": {
+  "status": "nodata",
+  "items": []
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 153,
+  "crashes": 10,
+  "fires": 0,
+  "injuries": 8,
+  "deaths": 0,
+  "latestFiled": "2026-11-22",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 82,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 19,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 14,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 12,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 12,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15172,
+    "description": "2021 Mazda CX-5 SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   },
+   {
+    "vehicleId": 15166,
+    "description": "2021 Mazda CX-5 SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:48.275Z"
+}

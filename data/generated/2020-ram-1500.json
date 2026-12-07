@@ -1,0 +1,258 @@
+{
+ "make": "Ram",
+ "model": "1500",
+ "year": 2020,
+ "nhtsaModel": "1500",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V495000",
+    "date": "2026-07-30",
+    "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2026 Ram 1500 vehicles. The second-row center and left-side seat belt buckle anchors may have been improperly installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+    "consequence": "An improperly installed seat belt buckle anchor may fail to properly restrain occupants, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and attach the seat belt buckle anchor to the body structure as necessary, free of charge. Owner notification letters are expected to be mailed August 18, 2026. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 67D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on August 6, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V298000",
+    "date": "2025-05-08",
+    "component": "AIR BAGS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2024 Ram 1500 vehicles. The driver's side air bag may not be connected properly, which can cause the air bag not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A driver's side air bag that does not deploy as intended increases the risk of injury in a crash.",
+    "remedy": "Dealers secured the connectors for the air bag, free of charge. All vehicles have been remedied. Owner notification letters were mailed May 27, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 08C.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V754000",
+    "date": "2024-10-10",
+    "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2023 Ram 1500 Classic vehicles equipped with heated trailer tow rearview mirrors. The mirror glass may detach from the driver's side heated trailer tow rearview mirror. As such these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "Detached mirror glass can reduce driver visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the mirror glass, free of charge. Owner notification letters were mailed December 5, 2024. Owners may contact FCA Customer Service at 1-800-853-1403. FCA's number for this recall is 86B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V904000",
+    "date": "2022-12-08",
+    "component": "STRUCTURE:BODY:TAILGATE:HINGE AND ATTACHMENTS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2022 Ram 1500, 2500, and 3500 pickup trucks. The tailgate may not latch properly due to misaligned tailgate strikers, which could result in the tailgate opening while driving.",
+    "consequence": "An unintended tailgate opening while driving may result in a loss of unsecured cargo, possibly creating a road hazard and increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the tailgate striker alignment to the box latch and adjust, if necessary, free of charge. Owner notification letters were mailed December 22, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is ZB8.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V767000",
+    "date": "2022-10-13",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2022 Jeep Wrangler, Ram 1500, and 2021-2022 Jeep Gladiator vehicles equipped with 3.0L diesel engines. The high pressure fuel pump (HPFP) may fail, causing an engine stall.",
+    "consequence": "An engine stall can increase the risk of a crash.",
+    "remedy": "Dealers will replace the HPFP and inspect and replace additional fuel system components, as necessary, free of charge. Owner notification letters were mailed October 17, 2023. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is Z96.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V638000",
+    "date": "2022-08-25",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2020-2021 Jeep Wrangler, RAM 1500 and 2021 Jeep Gladiator vehicles. A radio software error may prevent the rearview image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will update the radio software, free of charge. Owner notification letters were mailed October 6, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA, LLC's number for this recall is Z86.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V632000",
+    "date": "2021-08-12",
+    "component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2015-2020 Ram 1500 Classic, 2015-2016 Ram 3500, and Ram 2500 vehicles, and 2016 Ram 3500 Cab Chassis with a gross vehicle weight rating less than 10,000 lbs. The side air bag inflatable curtain (SABIC) inflator end cap may detach from the inflator, or the inflator sidewall may rupture.",
+    "consequence": "A separated inflator end cap or inflator rupture can allow compressed gas to escape, resulting in the end cap or other components being propelled into the vehicle, increasing the risk of injury or crash.",
+    "remedy": "Dealers will inspect and replace as necessary, the SABIC assemblies, free of charge. Interim owner notification letters were mailed on October 4, 2021. Owner notification letters were mailed on May 26, 2022. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is Y55.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V622000",
+    "date": "2020-10-08",
+    "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES:EXTERIOR",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2020 Ram 2500 and 1500 vehicles. The driver side mirror glass can detach from the backing plate and no longer provide a reflective surface. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "Missing driver side mirror glass reduces visibility and increases the risk of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will replace the driver side mirror glass, free of charge. The recall began November 5, 2020. Owners may contact FCA US customer service at 1-800-853-1403. Chrysler's number for this recall is W70.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V580000",
+    "date": "2020-09-24",
+    "component": "SEAT BELTS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019 Jeep Wrangler and Ram 2500, 2019-2020 Ram 1500 and 2020 Jeep Gladiator vehicles. In the event of a crash, a front seat belt retractor may not properly slow the occupant's forward movement after locking.",
+    "consequence": "In the event of a crash, if the front seat belts fail to lock, there is an increased risk of injury.",
+    "remedy": "Chrysler will notify owners, and dealers will replace the front seat belt retractors, free of charge. The recall began November 12, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W67.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V191000",
+    "date": "2020-09-10",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2020 Jeep Gladiator and Jeep Cherokee, 2019-2020 Ram 1500 Pickup, Ram 2500 Pickup, Ram 3500 Pickup, Chrysler Pacifica, Dodge Durango, Jeep Grand Cherokee, Jeep Wrangler, and Jeep Renegade and 2019 Dodge Challenger vehicles equipped with 8.4\" or 12\" radio displays. A software error can cause the rearview camera image to remain displayed after the vehicle has been shifted out of reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rearview Mirrors.\"",
+    "consequence": "The lingering rearview image can distract the driver, increasing the risk of a crash.",
+    "remedy": "Chrysler has notified owners, and dealers will update the radio display software, free of charge. Optionally, owners can choose to remotely update their software via an Over-The-Air (OTA) update available as of May 1, 2020. The recall began April 27, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W30-W37.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "20V513000",
+    "date": "2020-08-27",
+    "component": "VEHICLE SPEED CONTROL:ACCELERATOR PEDAL",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019-2020 Ram 1500 vehicles equipped with adjustable pedals. In certain accelerator pedal positions, the floormats may prevent the pedal from returning to the normal resting (idle) position.",
+    "consequence": "A pedal that does not return as expected may affect the vehicle's deceleration, thereby increasing the risk of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will modify the driver's floormat to remove the potential for pedal interference, free of charge. The recall began September 10, 2020. Owners may contact FCA US LLC customer service at 1-800-853-1403. Chrysler's number for this recall is W63.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V374000",
+    "date": "2020-06-25",
+    "component": "AIR BAGS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2020 Ram Promaster vans and 1500 pickups. The affected vehicles may have an improperly crimped diffuser in the side curtain airbag which may result in the diffuser detaching from the inflator in the event of an air bag deployment.",
+    "consequence": "In the event of a crash, if the diffuser detaches from the inflator during air bag deployment, the air bag may not inflate properly, increasing the risk of injury.",
+    "remedy": "FCA US will notify owners, and dealers will replace the side curtain air bag assemblies, free of charge. The recall began July 16, 2020. Owners may contact FCA US customer service at 1-800-853-1403. FCA US's number for this recall is W52.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V208000",
+    "date": "2020-04-09",
+    "component": "VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019-2020 Ram 1500, 1500 Classic and Jeep Compass vehicles. The windshield wiper arm or arms may loosen, possibly causing the wipers to not operate properly and reduce the driver's visibility in certain weather conditions.",
+    "consequence": "Reduced visibility increases the risk of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will tighten the wiper nuts, free of charge. The recall began April 27, 2020. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is W25.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V407000",
+    "date": "2019-05-31",
+    "component": "AIR BAGS",
+    "summary": "Chrysler (FCA US LLC) is recalling certain 2019-2020 Ram 1500 vehicles. The flash memory of the Occupant Restraint Controller (ORC) may become corrupted, disabling the vehicle's air bags and seat belt pretensioners.",
+    "consequence": "Disabled air bags and seat belt pretensioners increase the risk of injury in the event of a crash.",
+    "remedy": "Chrysler will notify owners, and dealers will reprogram the ORC or replace it as necessary, free of charge. The recall began June 20, 2019. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's numbers for this recall are V61 and V71.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 658,
+  "crashes": 25,
+  "fires": 7,
+  "injuries": 15,
+  "deaths": 1,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 169,
+    "crashes": 0,
+    "fires": 6,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 160,
+    "crashes": 1,
+    "fires": 5,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 66,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 1
+   },
+   {
+    "component": "STEERING",
+    "count": 66,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 54,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 14281,
+    "description": "2020 Ram 1500 Crew PU/CC 4WD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 14280,
+    "description": "2020 Ram 1500 Quad PU/EC 4WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 14255,
+    "description": "2020 Ram 1500 Crew PU/CC 2WD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   },
+   {
+    "vehicleId": 14254,
+    "description": "2020 Ram 1500 Quad PU/EC 2WD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:40.356Z"
+}

@@ -43,12 +43,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 241,
-  "crashes": 24,
+  "total": 242,
+  "crashes": 25,
   "fires": 5,
   "injuries": 13,
   "deaths": 0,
-  "latestFiled": "2026-10-16",
+  "latestFiled": "2026-12-01",
   "top": [
    {
     "component": "ELECTRICAL SYSTEM",
@@ -76,8 +76,8 @@
    },
    {
     "component": "AIR BAGS",
-    "count": 17,
-    "crashes": 12,
+    "count": 18,
+    "crashes": 13,
     "fires": 0,
     "injuries": 12,
     "deaths": 0
@@ -115,5 +115,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:29.575Z"
+ "fetchedAt": "2026-12-07T04:54:29.040Z"
 }

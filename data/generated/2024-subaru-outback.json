@@ -1,0 +1,52 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2024,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "nodata",
+  "items": []
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 2,
+  "crashes": 0,
+  "fires": 0,
+  "injuries": 0,
+  "deaths": 0,
+  "latestFiled": "2024-10-21",
+  "top": [
+   {
+    "component": "EQUIPMENT",
+    "count": 1,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 1,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19381,
+    "description": "2024 Subaru Outback SW AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:23.393Z"
+}

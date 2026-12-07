@@ -1,0 +1,130 @@
+{
+ "make": "Nissan",
+ "model": "Rogue",
+ "year": 2024,
+ "nhtsaModel": "Rogue",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V080000",
+    "date": "2026-02-12",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2023-2025 Rogue vehicles equipped with 3-cylinder 1.5L variable compression turbo (VC-Turbo) engines. Increased temperatures can break down the engine oil, which may cause the engine bearings to seize and become damaged, leading to engine failure.",
+    "consequence": "Engine failure can cause a loss of drive power, increasing the risk of a crash. A bearing failure may cause a breach in the engine block, allowing hot oil to be discharged, increasing the risk of an engine fire.",
+    "remedy": "Dealers will reprogram the engine control module (ECM) software, inspect for diagnostic trouble codes, and test drive the vehicle, free of charge. The dealer may also inspect the oil pan for metal debris, and replace the engine if necessary. Repairs will be performed free of charge. Owner notification letters were mailed April 8, 2026. Owners may contact Nissan's customer service at 800-647-7261. Nissan's numbers for this recall are R25E2 and R25E3. This recall expands previous NHTSA recall number 25V437. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 27, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V081000",
+    "date": "2026-02-12",
+    "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM:THROTTLEBODY/MANIFOLD",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024-2025 Rogue vehicles equipped with 3-cylinder 1.5L variable compression turbo (VC-Turbo) engines. The gears in the electronic throttle body assembly may break.",
+    "consequence": "Broken throttle body gears can cause a loss of drive power, increasing the risk of a crash.",
+    "remedy": "Dealers will reprogram the engine control module (ECM) software and inspect and replace the electronic throttle body assembly as necessary, free of charge. Owner notification letters were mailed April 8, 2026. Owners may contact Nissan's customer service at 800-647-7261. Nissan's numbers for this recall are R25E2, R25E3 and R25A9. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 27, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V437000",
+    "date": "2025-06-27",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2021-2024 Rogue, 2019-2020 Altima, 2019-2022 Infiniti QX50, and 2022 Infiniti QX55 vehicles equipped with 3-cylinder 1.5L or 4-cylinder 2.0L variable compression turbo (VC-Turbo) engines. The engine bearings may have manufacturing defects that can lead to engine failure.",
+    "consequence": "Engine failure increases the risk of a crash. A bearing failure may cause a breach in the engine block, allowing hot oil to be discharged, increasing the risk of an engine fire.",
+    "remedy": "Dealers will reprogram the engine control module (ECM) software, free of charge. Owner letters were mailed April 8, 2026. Owners may contact Nissan's customer service at 800-647-7261 or Infiniti's customer service at 1-800-662-6200. Nissan's numbers for this recall are R25A8/A9 and R25B1/B2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V748000",
+    "date": "2024-10-03",
+    "component": "BACK OVER PREVENTION",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024-2025 Rogue and 2025 INFINITI QX80 vehicles. A software error may cause the rearview camera to display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "The loss of the rearview camera image while in reverse can reduce the driver's rear visibility, increasing the risk of a crash.",
+    "remedy": "The in-vehicle infotainment software will be updated by an over-the-air (OTA) software update or by a dealer, free of charge. Owner notification letters were mailed December 2, 2024. Owners may contact Nissan's customer service at 800-647-7261 or INFINITI's customer service at 1-800-662-6200. Nissan's numbers for this recall are R24B3 and R24B4.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 250,
+  "crashes": 6,
+  "fires": 2,
+  "injuries": 6,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 75,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 48,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY",
+    "count": 35,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 29,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 29,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19580,
+    "description": "2024 Nissan Rogue SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   },
+   {
+    "vehicleId": 19579,
+    "description": "2024 Nissan Rogue SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:56.041Z"
+}

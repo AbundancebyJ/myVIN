@@ -1,0 +1,110 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2019,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "21V587000",
+    "date": "2021-07-29",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2019-2020 Ascent, 2018 Forester, 2018-2020 Impreza, Legacy, Outback, 2018-2019 BRZ, WRX, and Toyota 86 vehicles. The low-pressure fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the low-pressure fuel pump, free of charge. Owner notification letters were mailed September 24, 2021. Subaru and Toyota owners may call customer service at 1-844-373-6614. Subaru's number for this recall is WRG-21.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V218000",
+    "date": "2020-04-16",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2019 Impreza, Outback, Legacy, and Ascent vehicles. The low pressure fuel pump may become inoperative.",
+    "consequence": "If the low pressure fuel pump fails, the engine may stall without the ability to restart the vehicle, increasing the risk of a crash.",
+    "remedy": "Subaru will notify owners, and dealers will replace the low pressure fuel pump, free of charge. The recall began June 4, 2020. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRD-20.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V493000",
+    "date": "2019-06-26",
+    "component": "STRUCTURE",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2019 Legacy and Outback vehicles. Spot welds located on the duct below the cowl panel may have been improperly applied, impacting the vehicle's body strength.",
+    "consequence": "In the event of a crash, the reduced strength of the vehicle body may increase the risk of injury.",
+    "remedy": "Subaru will notify owners, and dealers will inspect the vehicles and repair or repurchase the vehicle, as necessary, free of charge. The recall began July 26, 2019. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WUH-93.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1037,
+  "crashes": 24,
+  "fires": 2,
+  "injuries": 18,
+  "deaths": 0,
+  "latestFiled": "2026-11-13",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 364,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 326,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY",
+    "count": 63,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 39,
+    "crashes": 4,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 36,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 13399,
+    "description": "2019 Subaru Outback SW AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:18.554Z"
+}

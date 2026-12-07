@@ -1,0 +1,119 @@
+{
+ "make": "Honda",
+ "model": "CR-V",
+ "year": 2016,
+ "nhtsaModel": "CR-V",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V858000",
+    "date": "2023-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V, HR-V, Ridgeline, Odyssey, Acura ILX, MDX, MDX Hybrid, RDX, RLX, TLX, 2019-2022 Honda Insight, Passport, 2020 Honda CR-V Hybrid, 2018-2019 Honda Clarity PHEV, Fit, and 2015-2020 Honda Accord Hybrid, Pilot, Acura NSX vehicles. The fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the fuel pump module, free of charge. Owner letters were mailed September 6, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are KGC and KGD. This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V305000",
+    "date": "2017-05-04",
+    "component": "ENGINE",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2015-2016 Honda CR-V vehicles that recently received a replacement engine. The replacement engine may have been built with the wrong pistons, potentially affecting the engine's performance.",
+    "consequence": "The reduced performance may result in an engine stall, increasing the risk of a crash.",
+    "remedy": "Honda will notify owners, and dealers will inspect the engines and replace the incorrect components, as necessary, free of charge. The recall began June 20, 2017. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is KF6.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V714000",
+    "date": "2015-10-29",
+    "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+    "summary": "American Honda Motor Company, Inc. (Honda) is recalling certain model year 2016 CR-V vehicles manufactured October 12, 2015, to October 19, 2015. The metal housing surrounding the driver's air bag inflator in these vehicles may have been manufactured incorrectly.",
+    "consequence": "In the event of a crash necessitating deployment of the driver's frontal air bag, the inflator could rupture with metal fragments striking the driver or other occupants resulting in serious injury or death.",
+    "remedy": "Honda will notify owners, and dealers will replace the driver side frontal air bag module, free of charge. The recall began in November 2015. Owners may contact Honda customer service at 1-888-234-2138. Honda'a number for this recall is JV9.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 398,
+  "crashes": 41,
+  "fires": 4,
+  "injuries": 36,
+  "deaths": 0,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 104,
+    "crashes": 6,
+    "fires": 3,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 66,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 65,
+    "crashes": 5,
+    "fires": 2,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 45,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 32,
+    "crashes": 16,
+    "fires": 0,
+    "injuries": 18,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10171,
+    "description": "2016 Honda CR-V SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 10170,
+    "description": "2016 Honda CR-V SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:38.747Z"
+}

@@ -1,0 +1,185 @@
+{
+ "make": "Ford",
+ "model": "Escape",
+ "year": 2015,
+ "nhtsaModel": "Escape",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V011000",
+    "date": "2026-01-16",
+    "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Focus, 2013-2019 Escape, and 2015-2016 MKC vehicles equipped with a 2.0L engine. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+    "consequence": "An electrical short circuit can increase the risk of a fire.",
+    "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V695000",
+    "date": "2025-10-14",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT, Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles. The rearview camera may display a distorted, intermittent, or blank image when the vehicle is in reverse.",
+    "consequence": "A rearview camera that fails to properly display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on October 25, 2025. Additional letters will be mailed once the final remedy is available on each phase. Mustang owner notification letters were mailed January 2, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 14, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V413000",
+    "date": "2022-06-10",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2019 Escape, 2013-2018 C-Max, 2013-2016 Fusion, 2013-2021 Transit Connect, and 2015-2018 Edge vehicles. The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+    "consequence": "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction. Additionally, the vehicle may roll after the driver selects the 'Park' position. Either scenario increases the risk of a crash or injury.",
+    "remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge. Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022. Remedy parts are expected to be available in 4th Quarter 2022. Owner notification letters were mailed October 27, 2022. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S43.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V254000",
+    "date": "2022-04-14",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015 Escape vehicles equipped with 2.0L engines. The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+    "consequence": "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction. Additionally, the vehicle may roll after the driver selects the 'Park' position. Either scenario increases the risk of a crash or injury.",
+    "remedy": "Dealers will replace the under hood shifter bushing and add a protective cap over the shift cable bushing, free of charge. Owner notification letters were mailed May 27, 2022. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S25.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V331000",
+    "date": "2020-06-08",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2011-2014 Fiesta, 2013-2014 Fusion, 2015 Mustang, 2013-2015 Escape and C-Max, 2012-2015 Focus, 2014-2016 Transit Connect, 2013-2014 Lincoln MKZ, and 2015 MKC vehicles. These vehicles were previously recalled and repaired under recalls 15V-246, 16V-643 or 17V-210, however the repair may not have been completed properly. A component within the door latches may break making the doors difficult to latch and/or leading the driver or a passenger to believe a door is securely closed when, in fact, it is not.",
+    "consequence": "A door that is not securely latched could open while the vehicle is in motion, increasing the risk of injury to a vehicle occupant.",
+    "remedy": "Ford will notify owners, and dealers will inspect the latch date codes to confirm if the repair was done correctly, and replace the side door latches if necessary, free of charge. Owners will also have the option to inspect their own vehicle's door latches and enter the date codes into a website to determine if the latches are correct. Owner notification letters were mailed on July 27, 2020. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 20S30.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V472000",
+    "date": "2017-07-25",
+    "component": "SEAT BELTS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2014 Ford F-150 and E-350, 2014-2015 Ford Escape, and 2015 Lincoln MKC vehicles. Improperly manufactured bolts may have been used to install certain seats, seatbacks, seatbelt buckles, or seatbelt anchors on these vehicles.",
+    "consequence": "The improperly manufactured bolts may fracture. If a seat, seatback, or seatbelt anchor attaching bolt fractures, the affected component may not be properly secured, increasing the risk of injury in the event of a crash.",
+    "remedy": "Ford will notify owners, and dealers will replace the affected bolts, free of charge. Interim notices informing owners of the safety risk were mailed September 8, 2017. Owners will receive a second notice when remedy parts become available in the fourth quarter of 2017. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 17S17.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V643000",
+    "date": "2016-09-06",
+    "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2012-2015 Ford Focus, 2013-2015 Ford Escape and Ford C-MAX, 2015 Lincoln MKC and Ford Mustang, and 2014-2016 Ford Transit Connect vehicles. A component within the door latches may break, preventing the doors from latching and/or leading the driver or a passenger to believe a door is securely closed when, in fact, it is not.",
+    "consequence": "A door that is not securely latched could open while the vehicle is in motion, increasing the risk of injury to a vehicle occupant.",
+    "remedy": "Ford will notify owners, and dealers will replace the door latches with an improved part, free of charge. The recall began on January 27, 2017. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 16S30.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V436000",
+    "date": "2015-07-08",
+    "component": "ELECTRICAL SYSTEM:IGNITION",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2015 Ford Escape vehicles manufactured April 1, 2014, to June 12, 2015, Ford Focus vehicles manufactured June 17, 2014, to June 12, 2015, and Ford C-Max vehicles manufactured April 22, 2014, to June 12, 2015. In the affected vehicles, the engine may continue to run after the key or the START/STOP engine button is turned to off. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection and Rollaway Prevention.\"",
+    "consequence": "If the engine does not turn off as expected, someone could move the transmission shifter out of park and the vehicle may move unintentionally, increasing the risk of a crash.",
+    "remedy": "Ford will notify owners, and dealers will update the body control module software, free of charge. The recall began on July 27, 2015. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 15C06.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V406000",
+    "date": "2015-06-24",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Ford Motor Company (Ford) is recalling certain model year 2014-2015 Ford Escape vehicles manufactured May 19, 2014, to February 6, 2015, and Transit Connect vehicles manufactured May 11, 2014, to July 2, 2015. Due to a software incompatibility issue, the instrument panel cluster be inoperative including a blank multiple functional display (MFD), and non-functional warning chimes, messages and warning lights. Specific warning chimes, messages and warning lights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 101, \"Control and Displays.\"",
+    "consequence": "If the instrument cluster is inoperative, the driver of may not be warned of safety related issues such as low tire pressures or disabled air bags, increasing the risk of personal injury or a crash.",
+    "remedy": "Ford will notify owners, and dealers will update the instrument panel software, free of charge. The recall began on August 4, 2015. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 15C03.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1166,
+  "crashes": 31,
+  "fires": 20,
+  "injuries": 35,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 288,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 240,
+    "crashes": 4,
+    "fires": 9,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "BACK OVER PREVENTION",
+    "count": 194,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 137,
+    "crashes": 2,
+    "fires": 10,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 81,
+    "crashes": 5,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9271,
+    "description": "2015 Ford Escape SUV FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   },
+   {
+    "vehicleId": 9270,
+    "description": "2015 Ford Escape SUV AWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:37.681Z"
+}

@@ -1,0 +1,99 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2023,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V526000",
+    "date": "2023-07-27",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:FLUID/LUBRICANT:PUMP",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2023-2024 Palisade Tucson, 2023 Sonata, Elantra, and Kona vehicles. The electronic controller for the Idle Stop & Go oil pump assembly may contain damaged electrical components that can cause the pump controller to overheat.",
+    "consequence": "An electric oil pump assembly that overheats increases the risk of a vehicle fire.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will inspect and replace the electric oil pump controller, as necessary, free of charge. Owner notification letters were mailed starting September 7, 2023. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 246.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V632000",
+    "date": "2022-08-18",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2022 Elantra N and 2022-2023 Elantra vehicles. The emblem on the cover of the driver's front air bag may not have been welded properly, which can result in the emblem detaching upon deployment.",
+    "consequence": "A detached air bag cover emblem may strike a vehicle occupant, which can increase the risk of injury.",
+    "remedy": "Dealers will replace the air bag, free of charge. Owner notification letters were mailed October 14, 2022. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 234.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 105,
+  "crashes": 8,
+  "fires": 0,
+  "injuries": 6,
+  "deaths": 0,
+  "latestFiled": "2026-11-19",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 27,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 21,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 20,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "LANE DEPARTURE",
+    "count": 10,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 9,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 17095,
+    "description": "2023 Hyundai Elantra 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 10.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:05.539Z"
+}

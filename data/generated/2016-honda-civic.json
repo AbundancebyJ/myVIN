@@ -1,0 +1,141 @@
+{
+ "make": "Honda",
+ "model": "Civic",
+ "year": 2016,
+ "nhtsaModel": "Civic",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V332000",
+    "date": "2026-05-22",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2021, 2023 Acura TLX, 2019-2024 RDX, 2017-2020, 2022-2026 MDX, 2017-2021, 2023, 2025 Honda Ridgeline, 2017-2022 Pilot, 2019-2021 Passport, 2018-2026 Odyssey, 2019-2022 Insight, 2019-2021 HR-V, 2018-2020 Fit, 2020-2022 CR-V Hybrid, 2017-2022 CR-V, 2017-2018, 2021 Civic Type R, 2017-2021 Civic hatchback, 2016-2020 Civic coupe, 2016-2022 Civic, 2017-2022 Accord Hybrid, and 2016-2022 Accord vehicles. The front passenger seat weight sensor may crack and short circuit, which can cause the air bags to deploy unintentionally during a crash.",
+    "consequence": "Air bags that deploy unintentionally during a crash increase the risk of injury.",
+    "remedy": "Dealers will replace the seat weight sensors, free of charge. Owner notification letters were mailed July 7, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BOL, WO9, OOA, WOM, XOH, NOC, POD, BOE, UOF, POB, EOG, AOI, QO8, TOJ, DO7, and SOK. This recall expands previous NHTSA recall number 24V064. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning May 29, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V858000",
+    "date": "2023-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V, HR-V, Ridgeline, Odyssey, Acura ILX, MDX, MDX Hybrid, RDX, RLX, TLX, 2019-2022 Honda Insight, Passport, 2020 Honda CR-V Hybrid, 2018-2019 Honda Clarity PHEV, Fit, and 2015-2020 Honda Accord Hybrid, Pilot, Acura NSX vehicles. The fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the fuel pump module, free of charge. Owner letters were mailed September 6, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are KGC and KGD. This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V725000",
+    "date": "2016-10-11",
+    "component": "PARKING BRAKE",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain model year 2016 Honda Civic two door and four door 1.5L turbo and 2.0L vehicles. The electric parking brake (EPB) may not engage if it is applied immediately after turning the ignition off.",
+    "consequence": "If the EPB is not applied, the vehicle may roll away, increasing the risk of a crash.",
+    "remedy": "Honda will notify owners, and dealers will update the vehicle's software to allow the EPB to engage immediately after the ignition is turned off, free of charge. The recall began on November 8, 2016. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is KC6.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V526000",
+    "date": "2016-07-11",
+    "component": "EXTERIOR LIGHTING",
+    "summary": "American Honda Motor Co. (Honda) is recalling certain model year 2016 Civic 2-Door vehicles manufactured February 23, 2016, through May 20, 2016. The affected vehicles may have a damaged LED side marker light circuit board inside the taillight assembly, making the marker light inoperable. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Assoc. Equipment.\"",
+    "consequence": "If a side marker light does not function, vehicle visibility can be decreased to other drivers, increasing the risk of a crash.",
+    "remedy": "Honda will notify owners, and dealers will inspect both the taillight assemblies, replacing them as necessary, free of charge. The recall began on August 31, 2016. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is KB8.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V074000",
+    "date": "2016-02-09",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain model year 2016 Civic vehicles manufactured September 22, 2015, to February 3, 2016 and equipped with 2.0L engines. The affected vehicles have engines with piston assemblies that may have been manufactured without a piston wrist pin circlip or with an incorrectly installed piston wrist pin circlip.",
+    "consequence": "If a circlip is missing or incorrectly installed, the piston wrist pin may not be secure and may drift and damage the engine cylinder causing the engine to seize, and increasing the risk of a crash or a fire.",
+    "remedy": "Honda will notify owners, and dealers will inspect and replace the piston assemblies and damaged engine components, as necessary, free of charge. Parts are expected to be available in the Summer of 2016. Owners were mailed an interim notification beginning March 31, 2016, and will be mailed a second notice when parts are available. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is JX9.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1085,
+  "crashes": 36,
+  "fires": 4,
+  "injuries": 16,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 447,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 120,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 96,
+    "crashes": 1,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 92,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STRUCTURE",
+    "count": 48,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10559,
+    "description": "2016 Honda Civic 2 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.3
+   },
+   {
+    "vehicleId": 10558,
+    "description": "2016 Honda Civic 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:53.458Z"
+}

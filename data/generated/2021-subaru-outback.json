@@ -1,0 +1,121 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2021,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V227000",
+    "date": "2024-03-22",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020-2022 Outback and Legacy vehicles. A capacitor in the sensors for the Occupant Detection System (ODS) may crack and short circuit, which can prevent the front passenger air bag from deploying in a crash.",
+    "consequence": "An air bag that does not deploy during a crash can increase the risk of injury.",
+    "remedy": "Dealers will replace the ODS sensors on the front passenger seat, free of charge. Owner notifications were mailed February 3, 2025. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRA-24.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V755000",
+    "date": "2023-11-09",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:PARK/NEUTRAL START INTERLOCK SWITCH",
+    "summary": "Subaru of America, Inc. is recalling certain model year 2021 Crosstrek, 2022 Forester, 2021-2023 Legacy, and Outback vehicles. An insufficient weld may allow water to enter the inhibitor switch, causing it to fail.",
+    "consequence": "An inoperative inhibitor switch may prevent the reverse lights from illuminating and the rearview camera image from displaying, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the inhibitor switch, free of charge. Owner notification letters were mailed January 8, 2024. Owners may contact Subaru customer service at 1-800-782-2783. Subaru's number for this recall is WRQ-23.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V485000",
+    "date": "2022-07-08",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020-2021 Outback and Legacy vehicles. A programming error in the Transmission Control Unit (TCU) may allow the clutch to engage before the drive chain is completely clamped.",
+    "consequence": "An improperly secured drive chain may slip and break, causing a loss of drive power and increasing the risk of a crash.",
+    "remedy": "Dealers will reprogram the TCU, inspect TCU data for chain slip, and visually inspect the chain guide. If evidence of chain slippage or damage is found, the transmission will be replaced. Repairs will be performed free of charge. Owner notification letters are expected to be mailed August 24, 2022. Owners may contact Subaru's customer service at 1-844-373-6614. Subaru's number for this recall is WRK-22. This recall is an expansion of previous recall number 21V-955.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V024000",
+    "date": "2021-01-26",
+    "component": "POWER TRAIN:SHIFT LINKAGE/CABLE/ROD",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2021 Outback and Impreza vehicles. The continuously variable transmission (CVT) select lever cable nut may not have been tightened properly, allowing the nut to loosen.",
+    "consequence": "A loose nut can lead to a lost of retention in the CVT select lever cable and the gear selector not functioning properly, increasing risk of crash.",
+    "remedy": "Subaru will notify owners, and dealers will inspect, and, if necessary, tighten the nut, free of charge. The recall began February 12, 2021. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRA-21.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 300,
+  "crashes": 9,
+  "fires": 2,
+  "injuries": 4,
+  "deaths": 0,
+  "latestFiled": "2026-11-05",
+  "top": [
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 98,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 76,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 29,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 21,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 19,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 15629,
+    "description": "2021 Subaru Outback SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:21.610Z"
+}

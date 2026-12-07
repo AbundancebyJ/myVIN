@@ -1,0 +1,152 @@
+{
+ "make": "Nissan",
+ "model": "Altima",
+ "year": 2020,
+ "nhtsaModel": "Altima",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V437000",
+    "date": "2025-06-27",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2021-2024 Rogue, 2019-2020 Altima, 2019-2022 Infiniti QX50, and 2022 Infiniti QX55 vehicles equipped with 3-cylinder 1.5L or 4-cylinder 2.0L variable compression turbo (VC-Turbo) engines. The engine bearings may have manufacturing defects that can lead to engine failure.",
+    "consequence": "Engine failure increases the risk of a crash. A bearing failure may cause a breach in the engine block, allowing hot oil to be discharged, increasing the risk of an engine fire.",
+    "remedy": "Dealers will reprogram the engine control module (ECM) software, free of charge. Owner letters were mailed April 8, 2026. Owners may contact Nissan's customer service at 800-647-7261 or Infiniti's customer service at 1-800-662-6200. Nissan's numbers for this recall are R25A8/A9 and R25B1/B2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V628000",
+    "date": "2023-09-08",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2019-2021 Altima and 2020-2021 Sentra vehicles. Damage to the camera harness can cause distortion or loss of the rearview camera display image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the rearview camera and harness for damage and replace them as necessary. If no damage is found, the dealer will apply protective tape and reroute the rearview camera harness. Repairs will be performed free of charge. Owner notification letters are expected to be mailed October 19, 2023. Owners may contact Nissan's customer service at 1-800-867-7669. Nissan's number for this recall is R23C3.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V169000",
+    "date": "2021-03-11",
+    "component": "TIRES",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2019-2020 Altima and 2018-2021 Titan vehicles equipped with Continental tires. On the affected vehicles, it is possible that one or more tires were cured for too long during tire production.",
+    "consequence": "Over cured tires may develop a break in the sidewall, resulting in sudden air loss or belt edge separation which could lead to tread/belt loss. Either condition can cause a loss of vehicle control, increasing the risk of a crash.",
+    "remedy": "Nissan will notify owners, and dealers will inspect the tires, and replace them as necessary, free of charge. Owner notification letters were mailed on May 11, 2021. Owners may contact Nissan customer service at 1-800-867-7669. Nissan's number for this recall is PC798.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V138000",
+    "date": "2021-03-04",
+    "component": "STEERING:LINKAGES:TIE ROD ASSEMBLY",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020-2021 Nissan Altima vehicles. The tie rod ball joint fastener was not tightened properly, which could result in the tie rod ball joint detaching from the steering knuckle.",
+    "consequence": "A detached tie rod ball joint can cause a loss of steering control, and increase the risk of a crash.",
+    "remedy": "Nissan will notify owners, and dealers will tighten the left and right-side tie rod ball joint fasteners, or install new fasteners as necessary, free of charge. The began March 31, 2021. Owners may contact Nissan customer service at 1-800-867-7769. Nissan's number for this recall is PC795.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V685000",
+    "date": "2020-11-05",
+    "component": "TIRES",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020 Altima S grade vehicles equipped with Continental ProContact TX tires, size 215/60 R16 H, with TIN date code 3320 and Mold ID S-419149. The tires may have been over cured.",
+    "consequence": "Over cured tires can result in a sidewall break causing a sudden loss of air or the tread separating from the tire. Both conditions increase the risk of a crash.",
+    "remedy": "Nissan will notify owners, and dealers will inspect the vehicle's tires to see if they are affected, replacing them as necessary, free of charge. The recall began December 10, 2020. Owners may contact Nissan customer service at 1-800-8677669. Nissan's number for this recall is PC765.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V570000",
+    "date": "2020-09-22",
+    "component": "VISIBILITY:GLASS, SIDE/REAR",
+    "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2020 Altima, Maxima and Leaf vehicles. The rear window glass may not remain properly secured to the vehicle.",
+    "consequence": "Rear window glass that separates from the vehicle can increase the risk of a crash.",
+    "remedy": "Nissan will notify owners, and dealers will replace the back window glass, free of charge. The recall began November 4, 2020. Owners may contact Nissan customer service at 1-800-867-7669. Nissan's number for this recall is PC752.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 187,
+  "crashes": 16,
+  "fires": 7,
+  "injuries": 15,
+  "deaths": 1,
+  "latestFiled": "2026-12-03",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 49,
+    "crashes": 0,
+    "fires": 6,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 39,
+    "crashes": 1,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 31,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 20,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 19,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 14519,
+    "description": "2020 Nissan Altima 4 DR AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   },
+   {
+    "vehicleId": 14494,
+    "description": "2020 Nissan Altima 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.2
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:57.139Z"
+}

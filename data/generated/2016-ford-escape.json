@@ -1,0 +1,130 @@
+{
+ "make": "Ford",
+ "model": "Escape",
+ "year": 2016,
+ "nhtsaModel": "Escape",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V011000",
+    "date": "2026-01-16",
+    "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Focus, 2013-2019 Escape, and 2015-2016 MKC vehicles equipped with a 2.0L engine. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+    "consequence": "An electrical short circuit can increase the risk of a fire.",
+    "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V695000",
+    "date": "2025-10-14",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT, Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles. The rearview camera may display a distorted, intermittent, or blank image when the vehicle is in reverse.",
+    "consequence": "A rearview camera that fails to properly display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on October 25, 2025. Additional letters will be mailed once the final remedy is available on each phase. Mustang owner notification letters were mailed January 2, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 14, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V413000",
+    "date": "2022-06-10",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2013-2019 Escape, 2013-2018 C-Max, 2013-2016 Fusion, 2013-2021 Transit Connect, and 2015-2018 Edge vehicles. The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+    "consequence": "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction. Additionally, the vehicle may roll after the driver selects the 'Park' position. Either scenario increases the risk of a crash or injury.",
+    "remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge. Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022. Remedy parts are expected to be available in 4th Quarter 2022. Owner notification letters were mailed October 27, 2022. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S43.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V398000",
+    "date": "2017-06-26",
+    "component": "AIR BAGS:KNEE BOLSTER",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2016 Ford Escape vehicles. The driver's knee airbag modules installed in these vehicles were produced without the inflator gas generant material, and, as a result, the air bags may not inflate properly in the event of a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 208, \"Occupant Crash Protection.\"",
+    "consequence": "In the event of a crash, if the driver's knee air bag does not inflate as intended, the driver has an increased risk of injury.",
+    "remedy": "Ford will notify owners, and dealers will replace driver's knee air bag, free of charge. The recall began on August 8, 2017. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 17C11.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1212,
+  "crashes": 39,
+  "fires": 10,
+  "injuries": 21,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 323,
+    "crashes": 5,
+    "fires": 1,
+    "injuries": 8,
+    "deaths": 0
+   },
+   {
+    "component": "BACK OVER PREVENTION",
+    "count": 284,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 203,
+    "crashes": 3,
+    "fires": 6,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 96,
+    "crashes": 1,
+    "fires": 3,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 71,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10229,
+    "description": "2016 Ford Escape SUV AWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   },
+   {
+    "vehicleId": 10228,
+    "description": "2016 Ford Escape SUV FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:40.244Z"
+}

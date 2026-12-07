@@ -1,0 +1,88 @@
+{
+ "make": "Hyundai",
+ "model": "Elantra",
+ "year": 2024,
+ "nhtsaModel": "Elantra",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V308000",
+    "date": "2024-05-01",
+    "component": "ENGINE AND ENGINE COOLING:EXHAUST SYSTEM:EMISSION CONTROL:GAS RECIRCULATION VALVE (EGR VALVE)",
+    "summary": "Hyundai Motor America (Hyundai) is recalling certain 2024 Elantra, Venue, and Kona vehicles. An electrical short circuit may occur in the exhaust gas recirculation (EGR) valve assembly, which can result in a loss of drive power.",
+    "consequence": "A loss of drive power increases the risk of a crash.",
+    "remedy": "Dealers will replace the exhaust gas recirculation valve assembly, free of charge. Owner notification letters were mailed June 28, 2024. Owners may contact Hyundai customer service at 1-855-371-9460. Hyundai's number for this recall is 260.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 57,
+  "crashes": 6,
+  "fires": 0,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-11-06",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 17,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 9,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 8,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 7,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 6,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19543,
+    "description": "2024 Hyundai Elantra 4 DR FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 10.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:04.716Z"
+}

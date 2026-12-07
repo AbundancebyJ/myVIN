@@ -1,0 +1,108 @@
+{
+ "make": "Chevrolet",
+ "model": "Equinox",
+ "year": 2015,
+ "nhtsaModel": "Equinox",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "22V165000",
+    "date": "2022-03-17",
+    "component": "VISIBILITY:WINDSHIELD WIPER/WASHER:MOTOR",
+    "summary": "General Motors, LLC (GM) is recalling certain 2014-2015 Chevrolet Equinox and GMC Terrain vehicles. The ball joints in the windshield wiper module may corrode, causing one or both windshield wipers to fail.",
+    "consequence": "Inoperative windshield wipers can reduce visibility in certain driving conditions, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the wiper module, and repair or replace it as necessary, free of charge. Interim owner notification letters informing owners of the safety risk were mailed on April 21, 2022. Owner notification letters were mailed on October 25, 2022. Owners may contact Chevrolet customer service at 1-800-222-1020 and GMC customer service at 1-800-462-8782. GM's number for this recall is N212352530.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "15V666000",
+    "date": "2015-10-16",
+    "component": "AIR BAGS:SIDE/WINDOW",
+    "summary": "General Motors LLC (GM) is recalling certain model year 2015 Buick LaCrosse, Cadillac XTS, Chevrolet Camaro, Equinox, Malibu, and GMC Terrain vehicles. The affected vehicles have front seat-mounted side impact air bags whose inflator may rupture upon its deployment.",
+    "consequence": "In the event of a crash necessitating deployment of one or both of the side impact air bags, the air bag's inflator may rupture and the air bag may not properly inflate. The rupture could cause metal fragments to strike the vehicle occupants, potentially resulting in serious injury or death. Additionally, if the air bag does not properly inflate, the driver or passenger is at an increased risk of injury.",
+    "remedy": "GM will notify owners, and dealers will replace the side impact air bag modules, free of charge. The recall began on October 19, 2015. Owners may contact Buick customer service at 1-800-521-7300, Chevrolet customer service at 1-800-222-1020, Cadillac customer service at 1-800-458-8006, or GMC customer service at 1-800-462-8782. GM's number for this recall is 01320.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 681,
+  "crashes": 24,
+  "fires": 6,
+  "injuries": 19,
+  "deaths": 0,
+  "latestFiled": "2026-11-20",
+  "top": [
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 251,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 227,
+    "crashes": 2,
+    "fires": 4,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 63,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 45,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 38,
+    "crashes": 17,
+    "fires": 0,
+    "injuries": 17,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9246,
+    "description": "2015 Chevrolet Equinox SUV AWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 9245,
+    "description": "2015 Chevrolet Equinox SUV FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 19.1
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:47.451Z"
+}

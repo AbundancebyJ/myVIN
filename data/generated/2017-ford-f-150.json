@@ -208,18 +208,26 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 96,
+  "total": 102,
   "crashes": 2,
-  "fires": 0,
+  "fires": 1,
   "injuries": 1,
   "deaths": 0,
-  "latestFiled": "2026-11-19",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "POWER TRAIN",
-    "count": 66,
+    "count": 70,
     "crashes": 0,
     "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 15,
+    "crashes": 0,
+    "fires": 1,
     "injuries": 0,
     "deaths": 0
    },
@@ -232,16 +240,8 @@
     "deaths": 0
    },
    {
-    "component": "ELECTRICAL SYSTEM",
-    "count": 14,
-    "crashes": 0,
-    "fires": 0,
-    "injuries": 0,
-    "deaths": 0
-   },
-   {
     "component": "ENGINE",
-    "count": 12,
+    "count": 13,
     "crashes": 0,
     "fires": 0,
     "injuries": 0,
@@ -316,5 +316,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:01.808Z"
+ "fetchedAt": "2026-12-07T04:54:08.566Z"
 }

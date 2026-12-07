@@ -87,12 +87,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 1787,
-  "crashes": 42,
+  "total": 1790,
+  "crashes": 43,
   "fires": 4,
   "injuries": 36,
   "deaths": 0,
-  "latestFiled": "2026-11-18",
+  "latestFiled": "2026-12-03",
   "top": [
    {
     "component": "ENGINE",
@@ -104,15 +104,15 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 404,
-    "crashes": 6,
+    "count": 406,
+    "crashes": 7,
     "fires": 0,
     "injuries": 7,
     "deaths": 0
    },
    {
     "component": "FUEL/PROPULSION SYSTEM",
-    "count": 350,
+    "count": 351,
     "crashes": 2,
     "fires": 1,
     "injuries": 2,
@@ -128,8 +128,8 @@
    },
    {
     "component": "SERVICE BRAKES",
-    "count": 172,
-    "crashes": 12,
+    "count": 174,
+    "crashes": 13,
     "fires": 0,
     "injuries": 10,
     "deaths": 0
@@ -159,5 +159,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:54:50.920Z"
+ "fetchedAt": "2026-12-07T04:54:00.820Z"
 }

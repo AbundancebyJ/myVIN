@@ -1,0 +1,119 @@
+{
+ "make": "Kia",
+ "model": "Sorento",
+ "year": 2023,
+ "nhtsaModel": "Sorento",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V649000",
+    "date": "2025-09-26",
+    "component": "ELECTRICAL SYSTEM:WIRING:FUSES AND CIRCUIT BREAKERS",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2021-2023 Sorento vehicles. The heating, ventilation, and air conditioning (HVAC) blower motor wiring harness may be inadequate, which can result in a fire.",
+    "consequence": "A fire increases the risk of injury.",
+    "remedy": "Dealers will replace the wiring harness and blower motor resistor, free of charge. Owner notification letters were mailed January 23, 2026. Owners may contact Kia customer service at 800-333-4542. Kia's number for this recall is SC351. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 9, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V610000",
+    "date": "2023-08-31",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2022-2023 Sorento, Sorento Hybrid, and Sorento Plug-in Hybrid (PHEV) vehicles. The mounting clips for the rearview camera may break, which can cause the rearview camera image not to appear properly on the display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the rearview camera housing, as necessary, free of charge. Owner notification letters were mailed October 27, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC280.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V579000",
+    "date": "2023-08-15",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2023 Sorento vehicles. The air bag warning labels on the driver and front passenger sun visors may detach. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A detached air bag warning label will not warn occupants about the risks of air bag deployment, increasing the risk of injury in a crash.",
+    "remedy": "Dealers will inspect and replace the driver and front passenger sun visors, as necessary, free of charge. Owner notification letters were mailed October 10, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC277.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 130,
+  "crashes": 3,
+  "fires": 2,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 40,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 32,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 23,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 14,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 11,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18806,
+    "description": "2023 Kia Sorento SUV AWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   },
+   {
+    "vehicleId": 18805,
+    "description": "2023 Kia Sorento SUV FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:56.385Z"
+}

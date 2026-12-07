@@ -252,12 +252,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 680,
+  "total": 681,
   "crashes": 46,
   "fires": 5,
   "injuries": 19,
   "deaths": 8,
-  "latestFiled": "2026-11-17",
+  "latestFiled": "2026-11-28",
   "top": [
    {
     "component": "FORWARD COLLISION AVOIDANCE",
@@ -342,5 +342,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:36.954Z"
+ "fetchedAt": "2026-12-07T04:54:33.835Z"
 }

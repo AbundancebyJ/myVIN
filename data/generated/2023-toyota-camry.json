@@ -1,0 +1,126 @@
+{
+ "make": "Toyota",
+ "model": "Camry",
+ "year": 2023,
+ "nhtsaModel": "Camry",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V128000",
+    "date": "2024-02-22",
+    "component": "SEATS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Camry and Camry Hybrid vehicles. The second-row center and right-side seats may have insufficiently welded head restraint brackets. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+    "consequence": "A head restraint bracket that is insufficiently welded may not properly restrain an occupant during a crash, increasing the risk of injury.",
+    "remedy": "Dealers will replace the 60% rear seat-back frame sub-assembly, free of charge. Owner notification letters were mailed April 19, 2024. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's numbers for this recall are 24TB04 and 24TA04.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V432000",
+    "date": "2023-06-15",
+    "component": "WHEELS:LUGS/NUTS/BOLTS/STUDS",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Camry and Camry Hybrid vehicles. The lug nuts that attach the wheels to the vehicle may be loose, which can result in wheel detachment.",
+    "consequence": "A wheel that detaches from a moving vehicle can cause a loss of vehicle control, increasing the risk of a crash.",
+    "remedy": "Owners are advised not to drive their vehicles until the repair has been performed. Dealers will inspect and tighten the lug nuts, and replace any damaged components, free of charge. Owner notification letters are expected to be mailed on or before August 14, 2023. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 23TA05.",
+    "parkIt": true,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 72,
+  "crashes": 11,
+  "fires": 2,
+  "injuries": 8,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 10,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 9,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 8,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 7,
+    "crashes": 4,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 6,
+    "crashes": 6,
+    "fires": 0,
+    "injuries": 7,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18955,
+    "description": "2023 Toyota CAMRY Later Release 4 DR AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.9
+   },
+   {
+    "vehicleId": 18954,
+    "description": "2023 Toyota CAMRY Later Release 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.9
+   },
+   {
+    "vehicleId": 18581,
+    "description": "2023 Toyota CAMRY 4 DR AWD Early Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.9
+   },
+   {
+    "vehicleId": 18580,
+    "description": "2023 Toyota CAMRY 4 DR FWD Early Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 5,
+    "rolloverRiskPct": 9.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:50.602Z"
+}

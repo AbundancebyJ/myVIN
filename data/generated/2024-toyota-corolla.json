@@ -1,0 +1,99 @@
+{
+ "make": "Toyota",
+ "model": "Corolla",
+ "year": 2024,
+ "nhtsaModel": "Corolla",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V878000",
+    "date": "2024-11-21",
+    "component": "STEERING",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Corolla and Corolla Hybrid vehicles. Due to cracks developed during the manufacturing process, the steering intermediate shaft assembly may fracture and possibly result in the shaft detaching from the steering column.",
+    "consequence": "A steering shaft that detaches can result in a loss of steering control, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the intermediate steering shaft, free of charge. Owner notification letters were mailed January 17, 2025. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 24TB13/24TA13.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V548000",
+    "date": "2024-07-23",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Gulf States Toyota, Inc. (GST) is recalling certain Toyota 2023 GR Supra, 2024 4 Runner, Corolla, Grand Highlander, Grand Highlander Hybrid, Land Cruiser Hybrid, Tacoma, Tacoma Hybrid, 2023-2024 BZ4X, Corolla Cross Hybrid, GR Corolla, GR86, Highlander, Highlander Hybrid, Prius, Prius Prime, Sequoia Hybrid, Tundra, Tundra Hybrid, Venza Hybrid, 2023-2025 Crown, and 2025 Camry Hybrid vehicles equipped with GST accessories. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+    "remedy": "GST will mail new labels to owners, free of charge. Owner notification letters were mailed September 16, 2024. Owners may contact GST customer service at 1-800-444-1074. GST's number for this recall is 24R2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 67,
+  "crashes": 12,
+  "fires": 0,
+  "injuries": 13,
+  "deaths": 1,
+  "latestFiled": "2026-12-01",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 13,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 13,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 10,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 8,
+    "crashes": 6,
+    "fires": 0,
+    "injuries": 9,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 8,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 1
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19429,
+    "description": "2024 Toyota COROLLA 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:11.151Z"
+}

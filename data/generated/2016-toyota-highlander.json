@@ -1,0 +1,119 @@
+{
+ "make": "Toyota",
+ "model": "Highlander",
+ "year": 2016,
+ "nhtsaModel": "Highlander",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "18E107000",
+    "date": "2018-11-27",
+    "component": "ELECTRICAL SYSTEM",
+    "summary": "Fujian Wanda Automobile Glass Industry (Wanda) is recalling certain aftermarket Replacement Windshields sold for use in 2014-2018 Toyota Highlander vehicles. The windshields have an attached wire harness that water may leak into, possibly causing damage to the vehicle's Engine Control Module (ECM).",
+    "consequence": "The ECM damage may result in the engine stalling, increasing the risk of a crash.",
+    "remedy": "Wanda will notify owners, and service centers will replace the windshields, and inspect the ECM for damage, having it replaced, as necessary, free of charge. The recall began January 29, 2019. Owners may contact Wanda customer service at 1-864-281-2760.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V775000",
+    "date": "2016-10-24",
+    "component": "ELECTRICAL SYSTEM:WIRING",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain model year 2016 Highlander vehicles manufactured May 26, 2016, to September 16, 2016. The brake fluid level sensor may not be connected to the wire harness, preventing the sensor from detecting the brake fluid level. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) No. 135, \"Light Vehicle Brake Systems.\"",
+    "consequence": "If the brake fluid level is low and is not detected, the braking performance may be decreased, increasing the risk of a crash.",
+    "remedy": "Toyota will notify owners, and dealers will inspect and, as necessary, connect the wire harness to the sensor, free of charge. The recall began November 14, 2016. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this G03.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V420000",
+    "date": "2016-06-09",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Southeast Toyota Distributors, LLC (SET) is recalling certain model year 2016 Toyota Camry and Highlander, 2015-2016 Toyota Tundra, Scion FR-S, and tC vehicles. The Load Carrying Capacity Modification Label may not reflect the correct added weight of the installed accessories. As a result, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims for Passenger Cars.\"",
+    "consequence": "An incorrect label may lead an owner to overload the vehicle, increasing the risk of a crash.",
+    "remedy": "SET will notify owners, and provide a corrected label for placement over the inaccurate label, free of charge. The recall began on July 14, 2016. Owners may contact SET customer service at 1-866-405-4226.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 111,
+  "crashes": 14,
+  "fires": 1,
+  "injuries": 11,
+  "deaths": 0,
+  "latestFiled": "2026-10-01",
+  "top": [
+   {
+    "component": "SERVICE BRAKES",
+    "count": 19,
+    "crashes": 7,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 14,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "AIR BAGS",
+    "count": 10,
+    "crashes": 6,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 9,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 10121,
+    "description": "2016 Toyota Highlander SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   },
+   {
+    "vehicleId": 10120,
+    "description": "2016 Toyota Highlander SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:16.702Z"
+}

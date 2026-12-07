@@ -1,0 +1,152 @@
+{
+ "make": "Kia",
+ "model": "Sorento",
+ "year": 2022,
+ "nhtsaModel": "Sorento",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V649000",
+    "date": "2025-09-26",
+    "component": "ELECTRICAL SYSTEM:WIRING:FUSES AND CIRCUIT BREAKERS",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2021-2023 Sorento vehicles. The heating, ventilation, and air conditioning (HVAC) blower motor wiring harness may be inadequate, which can result in a fire.",
+    "consequence": "A fire increases the risk of injury.",
+    "remedy": "Dealers will replace the wiring harness and blower motor resistor, free of charge. Owner notification letters were mailed January 23, 2026. Owners may contact Kia customer service at 800-333-4542. Kia's number for this recall is SC351. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning October 9, 2025.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V610000",
+    "date": "2023-08-31",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2022-2023 Sorento, Sorento Hybrid, and Sorento Plug-in Hybrid (PHEV) vehicles. The mounting clips for the rearview camera may break, which can cause the rearview camera image not to appear properly on the display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the rearview camera housing, as necessary, free of charge. Owner notification letters were mailed October 27, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC280.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V760000",
+    "date": "2022-10-11",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "summary": "Kia Motors, Inc. (Kia) is recalling certain 2021-2022 Sorento and 2021-2023 K5 vehicles. The vehicle's \"fail-safe\" limited-mobility drive mode may be impaired, when prompted by a transmission oil pump malfunction, which can result in a complete loss of drive power.",
+    "consequence": "Loss of drive power increases the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the transmission, as necessary. Dealers will also update the transmission control unit software. All repairs will be performed free of charge. Owner notification letters were mailed December 9, 2022. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC250.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V703000",
+    "date": "2022-09-19",
+    "component": "TRAILER HITCHES",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2016-2022 Sorento, 2021-2022 Sorento Hybrid (HEV), 2022-2023 Sorento Plug-In Hybrid (PHEV), and 2017-2022 Sportage vehicles equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Kia dealership. Debris and moisture accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+    "consequence": "A fire while parked or driving can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will inspect the vehicle, and, as necessary, replace the fuse and/or tow hitch harness module, free of charge. Owner notification letters were mailed August 11, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC249.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V509000",
+    "date": "2022-07-19",
+    "component": "TIRES:TEMPORARY/EMERGENCY SPARE TIRE",
+    "summary": "Kia Motors America (Kia) is recalling certain 2022 Sorento and Telluride vehicles. The vehicles may be equipped with an incorrect spare tire which, when installed, can impair the anti-lock braking system (ABS) and the traction control system (TCS). As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, \"Tire Selection and Rims.\"",
+    "consequence": "Impaired anti-lock braking or traction control systems can increase the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the spare tire, as necessary, free of charge. Owner notification letters were mailed July 27, 2022. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC244.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V202000",
+    "date": "2022-03-29",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:GASOLINE:TURBO/SUPERCHARGER",
+    "summary": "Kia Motor America (Kia) is recalling certain 2022 Sorento vehicles. The oil supply pipe to the turbocharger may crack, which could result in an oil leak in the engine compartment.",
+    "consequence": "An oil leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",
+    "remedy": "Dealers will replace the turbocharger oil supply pipe, free of charge. Owner notification letters were mailed April 22, 2022. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC233.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 200,
+  "crashes": 4,
+  "fires": 1,
+  "injuries": 4,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "POWER TRAIN",
+    "count": 71,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 54,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 31,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 17,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 17,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 16608,
+    "description": "2022 Kia Sorento SUV AWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   },
+   {
+    "vehicleId": 16605,
+    "description": "2022 Kia Sorento SUV FWD",
+    "overall": 4,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:56.753Z"
+}

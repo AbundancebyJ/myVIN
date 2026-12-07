@@ -1,0 +1,207 @@
+{
+ "make": "Honda",
+ "model": "Pilot",
+ "year": 2020,
+ "nhtsaModel": "Pilot",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V365000",
+    "date": "2026-06-04",
+    "component": "STRUCTURE:FRAME AND MEMBERS",
+    "summary": "American Honda Motor Company (Honda) is recalling certain 2016-2022 Honda Pilot, 2017-2023 Ridgeline, 2019-2023 Passport, and 2014-2020 Acura MDX vehicles that were sold in Connecticut, Delaware, District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, Virginia, West Virginia, or Wisconsin. The rear subframe may corrode at the suspension mounting points, which can result in rear suspension component failure.",
+    "consequence": "Failure of rear suspension components, such as the rear control arm, can cause a loss of vehicle handling and control, increasing the risk of a crash or injury.",
+    "remedy": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Owner letters were mailed November 5, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are AOU and AOT. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning June 10, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V332000",
+    "date": "2026-05-22",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2021, 2023 Acura TLX, 2019-2024 RDX, 2017-2020, 2022-2026 MDX, 2017-2021, 2023, 2025 Honda Ridgeline, 2017-2022 Pilot, 2019-2021 Passport, 2018-2026 Odyssey, 2019-2022 Insight, 2019-2021 HR-V, 2018-2020 Fit, 2020-2022 CR-V Hybrid, 2017-2022 CR-V, 2017-2018, 2021 Civic Type R, 2017-2021 Civic hatchback, 2016-2020 Civic coupe, 2016-2022 Civic, 2017-2022 Accord Hybrid, and 2016-2022 Accord vehicles. The front passenger seat weight sensor may crack and short circuit, which can cause the air bags to deploy unintentionally during a crash.",
+    "consequence": "Air bags that deploy unintentionally during a crash increase the risk of injury.",
+    "remedy": "Dealers will replace the seat weight sensors, free of charge. Owner notification letters were mailed July 7, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BOL, WO9, OOA, WOM, XOH, NOC, POD, BOE, UOF, POB, EOG, AOI, QO8, TOJ, DO7, and SOK. This recall expands previous NHTSA recall number 24V064. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning May 29, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V064000",
+    "date": "2024-02-01",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2020-2022 Pilot, Accord, Civic sedan, HR-V, Odyssey, 2020 Civic coupe, Fit, 2021-2022 Civic hatchback, 2021 Civic Type R, Insight, 2020-2021 CR-V, CR-V Hybrid, Passport, Ridgeline, Accord Hybrid, 2020 Acura MDX, 2022 Acura MDX, 2020-2022 Acura RDX, and 2020-2021 Acura TLX vehicles. The front passenger seat weight sensor may crack and short circuit, failing to suppress the air bag as intended.",
+    "consequence": "An air bag that deploys unintentionally during a crash can increase the risk of injury.",
+    "remedy": "Dealers will replace the seat weight sensors, free of charge. Owner notification letters were mailed March 28, 2024. This is a phased recall. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for these recalls are XHP and VHQ.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V858000",
+    "date": "2023-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V, HR-V, Ridgeline, Odyssey, Acura ILX, MDX, MDX Hybrid, RDX, RLX, TLX, 2019-2022 Honda Insight, Passport, 2020 Honda CR-V Hybrid, 2018-2019 Honda Clarity PHEV, Fit, and 2015-2020 Honda Accord Hybrid, Pilot, Acura NSX vehicles. The fuel pump inside the fuel tank may fail.",
+    "consequence": "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the fuel pump module, free of charge. Owner letters were mailed September 6, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are KGC and KGD. This recall is an expansion of NHTSA recall numbers 21V-215 and 20V-314.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V431000",
+    "date": "2023-06-15",
+    "component": "BACK OVER PREVENTION:DISPLAY FUNCTION",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2023 Odyssey, 2019-2022 Pilot, and 2019-2023 Passport vehicles. Due to a faulty Media Oriented Systems Transport (MOST) communication coaxial cable connector, the rearview camera image may not appear on the display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image can reduce the driver's rear view, increasing the risk of a crash or injury.",
+    "remedy": "Dealers will replace the MOST cable harness and install a straightening cover over the vehicle cable connector, free of charge. Owner notification letters were mailed July 24, 2023. Owners may contact Honda customer service at 1-888-234-2138. Honda's numbers for this recall are EEL, ZEM, and SFC.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V174000",
+    "date": "2023-03-16",
+    "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES:EXTERIOR",
+    "summary": "Honda (American Honda Motor Co) is recalling certain 2020-2021 Pilot and Ridgeline, and 2020-2022 Passport and Odyssey vehicles. The heating pads behind both side-view mirrors may not be bonded properly, allowing the mirror glass to detach. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+    "consequence": "Detached mirror glass can reduce driver visibility, increasing the risk of a crash.",
+    "remedy": "Dealers will replace both left and right side-view mirrors, free of charge. Owner letters were mailed January 17, 2024. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is FE5.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V165000",
+    "date": "2021-03-11",
+    "component": "TIRES",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2019-2020 Passport and Pilot vehicles equipped with Continental tires. On the affected vehicles, it is possible that one or more tires were cured for too long during tire production.",
+    "consequence": "Overcured tires may develop a break in the sidewall, resulting in sudden air loss or belt edge separation, which could lead to tread/belt loss. Either condition can cause a loss of vehicle control, increasing the risk of a crash or injury.",
+    "remedy": "Honda will notify owners, and dealers will inspect all four tires and replace them as necessary, free of charge. The recall began April 22, 2021. Owners may contact American Honda Motor Co. customer service at 1-888-234-2138. Honda's number for this recall is UA2.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V439000",
+    "date": "2020-07-28",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2018-2020 Odyssey, 2019-2020 Passport, and 2019-2021 Pilot vehicles. Incorrect instrument panel control module software can cause the instrument panel to not display critical information, such as engine oil pressure, speedometer, and gear selector position until the next ignition cycle. Additionally, it can prevent the rearview camera image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 101, \"Control and Displays\" and 111, \"Rearview Mirrors.\"",
+    "consequence": "Operating a vehicle without a functioning instrument panel or rearview camera display increases the risk of a crash.",
+    "remedy": "Honda will notify owners, and dealers will reprogram the instrument panel control module software, free of charge. The recall began September 23, 2020. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is T89.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V440000",
+    "date": "2020-07-28",
+    "component": "ELECTRICAL SYSTEM:SOFTWARE",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2019-2021 Pilot, 2019-2020 Odyssey and 2019-2020 Passport vehicles. Incorrect central network software programming may cause several errors to occur that can delay or prevent the rearview camera image from displaying. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rearview Mirrors.\"",
+    "consequence": "A delayed or inoperative rearview camera display can reduce the driver's view of what is behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Honda will notify owners that updated software is available. Owners have the option to either follow the mailed instructions to download and update the software for free, or visit a dealer to have the software update performed, free of charge. The recall began September 23, 2020. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is Y7Y.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V067000",
+    "date": "2020-02-06",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2020 Passport and Pilot vehicles. The certification label may have been printed with ink that can be wiped away with a solvent, removing the Gross Axle Weight Rating (GAWR) and Gross Vehicle Weight Rating (GVWR) information.",
+    "consequence": "If the operator is unable to refer to the label information, the vehicle may be overloaded, increasing the risk of a crash.",
+    "remedy": "Honda will notify owners, and dealers will replace the certification label, free of charge. The recall began March 24, 2020. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is B6T.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V784000",
+    "date": "2019-10-31",
+    "component": "STRUCTURE:BODY",
+    "summary": "Honda (American Honda Motor Co.) is recalling certain 2019-2020 Pilot and 2019 Passport vehicles. The front frame left and right side upper members may not have been welded completely to the unibody. As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 208, \"Occupant Crash Protection\" and 219, \"Windshield Zone Intrusion.\"",
+    "consequence": "In the event of a crash, incomplete body welding may provide inadequate protection to occupants, increasing the risk of an injury.",
+    "remedy": "Honda will notify owners, and dealers will inspect the vehicle for missing welds, free of charge. If the vehicle is identified as missing welds, the dealer will offer to repurchase the vehicle or provide a similar replacement vehicle. Owner notification began November 6 2019. Owners may contact Honda customer service at 1-888-234-2138. Honda's number for this recall is X6J.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 504,
+  "crashes": 10,
+  "fires": 5,
+  "injuries": 13,
+  "deaths": 0,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 218,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 103,
+    "crashes": 0,
+    "fires": 4,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 91,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "LANE DEPARTURE",
+    "count": 45,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 36,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 14490,
+    "description": "2020 Honda PILOT SUV AWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.4
+   },
+   {
+    "vehicleId": 14487,
+    "description": "2020 Honda PILOT SUV FWD",
+    "overall": 5,
+    "frontal": 4,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:34.462Z"
+}

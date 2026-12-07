@@ -252,12 +252,12 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 626,
+  "total": 629,
   "crashes": 62,
   "fires": 5,
   "injuries": 32,
   "deaths": 4,
-  "latestFiled": "2026-11-19",
+  "latestFiled": "2026-11-27",
   "top": [
    {
     "component": "FORWARD COLLISION AVOIDANCE",
@@ -277,7 +277,7 @@
    },
    {
     "component": "AIR BAGS",
-    "count": 89,
+    "count": 90,
     "crashes": 11,
     "fires": 0,
     "injuries": 8,
@@ -285,7 +285,7 @@
    },
    {
     "component": "SUSPENSION",
-    "count": 84,
+    "count": 85,
     "crashes": 7,
     "fires": 1,
     "injuries": 5,
@@ -324,5 +324,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:33.900Z"
+ "fetchedAt": "2026-12-07T04:54:33.779Z"
 }

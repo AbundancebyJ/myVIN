@@ -1,0 +1,130 @@
+{
+ "make": "Kia",
+ "model": "Sorento",
+ "year": 2017,
+ "nhtsaModel": "Sorento",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "22V703000",
+    "date": "2022-09-19",
+    "component": "TRAILER HITCHES",
+    "summary": "Kia America, Inc. (Kia) is recalling certain 2016-2022 Sorento, 2021-2022 Sorento Hybrid (HEV), 2022-2023 Sorento Plug-In Hybrid (PHEV), and 2017-2022 Sportage vehicles equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Kia dealership. Debris and moisture accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+    "consequence": "A fire while parked or driving can increase the risk of injury.",
+    "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete. Dealers will inspect the vehicle, and, as necessary, replace the fuse and/or tow hitch harness module, free of charge. Owner notification letters were mailed August 11, 2023. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC249.",
+    "parkIt": false,
+    "parkOutside": true,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V907000",
+    "date": "2018-12-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+    "summary": "Kia Motors America (Kia) is recalling certain 2011-2017 Optima, 2012-2017 Sorento and 2011-2018 Sportage vehicles that previously received an engine replacement under recall number 17V-224, warranty, or the Knock Sensor Detection System (KSDS) Product Improvement Campaign. The high pressure fuel pipe that connects to the fuel pump outlet may have been damaged, misaligned or improperly torqued during the engine replacement procedure, possibly causing a fuel leak.",
+    "consequence": "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+    "remedy": "Kia has notified owners, and dealers will inspect and replace the fuel pipe, as necessary, free of charge. The recall began January 17, 2019. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC172.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V586000",
+    "date": "2017-09-21",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE",
+    "summary": "Kia Motors America (Kia) is recalling certain 2017 Sorento vehicles equipped with 3.3L engines. The engine crankshaft may have been improperly heat treated and may fail.",
+    "consequence": "If the crankshaft fails, the engine will stall, increasing the risk of a crash. A failed crankshaft also increases the risk of a fire.",
+    "remedy": "Kia will notify owners, and dealers will inspect the crankshaft, and, as necessary, replace the engine sub assembly, free of charge. The recall began November 6, 2017. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC153.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V862000",
+    "date": "2016-11-30",
+    "component": "TRAILER HITCHES",
+    "summary": "Kia Motors America (Kia) is recalling certain model year 2016-2017 Sorento vehicles manufactured October 27, 2014, to August 25, 2016, and 2017 Sportage vehicles manufactured December 10, 2015, to August 26, 2016. The affected vehicles are equipped with an accessory trailer hitch wiring harness that, due to a malfunction of the tow hitch module, may result in the trailer brake lights being constantly illuminated. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
+    "consequence": "If the trailer brake lights stay illuminated while being used, other drivers may be confused, increasing the risk of a crash.",
+    "remedy": "Kia will notify owners, and dealers will replace the trailer tow hitch harness, free of charge. The recall began January 18, 2017. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC142.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 814,
+  "crashes": 13,
+  "fires": 32,
+  "injuries": 17,
+  "deaths": 0,
+  "latestFiled": "2026-11-19",
+  "top": [
+   {
+    "component": "ENGINE",
+    "count": 388,
+    "crashes": 2,
+    "fires": 17,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 126,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 99,
+    "crashes": 0,
+    "fires": 5,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 97,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 39,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 11006,
+    "description": "2017 Kia Sorento SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15
+   },
+   {
+    "vehicleId": 11005,
+    "description": "2017 Kia Sorento SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 15.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:53.380Z"
+}

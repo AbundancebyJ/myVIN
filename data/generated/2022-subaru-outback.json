@@ -1,0 +1,121 @@
+{
+ "make": "Subaru",
+ "model": "Outback",
+ "year": 2022,
+ "nhtsaModel": "Outback",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "24V227000",
+    "date": "2024-03-22",
+    "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2020-2022 Outback and Legacy vehicles. A capacitor in the sensors for the Occupant Detection System (ODS) may crack and short circuit, which can prevent the front passenger air bag from deploying in a crash.",
+    "consequence": "An air bag that does not deploy during a crash can increase the risk of injury.",
+    "remedy": "Dealers will replace the ODS sensors on the front passenger seat, free of charge. Owner notifications were mailed February 3, 2025. Owners may contact Subaru customer service at 1-844-373-6614. Subaru's number for this recall is WRA-24.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V755000",
+    "date": "2023-11-09",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:PARK/NEUTRAL START INTERLOCK SWITCH",
+    "summary": "Subaru of America, Inc. is recalling certain model year 2021 Crosstrek, 2022 Forester, 2021-2023 Legacy, and Outback vehicles. An insufficient weld may allow water to enter the inhibitor switch, causing it to fail.",
+    "consequence": "An inoperative inhibitor switch may prevent the reverse lights from illuminating and the rearview camera image from displaying, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the inhibitor switch, free of charge. Owner notification letters were mailed January 8, 2024. Owners may contact Subaru customer service at 1-800-782-2783. Subaru's number for this recall is WRQ-23.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V712000",
+    "date": "2022-09-22",
+    "component": "VISIBILITY:WINDSHIELD",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2022 Impreza and Outback vehicles. The incorrect paint clearcoat may have been applied, which can cause the windshield to be insufficiently bonded to the vehicle. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 212, \"Windshield Mounting.\"",
+    "consequence": "An insufficiently bonded windshield can detach during a crash, increasing the risk of injury.",
+    "remedy": "Subaru will offer owners a vehicle exchange or repurchase, free of charge. Owner notification letters are expected to be mailed November 21, 2022. Owners may contact Subaru's customer service at 1-844-373-6614. Subaru's number for this recall is WRH-22.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V473000",
+    "date": "2022-07-01",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:ENGINE CONTROL MODULE (ECU/ECM)",
+    "summary": "Subaru of America, Inc. (Subaru) is recalling certain 2022 Outback vehicles. The engine wiring harness may have been damaged, resulting in a loose electrical connection to the engine control unit (ECU).",
+    "consequence": "A loose electrical connection to the ECU may cause an engine stall, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the engine wiring harness and ECU, free of charge. Owner notification letters are expected to be mailed August 30, 2022. Owners may contact Subaru's customer service at 1-844-373-6614. Subaru's number for this recall is WRC-22.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 470,
+  "crashes": 11,
+  "fires": 5,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "VISIBILITY/WIPER",
+    "count": 255,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 55,
+    "crashes": 1,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VISIBILITY",
+    "count": 26,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 24,
+    "crashes": 4,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 23,
+    "crashes": 1,
+    "fires": 3,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 16674,
+    "description": "2022 Subaru Outback SW AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:53:21.163Z"
+}

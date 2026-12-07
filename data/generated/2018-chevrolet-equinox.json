@@ -1,0 +1,159 @@
+{
+ "make": "Chevrolet",
+ "model": "Equinox",
+ "year": 2018,
+ "nhtsaModel": "Equinox",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "20V668000",
+    "date": "2020-10-29",
+    "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+    "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Cruze and Buick LaCrosse, 2018-2020 Chevrolet Equinox, Chevrolet Traverse and GMC Terrain, 2018 Chevrolet Malibu, 2019-2020 Buick Encore, Buick Enclave, Cadillac XT4, Chevrolet Blazer and GMC Acadia, and 2020 Cadillac XT6 vehicles. The start/stop accumulator endcap may have missing bolts.",
+    "consequence": "Missing bolts on the start-stop accumulator endcap could result in a transmission oil leak and may progress to a loss of propulsion, increasing the risk of a crash. A transmission fluid leak in the presence of an ignition source may increase the risk of fire.",
+    "remedy": "GM will notify owners, and dealers will inspect the start-stop transmission accumulator and replace it if any bolts are missing, free of charge. The recall began December 15, 2020. Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006. GM's number for this recall is N202313440.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V576000",
+    "date": "2018-08-30",
+    "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+    "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Equinox, Impala, Cruze, Volt and Bolt EV vehicles, GMC Terrain vehicles, Buick Lacrosse and Regal vehicles, Cadillac XTS and XTS Professional vehicles and 2018 Chevrolet Malibu vehicles. The rear brake caliper pistons may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+    "consequence": "A reduction of braking performance can increase the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will bleed the vehicle's brake system, free of charge. The recall began October 11, 2018. Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782. GM's number for this recall is 18279.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V358000",
+    "date": "2018-05-31",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2018 GMC Canyon, 2016-2017 Buick Envision, 2016-2018 Chevrolet Colorado and Malibu, 2017-2018 GMC Acadia, 2018 Buick LaCrosse, Cadillac ATS, Chevrolet Equinox, and GMC Terrain vehicles. The high pressure fuel pump may detach from its mounting flange, possibly resulting in the pump damaging the high pressure fuel line.",
+    "consequence": "A damaged fuel line can create a fuel leak, increasing the risk of a fire.",
+    "remedy": "GM will notify owners, and dealers will replace the high pressure fuel pump, and high pressure fuel pipe, free of charge. The recall began July 2, 2018. Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782. GM's number for this recall is 18188.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V252000",
+    "date": "2018-04-19",
+    "component": "VISIBILITY",
+    "summary": "General Motors LLC (GM) is recalling certain 2018 Chevrolet Equinox vehicles. The driver and front passenger door window glass may not be properly tempered. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 205, \"Glazing Materials.\"",
+    "consequence": "If the glass is not tempered properly, and the window is broken, the glass can break into large pieces, increasing the risk of injury.",
+    "remedy": "GM will notify owners, and dealers will replace the glass in the front doors, free of charge. The recall began May 15, 2018. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is 18136.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V516000",
+    "date": "2017-08-22",
+    "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT",
+    "summary": "General Motors LLC (GM) is recalling certain 2018 Chevrolet Equinox and GMC Terrain vehicles and 2017-2018 GMC Acadia vehicles. The right front intermediate driveshaft may fracture and separate while driving.",
+    "consequence": "If the front right intermediate drive shaft assembly separates while driving, the vehicle will lose propulsion, increasing the risk of a crash. If the assembly separates while parked on a grade, without the park brake engaged, the vehicle may move unintentionally, increasing the risk of a vehicle roll-away.",
+    "remedy": "GM will notify owners, and dealers will replace the right front intermediate drive shaft assembly, free of charge. The recall began August 25, 2017. Owners may contact GMC customer service at 1-800-462-8782 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is 17329.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 414,
+  "crashes": 23,
+  "fires": 4,
+  "injuries": 30,
+  "deaths": 1,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "SERVICE BRAKES",
+    "count": 120,
+    "crashes": 9,
+    "fires": 0,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 86,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 66,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 62,
+    "crashes": 1,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 35,
+    "crashes": 1,
+    "fires": 2,
+    "injuries": 4,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 12807,
+    "description": "2018 Chevrolet Equinox SUV FWD Later Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   },
+   {
+    "vehicleId": 12806,
+    "description": "2018 Chevrolet Equinox SUV AWD Later Release",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.4
+   },
+   {
+    "vehicleId": 12024,
+    "description": "2018 Chevrolet Equinox SUV AWD Early Release",
+    "overall": 4,
+    "frontal": 5,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 16.5
+   },
+   {
+    "vehicleId": 12023,
+    "description": "2018 Chevrolet Equinox SUV FWD Early Release",
+    "overall": 4,
+    "frontal": 5,
+    "side": 4,
+    "rollover": 4,
+    "rolloverRiskPct": 18.8
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:47.576Z"
+}

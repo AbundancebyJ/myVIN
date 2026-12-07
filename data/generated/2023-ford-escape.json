@@ -1,0 +1,207 @@
+{
+ "make": "Ford",
+ "model": "Escape",
+ "year": 2023,
+ "nhtsaModel": "Escape",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V372000",
+    "date": "2025-06-04",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2023-2025 Escape, and 2025 Bronco Sport vehicles. The cylinder head may have been improperly manufactured, which can cause the ball plugs to fail, resulting in an oil leak.",
+    "consequence": "An oil leak can result in loss of drive power, increasing the risk of a crash. In addition, an oil leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",
+    "remedy": "Dealers will replace the cylinder head assembly as necessary, free of charge. Owner notification letters were mailed August 8, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S61.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V343000",
+    "date": "2025-05-23",
+    "component": "ELECTRICAL SYSTEM",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2024-2025 Lincoln Nautilus, 2023-2025 Escape, 2023 Lincoln Corsair, 2025 Lincoln Corsair, Maverick, and Bronco Sport vehicles equipped with a 1.5L or 2.0L MPC engine and an engine block heater. The engine block heater may overheat when the vehicle is parked with the block heater plugged in.",
+    "consequence": "An overheated engine block heater can increase the risk of a fire.",
+    "remedy": "Dealers will replace the block heater element and inspect the electrical cord, replacing it if necessary, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded blanking plug coupled, and remove the block heater electrical cord. Owner notification letters were mailed June 9, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S52.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V345000",
+    "date": "2025-05-23",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2023 Escape, 2021-2023 Corsair, and 2022-2023 Maverick vehicles equipped with 2.5L HEV or PHEV engines that were repaired incorrectly under recall 23V380. In the event of an engine failure, engine oil and fuel vapor may be released into the engine compartment and accumulate near ignition sources such as hot engine or exhaust components, possibly resulting in an engine compartment fire.",
+    "consequence": "An engine compartment fire increases the risk of injury.",
+    "remedy": "Owners are advised to park and shut off the engine as quickly as possible if they hear unexpected engine noises, notice a reduction in vehicle power, or see smoke. Dealers will update the powertrain control module software, free of charge. Owner notification letters were mailed June 27, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S54.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V315000",
+    "date": "2025-05-09",
+    "component": "BACK OVER PREVENTION:SOFTWARE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2021-2024 Bronco, F-150, 2021-2024 Edge, 2022-2025 Escape, F-250, F-350, F-450, F-550, F-600, 2022-2024 Expedition, 2022-2025 Transit, 2021-2023 Mach-E, 2024 Ranger, Mustang, 2021-2023 Lincoln Nautilus, 2022-2024 Navigator, and 2023-2024 Corsair vehicles. A software error may cause the rearview camera image to delay, freeze, or not display when the vehicle is in reverse.",
+    "consequence": "A frozen or missing rearview camera image can reduce the driver's view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "The accessory protocol interface module (APIM) software will be updated by a dealer or through an over-the-air update, free of charge. This will be a phased campaign, with the remedy becoming available in different phases based on model and model years. Interim letters notifying owners of the safety risk were mailed on June 26, 2025. Additional letters will be mailed once the final remedy is available on each phase. Owner notification letters were sent on October 8, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S49.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V954000",
+    "date": "2024-12-20",
+    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY:MANAGEMENT SYSTEM/ENERGY CONTROL MODULE (BMS/BECM)",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2024 Ford Escape, and 2021-2024 Lincoln Corsair vehicles. A manufacturing defect in one or more of the high voltage battery cells may result in an internal short circuit and battery failure.",
+    "consequence": "Battery failure can cause a loss of drive power, increasing the risk of a crash. Battery failure can also increase the risk of a fire.",
+    "remedy": "Owners are advised not to charge battery till the remedy has been completed. Dealers will perform a battery energy control module (BECM) software update, and replace the high voltage battery pack, as necessary, free of charge. Owner notification letters were mailed on May 30, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 24S79.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V852000",
+    "date": "2024-11-08",
+    "component": "EQUIPMENT:OTHER:LABELS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2025 Explorer, Lincoln Aviator, 2020-2024 Escape, Lincoln Corsair, 2018-2024 F-150, Expedition and Lincoln Navigator vehicles. The air bag warning label may be missing from the dashboard. As such, these vehicles fail to comply with the requirement Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "Without a label that shows the proper restraint usage guidelines, the occupants may have an increased risk of injury in the event of a crash.",
+    "remedy": "Ford will mail owners the warning labels, free of charge. Owner notification letters were mailed December 19, 2024. Owners may call Ford customer service at 1-866-436-7332. Ford's number for this recall is 24C39.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V634000",
+    "date": "2024-08-23",
+    "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM:INJECTORS",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2023 Lincoln Corsair, 2023-2024 Escape, 2024 Mustang, and 2025 Explorer vehicles. The fuel injectors may have been assembled without O-ring support discs, which can result in a fuel leak.",
+    "consequence": "A fuel leak in the presence of an ignition source increases the risk of a fire.",
+    "remedy": "Dealers will install new fuel injector O-rings and O-ring support discs, free of charge. Owner notification letters were mailed on October 7, 2024. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 24S54.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V440000",
+    "date": "2024-06-14",
+    "component": "FORWARD COLLISION AVOIDANCE: ADAPTIVE CRUISE CONTROL",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2023-2024 Escape two-wheel drive vehicles equipped with adaptive cruise control. The cruise control radar module was misaligned during production.",
+    "consequence": "Misalignment of the radar module can result in the Adaptive Cruise Control (ACC) misclassifying an overhead object as an object in the vehicle's path, causing the vehicle to unexpectedly slow and/or stop. Other safety systems that depend on the radar model (Pre-Collision Assist, Forward Collision Warning, and Auto Emergency Braking) could have diminished or lost function. These conditions increase the risk of a crash.",
+    "remedy": "Dealers will adjust the angle of the radar module, free of charge. Owner notification letters were mailed July 3, 2024. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 24S39.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V506000",
+    "date": "2023-07-21",
+    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2023 Escape, Super Duty F-250, Super Duty F-350, Super Duty F-450, and Super Duty F-550 vehicles equipped with a digital instrument panel cluster. The module may have been improperly soldered, preventing the instrument panel from illuminating. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 101, \"Control and Displays.\"",
+    "consequence": "An inoperable instrument panel cannot show critical safety information, such as the speedometer or warning lights, which may increase the risk of a crash.",
+    "remedy": "Dealers will replace the module or instrument panel as necessary, free of charge. Owner notification letters were mailed on November 4, 2023. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 23C25.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V380000",
+    "date": "2023-05-27",
+    "component": "ENGINE",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2023 Escape, 2022-2023 Maverick, and 2021-2023 Corsair vehicles equipped with 2.5L HEV or PHEV engines. In the event of an engine failure, engine oil and fuel vapor may be released into the engine compartment and accumulate near ignition sources such as hot engine or exhaust components, possibly resulting in an engine compartment fire.",
+    "consequence": "An engine compartment fire increases the risk of injury.",
+    "remedy": "Owners are advised to park and shut off the engine as quickly as possible if they hear unexpected engine noises, notice a reduction in vehicle power, or see smoke. Dealers will replace the engine long-block in 2023 Escape and Corsair vehicles. For the other vehicles, dealers will update the powertrain control module software. If a connecting rod bearing failure is detected, dealers will replace the engine long-block. All inspections and repairs will be performed free of charge. Owner notification letters were mailed on June 14, 2024. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 23S27. This recall expands and replaces recall number 22V-484. Vehicles previously repaired under 22V-484 will need to have the new remedy completed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V859000",
+    "date": "2022-11-19",
+    "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2023 Escape and 2021-2023 Bronco Sport vehicles equipped with 1.5L engines. A fuel injector may crack and leak fuel inside the engine compartment.",
+    "consequence": "A fuel leak in the presence of an ignition source such as hot engine or exhaust components, can increase the risk of a fire.",
+    "remedy": "Dealers will update the engine control software to include fuel injector leak detection and install a drain tube, free of charge. Interim owner notification letters informing owners of the safety risk were mailed January 9, 2023. Remedy parts are expected to be available in 1st Quarter of 2023. Owner notification letters were mailed February 28, 2023. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 22S73. This recall includes all vehicles previously recalled under 22V-191. Vehicles previously remedied under 22V-191 will need to have the new remedy performed.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 103,
+  "crashes": 2,
+  "fires": 3,
+  "injuries": 3,
+  "deaths": 0,
+  "latestFiled": "2026-12-02",
+  "top": [
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 41,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 1,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 28,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 25,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 11,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 7,
+    "crashes": 0,
+    "fires": 1,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 17289,
+    "description": "2023 Ford Escape SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 17288,
+    "description": "2023 Ford Escape SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:44.510Z"
+}

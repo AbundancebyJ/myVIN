@@ -1,0 +1,103 @@
+{
+ "make": "Ram",
+ "model": "1500",
+ "year": 2024,
+ "nhtsaModel": "1500",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V756000",
+    "date": "2026-11-19",
+    "component": "EXTERIOR LIGHTING:BRAKE LIGHTS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light illumination, unintentional vehicle movement, or a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning.",
+    "consequence": "Improper brake light illumination, unintentional vehicle movement, and a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning, can increase the risk of a crash.",
+    "remedy": "Dealers will update the ABS module software, free of charge. Owner notification letters are expected to be mailed January 14, 2027. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A9D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning November 26, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V495000",
+    "date": "2026-07-30",
+    "component": "SEAT BELTS:REAR/OTHER:ANCHORAGE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2026 Ram 1500 vehicles. The second-row center and left-side seat belt buckle anchors may have been improperly installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 210, \"Seat Belt Assembly Anchorages.\"",
+    "consequence": "An improperly installed seat belt buckle anchor may fail to properly restrain occupants, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and attach the seat belt buckle anchor to the body structure as necessary, free of charge. Owner notification letters are expected to be mailed August 18, 2026. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is 67D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on August 6, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "26V327000",
+    "date": "2026-05-21",
+    "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019 and 2023 Chrysler Pacifica, 2024 Ram 1500, Ram 2500, and 2024-2025 Jeep Wrangler vehicles. Contamination in the central vision processing module or improper programming may cause the rearview camera image not to display. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+    "remedy": "Dealers will update the central vision processing module software or replace the module, as necessary, free of charge. Owner notification letters are expected to be mailed beginning July 16, 2026. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 46D. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov on May 28, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V298000",
+    "date": "2025-05-08",
+    "component": "AIR BAGS",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019-2024 Ram 1500 vehicles. The driver's side air bag may not be connected properly, which can cause the air bag not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A driver's side air bag that does not deploy as intended increases the risk of injury in a crash.",
+    "remedy": "Dealers secured the connectors for the air bag, free of charge. All vehicles have been remedied. Owner notification letters were mailed May 27, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 08C.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V729000",
+    "date": "2024-10-01",
+    "component": "STEERING:STEERING CONTROL MODULE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2024 Ram 1500 vehicles. The turn signal self-canceling feature may not function properly. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective devices, and Associated Equipment.\"",
+    "consequence": "Turn signals that do not function properly may fail to indicate the driver's intention to change vehicle direction, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect and replace the steering column control module as necessary, free of charge. Owner notification letters were mailed October 23, 2024. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is A1B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V653000",
+    "date": "2024-09-05",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE",
+    "summary": "Chrysler (FCA US, LLC) is recalling certain 2019, 2021-2024 Ram 1500 vehicles. Due to a software malfunction, the anti-lock brake system (ABS) control module may disable the electronic stability control system. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, \"Electronic Stability Control Systems.\"",
+    "consequence": "Driving with a disabled electronic stability control system can increase the risk of a crash.",
+    "remedy": "Dealers will update the ABS control module software, free of charge. Interim notification letters, notifying owners of the safety risk, were mailed October 10, 2024. Owner notification letters were mailed beginning September 26, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's number for this recall is 85B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V199000",
+    "date": "2024-03-14",
+    "component": "AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE",
+    "summary": "Chrysler (FCA US, LLC) (Stellantis) is recalling certain 2023-2024 Ram 1500, Jeep Wrangler, Jeep Wagoneer, Jeep Grand Wagoneer, Chrysler Pacifica, Ram 3500, Ram 3500 cab chassis, Ram 2500, Ram 4500 cab chassis, Ram 5500 cab chassis, 2023 Jeep Gladiator, Jeep Grand Cherokee, Jeep Grand Cherokee L, Ram 3500 Cab Chassis with a GVWR less than 10,000 lbs., and Chrysler Voyager vehicles. The steering column control module may not be welded properly, which can prevent the driver's air bag from deploying in a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "An air bag that does not deploy in a crash can increase the risk of injury.",
+    "remedy": "Dealers will inspect and replace the steering column control module, as necessary free of charge. Some owner notification letters were mailed April 11, 2024 through June 20, 2024. Owners may contact FCA US, LLC customer service at 1-800-853-1403. FCA US, LLC's numbers for this recall are 14B, 33B, 34B, 35B, 36B.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "nodata",
+  "total": 0,
+  "crashes": 0,
+  "fires": 0,
+  "injuries": 0,
+  "deaths": 0,
+  "latestFiled": null,
+  "top": []
+ },
+ "ratings": {
+  "status": "nodata",
+  "variants": []
+ },
+ "fetchedAt": "2026-12-07T04:53:44.432Z"
+}

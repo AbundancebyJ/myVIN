@@ -1,0 +1,243 @@
+{
+ "make": "Chevrolet",
+ "model": "Silverado 1500",
+ "year": 2015,
+ "nhtsaModel": "Silverado 1500",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "21V504000",
+    "date": "2021-07-01",
+    "component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2016 GMC Sierra 1500, 2500, 3500, and Chevrolet Silverado 1500, 2500, and 3500 trucks. The roof-rail air bag (RRAB) inflator end cap may detach from the inflator, or the inflator sidewall may rupture.",
+    "consequence": "A separated inflator end cap or inflator rupture can allow compressed gas to escape, resulting in the end cap or other components being propelled into the vehicle, increasing the risk of injury or crash.",
+    "remedy": "Dealers will replace the left and right side RRAB modules, free of charge. Interim owner notification letters informing owners of the safety risk were mailed on August 18, 2021. Owners will receive a second notice when the remedy is available. Phase I owner notification letters were mailed on May 5, 2022. Phase II owner notification letters are expected to be mailed on May 31, 2022. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. This recall supersedes NHTSA recall number 20V-736. GM's number for this recall is N202324251.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V245000",
+    "date": "2021-04-08",
+    "component": "SEAT BELTS:FRONT",
+    "summary": "General Motors, LLC (GM) is recalling certain 2014-2016 Chevrolet Silverado 1500, 2015-2016 Chevrolet Tahoe, and 2014-2015 GMC Sierra 1500 vehicles that may have received an incorrect replacement tensioner cable assembly as part of a previous recall remedy or a subsequent repair. The flexible steel cable connecting the driver's seat belt to the outboard side of the seat may be repeatedly bent over the seat side shield as the driver enters and exits the vehicle causing the cable to fatigue and separate.",
+    "consequence": "A broken pretensioner cable reduces the effectiveness of the driver's seat belt, increasing the risk of injury.",
+    "remedy": "GM will notify owners, and dealers will replace the driver seat belt lap pretensioner, free of charge. The recall began on May 5, 2021. Owners may contact Chevrolet customer service at 1-800-222-1020, and GMC customer service at 1-800-462-8782. GM's number for this recall is N212330040.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "20V736000",
+    "date": "2020-11-25",
+    "component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2016 GMC Sierra 1500 and Chevrolet Silverado 1500 and 2015 GMC Sierra 2500 and 3500, and Chevrolet Silverado 2500 and 3500 trucks. The roof-rail air bag (RRAB) inflator end cap may detach from the inflator.",
+    "consequence": "If the end cap separates from the inflator, the compressed gas will escape and the end cap can be propelled into the vehicle, increasing the risk of injury or a crash.",
+    "remedy": "GM will notify owners, and dealers will replace the RRAB modules on the left and/or right side, free of charge. Interim owner notification letters were mailed on December 22, 2020. Owners may contact GMC customer service at 1-888-988-7267 or Chevrolet customer service at 1-800-222-1020. Note: GM filed a new recall, number 21V-504 that supersedes this recall. All vehicles previously recalled under 20V-736 will now be repaired under the new recall number 21V-504. GM's numbers for this recall are N202309680, N202309681, and N202309682.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V761000",
+    "date": "2019-10-24",
+    "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:WHEEL SPEED SENSOR/TONE RING",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2020 Chevrolet Suburban, Tahoe, and GMC Yukon, and 2014-2018 Chevrolet Silverado 1500 and GMC Sierra 1500 vehicles equipped with a 5.3-liter engine, a 3.08-ratio rear axle and four-wheel drive. If a wheel-speed sensor fails, while the vehicle is traveling between 41 and 60 mph in four-wheel or automatic mode, the Electronic-Brake Control Module (EBCM) software may activate the driveline-protection system.",
+    "consequence": "Unintended activation of the driveline-protection system will cause unintended braking on the wheel on the opposite side of the failed sensor, causing the vehicle to pull to one side unexpectedly, increasing the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will reprogram the EBCM, free of charge. The recall began December 11, 2019. Owners may contact Chevrolet customer service at 1-800-630-2438 or GMC customer service at 1-800-462-8782. GM's number for this recall is N192261050.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "19V645000",
+    "date": "2019-09-06",
+    "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST:VACUUM",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2017 Cadillac Escalade, 2014-2018 Chevrolet Silverado, GMC Sierra, 2015-2018 Chevrolet Suburban, Tahoe, GMC Yukon vehicles. The amount of vacuum created by the vacuum pump may decrease over time.",
+    "consequence": "As the vacuum level drops, the brake assist decreases, increasing braking effort, extending the distance required to stop the vehicle, thereby increasing the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will reprogram the Electronic Brake Control Module, free of charge. The recall began October 8, 2019. Owners may contact Chevrolet customer service at 1-800-630-2438, Cadillac customer service at 1-800-458-8006 or GMC customer service at 1-800-462-8782. GM's number for this recall is N192268490.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V586000",
+    "date": "2018-09-07",
+    "component": "STEERING:ELECTRIC POWER ASSIST SYSTEM",
+    "summary": "General Motors LLC (GM) is recalling certain 2015 Chevrolet Silverado 1500, Tahoe and Suburban, GMC Sierra 1500 and Yukon, and Cadillac Escalade vehicles. Electric power steering (EPS) assist may be lost momentarily, followed by a sudden return of EPS assist.",
+    "consequence": "If EPS assist is lost and then suddenly returns, the driver may have difficulty steering the vehicle, especially at low speeds, increasing the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will update the EPS module software, free of charge. The recall began October 12, 2018. Owners may contact Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020 and GMC customer service at 1-800-462-8782. GM's number for this recall is 18289.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V578000",
+    "date": "2018-08-30",
+    "component": "SERVICE BRAKES, HYDRAULIC:PEDALS AND LINKAGES",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2016 Chevrolet Silverado 2500, 3500, 1500 Crew Cab Special Service, Tahoe Police Pursuit/Special Service, GMC Sierra 2500, and 3500 vehicles. The brake pedal pivot nut may loosen, causing the brake pedal to be loose or inoperative.",
+    "consequence": "If the brake pedal becomes loose or inoperative, the driver may be unable to stop the vehicle by using the brake pedal. Additionally, a loose pedal may also interfere with the accelerator pedal. Either condition may increase the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will add adhesive to the nut and reinstall the nut with increased tightness, free of charge. The recall began October 3, 2018. Owners may contact Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782. GM's number for this recall is 18278. Note: The vehicles in this recall need this additional remedy despite being covered by recall 16V069 for brake pedal loosening.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "18V291000",
+    "date": "2018-05-03",
+    "component": "SEAT BELTS:FRONT",
+    "summary": "General Motors LLC (GM) is recalling certain 2015-2016 Chevrolet Silverado 1500 and Tahoe Police Pursuit and Special-Service vehicles. The flexible steel cable connecting the driver's seat belt to the outboard side of the seat may be repeatedly bent over the seat side shield as the driver enters and exits the vehicle causing the cable to fatigue and separate.",
+    "consequence": "If the pretensioner cable becomes fatigued or breaks, the driver may not be properly restrained in the event of a crash, increasing their risk of injury.",
+    "remedy": "GM will notify owners, and dealers will replace the pretensioner cable and seat side-shield, free of charge. The recall began June 19, 2018. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is 18156.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "17V437000",
+    "date": "2017-07-10",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "General Motors LLC (GM) is recalling certain model year 2014-2016 Buick Lacrosse and Chevrolet Spark EV, Caprice PPV and SS vehicles, 2014-2017 Buick Encore and Chevrolet Corvette, Silverado 1500 and GMC Sierra 1500 vehicles, 2015-2016 Cadillac Escalade and Escalade ESV, Chevrolet Tahoe, Trax, Suburban and Silverado 2500 and 3500 and GMC Yukon and Yukon XL vehicles, and 2015-2017 GMC Sierra HD 2500 and 3500 vehicles. While being previously remedied for recall 16V-651, the affected vehicles may not have received the complete software update necessary to remedy the recall condition. Without the update, certain driving conditions may cause the air bag sensing and diagnostic module (SDM) software to activate a diagnostic test. During this test, deployment of the frontal air bags and the seat belt pretensioners would not occur in the event of a crash.",
+    "consequence": "A failure of the front air bags or seat belt pretensioners to deploy in the event of a crash necessitating deployment increases the risk of injury to the driver and front passenger.",
+    "remedy": "GM will notify owners, and dealers will reflash the SDM software. Vehicles that have had a previous air bag deployment will have the SDM replaced. These repairs will be performed free of charge. The recall began on August 4, 2017. Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782. GM's number for this recall is 17287.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V651000",
+    "date": "2016-09-08",
+    "component": "AIR BAGS:FRONTAL",
+    "summary": "General Motors LLC (GM) is recalling certain model year 2015-2017 Chevrolet Silverado 2500 HD, 3500 HD, Tahoe, Suburban, GMC Sierra 2500 HD and 3500 HD, GMC Yukon, GMC Yukon XL, Cadillac Escalade and Cadillac Escalade ESV vehicles and 2014-2017 Chevrolet Corvette, Silverado 1500, Trax, Caprice Police Pursuit Vehicle, GMC Sierra 1500, Buick Encore, and 2014-2016 Buick Lacrosse, Chevrolet Spark EV and SS vehicles. In the affected vehicles, certain driving conditions may cause the air bag sensing and diagnostic module (SDM) software to activate a diagnostic test. During this test, deployment of the frontal air bags and the seat belt pretensioners would not occur in the event of a crash.",
+    "consequence": "A failure of the front air bags or seat belt pretensioners to deploy in the event of a crash necessitating deployment increases the risk of injury to the driver and front passenger.",
+    "remedy": "GM will notify owners, and dealers will reflash the SDM software. Vehicles that have had a previous air bag deployment will have the SDM replaced. These repairs will be performed free of charge. The recall began on October 13, 2016. Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782. GM's number for this recall is 16007.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "16V069000",
+    "date": "2016-02-05",
+    "component": "SERVICE BRAKES, HYDRAULIC:PEDALS AND LINKAGES",
+    "summary": "General Motors LLC (GM) is recalling certain model year 2015-2016 Chevrolet Silverado 1500, 2500, and 3500 heavy duty trucks manufactured October 1, 2013, to February 1, 2016, 2015-2016 Chevrolet Tahoe Police Pursuit Vehicles (PPV) manufactured March 1, 2014, to February 1, 2016, and 2015-2016 GMC Sierra 2500 and 3500 heavy duty trucks manufactured October 29, 2013, to February 1, 2016. On the affected vehicles, the brake pedal pivot nut may loosen, causing the brake pedal to be loose or inoperative.",
+    "consequence": "If the brake pedal becomes loose or inoperative, the driver may be unable to stop the vehicle by using the brake pedal. Additionally, a loose pedal may also interfere with the accelerator pedal. Either condition may increase the risk of a crash.",
+    "remedy": "GM will notify owners, and dealers will add adhesive to the brake pedal pivot nut and reinstall with an increased torque, free of charge. The recall began on March 14, 2016. Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782. GM's number for this recall is 20760.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 1195,
+  "crashes": 61,
+  "fires": 16,
+  "injuries": 35,
+  "deaths": 1,
+  "latestFiled": "2026-11-17",
+  "top": [
+   {
+    "component": "SERVICE BRAKES",
+    "count": 357,
+    "crashes": 26,
+    "fires": 0,
+    "injuries": 6,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 176,
+    "crashes": 4,
+    "fires": 12,
+    "injuries": 3,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 176,
+    "crashes": 8,
+    "fires": 0,
+    "injuries": 5,
+    "deaths": 1
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 149,
+    "crashes": 3,
+    "fires": 0,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 147,
+    "crashes": 5,
+    "fires": 1,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 9508,
+    "description": "2015 Chevrolet Silverado 1500 PU/RC RWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   },
+   {
+    "vehicleId": 9507,
+    "description": "2015 Chevrolet Silverado 1500 PU/EC RWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   },
+   {
+    "vehicleId": 9506,
+    "description": "2015 Chevrolet Silverado 1500 PU/EC 4WD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 9505,
+    "description": "2015 Chevrolet Silverado 1500 PU/RC 4WD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 9251,
+    "description": "2015 Chevrolet Silverado 1500 PU/CC 4WD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.4
+   },
+   {
+    "vehicleId": 9250,
+    "description": "2015 Chevrolet Silverado 1500 PU/CC RWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 17.9
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:51:49.679Z"
+}

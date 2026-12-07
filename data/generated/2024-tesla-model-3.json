@@ -1,0 +1,141 @@
+{
+ "make": "Tesla",
+ "model": "Model 3",
+ "year": 2024,
+ "nhtsaModel": "Model 3",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "26V445000",
+    "date": "2026-07-07",
+    "component": "STRUCTURE:BODY:BUMPERS",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y and 2024 Model 3 vehicles. The vehicles were originally built for a foreign market and do not have knee air bags, may not be equipped with certain interior safety countermeasures, and may not have been tested for bumper impact resistance procedures. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers, 208, \"Occupant Crash Protection,\" 201, \"Occupant Protection in Interior Impact,\" and Part 581, \"Bumper Standards.\"",
+    "consequence": "A noncompliant vehicle may have reduced occupant protections, increasing the risk of injury during a crash.",
+    "remedy": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters were mailed September 4, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or resolutions@tesla.com. Tesla's number for this recall is SB-26-00-004.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "25V002000",
+    "date": "2025-01-07",
+    "component": "BACK OVER PREVENTION:SOFTWARE",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2024-2025 Model 3, Model S, 2023-2025 Model X, and Model Y vehicles. The computer circuit board may short, resulting in the loss of the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+    "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+    "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Tesla will also identify any vehicles that experienced a circuit board failure, or stress that may lead to a circuit board failure, and replace the affected computers, free of charge. Owner notification letters were mailed March 7, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-00-001.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V935000",
+    "date": "2024-12-17",
+    "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck, 2017-2025 Model 3, and 2020-2025 Model Y vehicles. The tire pressure monitoring system (TPMS) warning light may not remain illuminated between drive cycles, failing to warn the driver of low tire pressure. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 138, \"Tire Pressure Monitoring Systems.\"",
+    "consequence": "Driving with improperly inflated tires increases the risk of a crash.",
+    "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed February 15, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-018.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V554000",
+    "date": "2024-07-24",
+    "component": "LATCHES/LOCKS/LINKAGES:HOOD:LATCH",
+    "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2024 Model 3, Model S, Model X, and 2020-2024 Model Y vehicles. The hood latch assembly may fail to detect an unlatched hood condition after the hood has been opened.",
+    "consequence": "An unlatched hood can fully open, obstructing the driver's view and increasing the risk of a crash.",
+    "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed September 24, 2024. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-00-012.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": true
+   },
+   {
+    "campaign": "24V284000",
+    "date": "2024-04-19",
+    "component": "AIR BAGS:SIDE/WINDOW:THORAX",
+    "summary": "Tesla, Inc. (Tesla) is recalling one 2024 Model 3 vehicle. The driver seat side air bag module was assembled without a deflector that directs gas flow during deployment.",
+    "consequence": "Without a deflector, the air bag may deploy improperly, increasing the risk of injury during a crash.",
+    "remedy": "Tesla service replaced the side air bag, free of charge. The affected vehicle was repaired April 12, 2024. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-13-001.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 227,
+  "crashes": 29,
+  "fires": 1,
+  "injuries": 20,
+  "deaths": 0,
+  "latestFiled": "2026-11-30",
+  "top": [
+   {
+    "component": "FORWARD COLLISION AVOIDANCE",
+    "count": 50,
+    "crashes": 11,
+    "fires": 0,
+    "injuries": 8,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 47,
+    "crashes": 7,
+    "fires": 1,
+    "injuries": 7,
+    "deaths": 0
+   },
+   {
+    "component": "STEERING",
+    "count": 40,
+    "crashes": 5,
+    "fires": 0,
+    "injuries": 4,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 27,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "VEHICLE SPEED CONTROL",
+    "count": 21,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 3,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 19950,
+    "description": "2024 Tesla Model 3 4 DR AWD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   },
+   {
+    "vehicleId": 19949,
+    "description": "2024 Tesla Model 3 4 DR RWD",
+    "overall": null,
+    "frontal": null,
+    "side": null,
+    "rollover": null,
+    "rolloverRiskPct": null
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:00.544Z"
+}

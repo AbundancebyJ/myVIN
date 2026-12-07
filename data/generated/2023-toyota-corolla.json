@@ -1,0 +1,110 @@
+{
+ "make": "Toyota",
+ "model": "Corolla",
+ "year": 2023,
+ "nhtsaModel": "Corolla",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "25V040000",
+    "date": "2025-01-29",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 25TA02. Lexus' number for this recall is 25LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "24V878000",
+    "date": "2024-11-21",
+    "component": "STEERING",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Corolla and Corolla Hybrid vehicles. Due to cracks developed during the manufacturing process, the steering intermediate shaft assembly may fracture and possibly result in the shaft detaching from the steering column.",
+    "consequence": "A steering shaft that detaches can result in a loss of steering control, increasing the risk of a crash.",
+    "remedy": "Dealers will replace the intermediate steering shaft, free of charge. Owner notification letters were mailed January 17, 2025. Owners may contact Toyota customer service at 1-800-331-4331. Toyota's number for this recall is 24TB13/24TA13.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V480000",
+    "date": "2023-07-12",
+    "component": "STEERING:COLUMN",
+    "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, 2023 Lexus RX350, RX350 Hybrid, RX500 Hybrid, 2023-2024 Lexus NX250, NX350, and NX350 Hybrid vehicles. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+    "consequence": "A deactivated driver's air bag that does not deploy as intended increases the risk of injury during a crash.",
+    "remedy": "Dealers will inspect and replace the spiral cable assembly, if necessary, free of charge. Owner notification letters were mailed September 8, 2023. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 23TA08. Lexus' number for this recall is 23LA02.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 75,
+  "crashes": 9,
+  "fires": 2,
+  "injuries": 6,
+  "deaths": 0,
+  "latestFiled": "2026-11-20",
+  "top": [
+   {
+    "component": "STEERING",
+    "count": 16,
+    "crashes": 2,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 15,
+    "crashes": 2,
+    "fires": 1,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 13,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "EXTERIOR LIGHTING",
+    "count": 11,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "SERVICE BRAKES",
+    "count": 7,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 18583,
+    "description": "2023 Toyota COROLLA 4 DR FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 10.5
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:10.785Z"
+}

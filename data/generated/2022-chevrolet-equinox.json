@@ -1,0 +1,141 @@
+{
+ "make": "Chevrolet",
+ "model": "Equinox",
+ "year": 2022,
+ "nhtsaModel": "Equinox",
+ "recalls": {
+  "status": "ok",
+  "items": [
+   {
+    "campaign": "23V339000",
+    "date": "2023-05-11",
+    "component": "CHILD SEAT:VEHICLE LATCH ANCHOR",
+    "summary": "General Motors, LLC (GM) is recalling certain 2020-2023 Chevrolet Equinox and GMC Terrain vehicles. The four rear-seat lower child seat LATCH anchorage bars may have excessive powder coating, which could prevent a child seat from being installed with the anchorage bars. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 225, \"Child Restraint Anchorage Systems.\"",
+    "consequence": "The inability to install a child seat with the LATCH anchorage bars could result in an unsecured child seat, increasing the risk of injury in a crash.",
+    "remedy": "Owners are advised to install child seats using the vehicle's rear seat belts until the remedy is complete. Dealers will inspect the latch anchorage bars, and remove and replace the finish, as necessary, free of charge. Owner notification letters were mailed June 2, 2023. Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782. GM's number for this recall is N232403240.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "23V013000",
+    "date": "2023-01-19",
+    "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP:CONTROL/DRIVE MODULE",
+    "summary": "General Motors, LLC (GM) is recalling certain 2021-2022 Chevrolet Equinox and 2022 GMC Terrain vehicles. The fuel pump module may not consistently provide sufficient fuel to the engine, resulting in an engine stall.",
+    "consequence": "An engine stall increases the risk of a crash.",
+    "remedy": "Dealers will replace the fuel pump module, free of charge. Owner notification letters were mailed June 5, 2023. Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782. GM's number for this recall is N222372310.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V724000",
+    "date": "2022-09-29",
+    "component": "SEATS",
+    "summary": "General Motors, LLC (GM) is recalling certain 2022-2023 Chevrolet Equinox and 2022 GMC Terrain vehicles. The driver's seat may have a stripped or loose bolt at the seat frame height-adjust pivot.",
+    "consequence": "A seat with a missing or loose bolt may not properly restrain the occupant in a crash, increasing the risk of injury.",
+    "remedy": "Dealers will inspect the driver's seat and replace the seat cushion frame, if necessary, free of charge. Owner notification letters were mailed on November 4, 2022. Owners may contact Chevrolet customer service at 1-800-222-1020 or GMC customer service at 1-800-462-8782. GMC's number for this recall is N222377890.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "22V359000",
+    "date": "2022-05-19",
+    "component": "SEATS",
+    "summary": "General Motors, LLC (GM) is recalling certain 2021 Chevrolet Malibu, 2022 Chevrolet Equinox, Blazer and Cadillac XT4 vehicles. The driver's seat cushion frame may have an improper weld in the power tilt-adjustment mechanism.",
+    "consequence": "An improperly welded seat frame may not adequately restrain the driver in a crash, increasing their risk of injury.",
+    "remedy": "Dealers will inspect the driver's seat and replace the cushion frame, as necessary, free of charge. Owner notification letters were mailed June 23, 2022. Owners may contact Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006. GM's number for this recall is N212356050.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
+    "campaign": "21V612000",
+    "date": "2021-08-05",
+    "component": "TIRES",
+    "summary": "General Motors, LLC (GM) is recalling certain 2021-2022 Chevrolet Equinox and GMC Terrain vehicles equipped with certain Hankook tires. The tires may have been manufactured with an insufficient amount of curative agent, which could cause tread separation.",
+    "consequence": "Tread separation can result in a loss of vehicle control, increasing the risk of a crash.",
+    "remedy": "Dealers will inspect the tire DOT numbers, and replace any affected tires, free of charge. Owner notification letters were mailed on August 31, 2021. Owners may contact GMC customer service at 1-800-462-8782; and Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N212343560.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   }
+  ]
+ },
+ "complaints": {
+  "status": "ok",
+  "total": 184,
+  "crashes": 13,
+  "fires": 3,
+  "injuries": 7,
+  "deaths": 0,
+  "latestFiled": "2026-11-03",
+  "top": [
+   {
+    "component": "FUEL/PROPULSION SYSTEM",
+    "count": 80,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "FUEL SYSTEM, GASOLINE",
+    "count": 36,
+    "crashes": 0,
+    "fires": 0,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ENGINE",
+    "count": 28,
+    "crashes": 0,
+    "fires": 2,
+    "injuries": 0,
+    "deaths": 0
+   },
+   {
+    "component": "ELECTRICAL SYSTEM",
+    "count": 20,
+    "crashes": 2,
+    "fires": 2,
+    "injuries": 2,
+    "deaths": 0
+   },
+   {
+    "component": "POWER TRAIN",
+    "count": 12,
+    "crashes": 1,
+    "fires": 0,
+    "injuries": 1,
+    "deaths": 0
+   }
+  ]
+ },
+ "ratings": {
+  "status": "ok",
+  "variants": [
+   {
+    "vehicleId": 16024,
+    "description": "2022 Chevrolet Equinox SUV AWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 18.5
+   },
+   {
+    "vehicleId": 16014,
+    "description": "2022 Chevrolet Equinox SUV FWD",
+    "overall": 5,
+    "frontal": 5,
+    "side": 5,
+    "rollover": 4,
+    "rolloverRiskPct": 16.4
+   }
+  ]
+ },
+ "fetchedAt": "2026-12-07T04:52:50.262Z"
+}

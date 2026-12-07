@@ -7,6 +7,17 @@
   "status": "ok",
   "items": [
    {
+    "campaign": "26V781000",
+    "date": "2026-11-24",
+    "component": "ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL",
+    "summary": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
+    "consequence": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash.",
+    "remedy": "For 2025-2027 model year vehicles, dealers will update the powertrain control module (PCM) software and replace the engine long block, if necessary, free of charge. For 2020-2024 model year vehicles, the remedy is currently under development, and dealers will inspect for suspect service parts and replace the engine long block, if necessary, free of charge. Interim letters, notifying owners of the safety risk, are expected to be mailed December 10, 2026. Final remedy letters are anticipated to be mailed in April 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S86. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on December 2, 2026.",
+    "parkIt": false,
+    "parkOutside": false,
+    "overTheAir": false
+   },
+   {
     "campaign": "26V451000",
     "date": "2026-07-14",
     "component": "SEATS:MID/REAR ASSEMBLY",
@@ -373,16 +384,16 @@
  },
  "complaints": {
   "status": "ok",
-  "total": 1260,
-  "crashes": 37,
+  "total": 1269,
+  "crashes": 38,
   "fires": 10,
   "injuries": 39,
   "deaths": 0,
-  "latestFiled": "2026-11-17",
+  "latestFiled": "2026-12-02",
   "top": [
    {
     "component": "POWER TRAIN",
-    "count": 508,
+    "count": 510,
     "crashes": 9,
     "fires": 0,
     "injuries": 2,
@@ -390,7 +401,7 @@
    },
    {
     "component": "ELECTRICAL SYSTEM",
-    "count": 188,
+    "count": 189,
     "crashes": 3,
     "fires": 4,
     "injuries": 4,
@@ -398,7 +409,7 @@
    },
    {
     "component": "ENGINE",
-    "count": 118,
+    "count": 119,
     "crashes": 3,
     "fires": 4,
     "injuries": 1,
@@ -445,5 +456,5 @@
    }
   ]
  },
- "fetchedAt": "2026-11-24T00:55:42.342Z"
+ "fetchedAt": "2026-12-07T04:54:41.012Z"
 }
