@@ -58,8 +58,8 @@ The seed list covers 2017–2022 for 10 models (60 pages). Use NHTSA's recall na
 
 ### SEO rules
 
-- A vehicle page is `noindex` when it has 0 recalls and fewer than 10 complaints, and it is left out of `sitemap.xml`.
-- Make and model hub pages are `noindex` until they link to at least 2 children. With the seed list, each model has only one year, so model hubs are noindex for now.
+- Year pages (`/recalls/{make}/{model}/{year}/`) are all `noindex, follow` and left out of `sitemap.xml` while `INDEX_YEAR_PAGES` in `lib/report.ts` is `false`. When it is `true`, a year page is still `noindex` if it has 0 recalls and fewer than 10 complaints.
+- Make pages are always indexable. Model hubs are `noindex` until they link to at least 2 years.
 - Each vehicle page carries a unique title, description and canonical URL, plus `BreadcrumbList` and `FAQPage` JSON-LD. The FAQ is also visible on the page.
 
 ## Design

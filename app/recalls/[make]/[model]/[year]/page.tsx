@@ -12,7 +12,7 @@ import { compareYears, yearRankSentence } from "@/lib/compare";
 import { Stars } from "@/components/report/Ratings";
 import { clientCatalog, findEntry, getIndex, getVehicle } from "@/lib/data";
 import { prettyComponent } from "@/lib/nhtsa";
-import { bestOverallRating, fmt, isIndexable, plainSummary, vehicleFaq, vehicleName } from "@/lib/report";
+import { bestOverallRating, fmt, INDEX_YEAR_PAGES, isIndexable, plainSummary, vehicleFaq, vehicleName } from "@/lib/report";
 import { makePath, modelPath, slugify, vehiclePath } from "@/lib/slug";
 
 type Params = { make: string; model: string; year: string };
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: `${name} Recalls (${n}), Complaints & Safety Ratings`,
     description: `${description} for the ${name}, plus questions to ask the seller. Free, from NHTSA data.`,
     alternates: { canonical: path },
-    robots: isIndexable(data) ? undefined : { index: false, follow: true },
+    robots: INDEX_YEAR_PAGES && isIndexable(data) ? undefined : { index: false, follow: true },
     openGraph: { title: `${name} Recalls & Safety Report`, url: path },
   };
 }
