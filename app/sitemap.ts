@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getIndex, hubIndexable, makesIn, modelsIn } from "@/lib/data";
 import { abs } from "@/lib/site";
+import { INDEX_YEAR_PAGES } from "@/lib/report";
 import { makePath, modelPath, vehiclePath } from "@/lib/slug";
 
 export const dynamic = "force-static";
@@ -22,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
   for (const e of index) {
-    if (!e.indexable) continue;
+    if (!INDEX_YEAR_PAGES || !e.indexable) continue;
     entries.push({
       url: abs(vehiclePath(e.make, e.model, e.year)),
       lastModified: e.fetchedAt,

@@ -148,6 +148,15 @@ export function sellerQuestions(recalls: Recall[]): ChecklistItem[] {
 
 // ---------- SEO ----------
 
+/**
+ * Year pages are kept out of Google's index (Dec 2026). 116 of them had earned 232
+ * impressions and no clicks, neighbouring years share much of their text, and the whole
+ * site stopped getting impressions on Dec 12. They stay online and linked; make and
+ * model pages remain indexable. Set to true to put year pages back in the index and sitemap.
+ */
+export const INDEX_YEAR_PAGES: boolean = false;
+
+/** Whether a year page has enough data to be worth indexing, if year pages are indexed at all. */
 export function isIndexable(d: VehicleData): boolean {
   return !(d.recalls.items.length === 0 && d.complaints.total < 10);
 }
